@@ -1,9 +1,6 @@
-A full-guide on how to build a cluster of small computer boards using [Raspberry Pi 4 Model B](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)'s.
-
-### Contents
-- [Background](#Background)
-- [Purpose](#Purpose)
-- [Raspberry Pi Cluster](#Raspberry-Pi-Cluster)
+- [Background]()
+- [Purpose]()
+- [Raspberry Pi Cluster Guide]()
     - [Hardware](#Hardware)
     - [Software](#Software)
         - [Installation](#Installation)
