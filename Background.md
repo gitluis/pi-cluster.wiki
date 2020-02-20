@@ -9,6 +9,6 @@ Nomenclature:
 
 Yes. It all sounds the same, let the following image sink in...
 
-![Big Data Ecosystem](https://github.com/gitluis/rpi-cluster/blob/master/images/big-data-ecosystem.png)
+<img src="https://www.clearpeaks.com/wp-content/uploads/2016/02/Big-Data-ecosystem.png)"/>
 
-The intention of the cluster is to provide to you with the option of being able to Extract, Transform and Load (ETL) data with Spark while using Hadoop's File System (HDFS) for storaging needs. Data Analysis and Visualization is out this scope and up to your choice.
+Big Data Ecosystem. The intention of the cluster is to provide to you with the option of being able to Extract, Transform and Load (ETL) data with Spark while using Hadoop's File System (HDFS) for storaging needs. Data Analysis and Visualization is out this scope and up to your choice.
