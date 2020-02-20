@@ -16,3 +16,38 @@
 * Power over Ethernet (PoE) enabled (requires separate PoE HAT)
 
 Full Specifications: [Here](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/)
+
+
+
+## Overclocking Raspberry Pi
+**DO AT YOUR OWN RISK**. Make sure to have heatsinks & at least a small fan to overcome any heating issues.
+
+Overclocking Recommended Requirements:
+* CPU Heatsink
+* RAM Heatsink
+* ??? Heatsink
+* Small Fan (mounted on top of raspberry pi)
+
+Raspberry Pi Information:
+* Voltage increased due to overclocking
+* Stock CPU speed: 1.5 GHz
+* Stock GPU speed: 500 Mhz
+
+Known Overclocking Limitations:
+* Max Voltage: 6 V
+* Max CPU speed: 2.147 GHz
+* Max GPU speed: 750 Mhz
+
+Insert microSD card to a PC and open file `config.txt`, then add the following:
+
+```python
+over_voltage=6
+arm_freq=2000
+gpu_freq=600
+```
+
+Truth is, you can start with `over_voltage=2` (+0.05 V) then increase it by a step of 1 until the Raspberry Pi boots up properly. Anything above an `over_voltage=6` will not be benefit you.
+
+**Note:** Every increase in voltage represents an increase of $over\_voltage * 0.025V$ more power (V). For instance, when `over_voltage=3`, total voltage load increases by 0.075 V.
+
+Source: https://www.tomshardware.com/reviews/raspberry-pi-4-b-overclocking,6188.html
