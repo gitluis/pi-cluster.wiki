@@ -23,4 +23,4 @@ So, save yourself some days of troubleshooting and proceed with Raspbian and mak
 
 #
 
-[<< Overclocking](Overclocking) | [Install NOOBS >>](Install-NOOBS)
+[<< Overclocking](Overclocking) | Software | [Install NOOBS >>](Install-NOOBS)
