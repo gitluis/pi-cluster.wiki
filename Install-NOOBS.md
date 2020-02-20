@@ -28,6 +28,6 @@ Full Guide: https://www.raspberrypi.org/documentation/installation/noobs.md
 
 Full Guide: https://www.raspberrypi.org/documentation/installation/noobs.md
 
-***
+#
 
-### [<< Software](Software) | [Install Raspbian >>](Install-Raspbian)
+[<< Software](Software) | [Install Raspbian >>](Install-Raspbian)
