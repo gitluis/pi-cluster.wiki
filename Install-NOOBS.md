@@ -6,7 +6,7 @@ We must first format our microSD cards, copy NOOBS to each microSD card then ins
 
 Formatting an SD card depends on the type of operating system you are using. Whether you use Linux, Windows or Max is not the issue, the issue comes in the method on how to format the SD card which is different per operating system. Thus, for formatting steps refer to the Full Guide below.
 
-For SD cards higher than 32GB which are considered SDXC cards instead of SD, please read  [SDXC Formatting](https://www.raspberrypi.org/documentation/installation/sdxc_formatting.md).
+For SD cards higher than 32GB which are considered SDXC cards instead of SD, please read  [SDXC Formatting Guide](https://www.raspberrypi.org/documentation/installation/sdxc_formatting.md).
 
 Formatting Tools:
 - [SD Card Formatter](https://www.sdcard.org/downloads/formatter/)
