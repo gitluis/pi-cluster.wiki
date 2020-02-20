@@ -20,7 +20,7 @@ Full Specifications: [Here](https://www.raspberrypi.org/products/raspberry-pi-4-
 
 
 ## Overclocking Raspberry Pi
-**DO AT YOUR OWN RISK**.
+**OVERCLOCK AT YOUR OWN RISK!**
 
 ### Raspberry Pi Information
 * Voltage increased due to overclocking
@@ -38,7 +38,7 @@ Heatsinks and fan "hats" may vary for each Raspberry Pi version.
 * Max CPU speed: 2.147 GHz
 * Max GPU speed: 750 Mhz
 
-### Overclock
+### How-to Overclock
 Insert microSD card to a PC and open file `config.txt`, then add the following under your Raspberry Pi version section noted as [piX] where X is the version:
 
 ```python
@@ -50,5 +50,3 @@ gpu_freq=600
 Truth is, you can start with `over_voltage=2` (+0.05 V) then increase it by a step of 1 until the Raspberry Pi boots up properly. Anything above an `over_voltage=6` will not be benefit you.
 
 **Note:** Every `over_voltage` increase represents a voltage-load increase of $over\_voltage * 0.025V$. For instance, when `over_voltage=3`, total voltage load increases by 0.075 V.
-
-Source: https://www.tomshardware.com/reviews/raspberry-pi-4-b-overclocking,6188.html
