@@ -1,27 +1,31 @@
-***
+<img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="100px" height="100px"/>
+<img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="100px" height="100px"/>
+<img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="100px" height="100px"/>
+<img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="100px" height="100px"/>
 
-<img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="150px" height="150px">
-<img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="150px" height="150px">
-<img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="150px" height="150px">
-<img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="150px" height="150px">
 
-***
 
 # Raspberry Pi Cluster
-A full-guide on how to build a portable cluster of small computer boards using [Raspberry Pi 4 Model B](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)'s.
+A [full-guide]() on how to build a portable cluster of small computer boards using [Raspberry Pi 4 Model B](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)'s.
 
 | Latest Update | **[Feb 19 2020](https://github.com/gitluis/rpi-cluster/wiki)** |
 |:---:|:---:|
 
---> Go to [Full Guide]().
+
 
 ## What is a Raspberry Pi?
-Text goes here...
+A Raspberry Pi is credit-card sized, low-cost and high-performance computer board. This device enables people to explore computing, programming and is capable of doing everything you would expect a desktop or full-sized computer to do; that is browsing the internet, playing video games, working on spreadsheets, word processing and playing high-definition video.
 
-<img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="100px" height="100px">
+[<img src="https://www.raspberrypi.org/homepage-9df4b/static/f1682eef7da7e8d989662d147f48977c/7fd5d/f532739a-171e-4aa0-b9f3-d05e20710b69_raspberry-pi-4-model-b.jpg" width="400px"/>](https://www.raspberrypi.org/)
+
+
 
 ## How is a Raspberry Pi different from a Computer?
-Text goes here...
+A Raspberry Pi is a small-sized computer compared to a full desktop computer. With the latest release of the Raspberry Pi 4 Model B which now offers the choice of bigger memory (RAM) sizes of 1GB, 2GB or 4GB than it's previous versions, we can barely tell the difference since you can do the same tasks you would do in a regular computer.
 
-<img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="100px" height="100px">
-<img src="https://cloud.githubusercontent.com/assets/10035308/22178091/cf7ebdf8-dfe2-11e6-9d19-f7bd06cc7751.png" width="100px" height="100px">
+Although that is the case, the one major difference is in their [**central processing unit (CPU)**](https://www.tutorialspoint.com/computer_fundamentals/computer_cpu.htm). Processors (CPUs) in full-desktop computers are based off an [x86 architecture](https://www.techopedia.com/definition/5334/x86-architecture) mainly built by [Intel](https://www.intel.com/) or [AMD](https://www.amd.com/) while processors in a Raspberry Pi are based off an [ARM](https://www.techopedia.com/definition/14875/arm-processor) architecture design bought and built by other companies. Since the architecture is different, operating system (OS) support is also different. That means an OS released for x86 arch will not fully support ARM-based processors, the difference in processor speed, RAM size, video cards (GFx), among other.
+
+You can still use a Raspberry Pi as your main computer and would still be able to accomplish almost the same as in a full-desktop PC if the desired operating system supports ARM processors. There is a whole open world when it comes to using a Raspberry Pi. Check out some cool and fun projects at [https://projects.raspberrypi.org](https://projects.raspberrypi.org/en).
+
+<img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="100px" height="100px"/>
+<img src="https://cloud.githubusercontent.com/assets/10035308/22178091/cf7ebdf8-dfe2-11e6-9d19-f7bd06cc7751.png" width="100px" height="100px"/>
