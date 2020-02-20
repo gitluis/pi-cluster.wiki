@@ -10,7 +10,7 @@
 * [Install NOOBS](Getting-Started#install-noobs)
 * [Install Raspbian](Getting-Started#install-raspbian)
 * [Software Upgrades](Getting-Started#software-upgrades)
-* [Ubuntu Desktop](Getting-Started#ubuntu-desktop)
+* [Desktop Environment](Getting-Started#desktop-environment)
 * [WiFi Network](Getting-Started#wifi-network)
 
 ## [Cluster Guide](Cluster-Guide)
