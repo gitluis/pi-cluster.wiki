@@ -38,7 +38,7 @@ Known Overclocking Limitations:
 * Max CPU speed: 2.147 GHz
 * Max GPU speed: 750 Mhz
 
-Insert microSD card to a PC and open file `config.txt`, then add the following:
+Insert microSD card to a PC and open file `config.txt`, then add the following under your Raspberry Pi version section noted as [piX] where X is the version:
 
 ```python
 over_voltage=6
