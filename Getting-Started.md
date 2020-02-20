@@ -2,7 +2,7 @@
 
 ## Hardware
 
-## Overclocking
+## Raspberry Pi Overclocking
 
 ## Install NOOBS
 
