@@ -50,7 +50,7 @@ Full Guide: https://www.raspberrypi.org/documentation/installation/noobs.md
 1. Insert your microSD card in your Raspberry Pi
 1. Boot up your Raspberry Pi
 1. For OS selection, pick __Raspbian__
-1. Follow the install instructions
+1. Follow the installation instructions
 1. Done
 
 Full Guide: https://www.raspberrypi.org/documentation/installation/noobs.md
