@@ -1,7 +1,11 @@
 # Contents
 
-- [Background](#Background)
-- [Purpose](#Purpose)
+[Background](#Background)
+
+[Purpose](#Purpose)
+
+## Getting Started
+
 - [Raspberry Pi Cluster](#Raspberry-Pi-Cluster)
     - [Hardware](#Hardware)
     - [Software](#Software)
@@ -21,4 +25,5 @@
         - [The Pi Network](#The-Pi-Network)
         - [Master Node Setup](#Master-Node-Setup)
         - [Worker Nodes Setup](#Worker-Nodes-Setup)
+
 - [References](#References)
