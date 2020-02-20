@@ -3,19 +3,18 @@
 ## [Getting Started]()
 
 * [Hardware]()
-    * [Requirements]()
-    * [Raspberry Pi]()
-    * [Overclocking]()
-* [Software]()
-    * [Installation]()
-    * [Upgrades]()
-    * [Optional]()
+* [Overclocking]()
+* [Install NOOBS]()
+* [Install Raspbian]()
+* [Software Upgrades]()
+* [Ubuntu Desktop]()
+* [WiFi Network]()
 
-## [Cluster Setup]()
+## [Cluster Guide]()
 
 * [The Pi Network]()
 * [Cluster Security]()
-* [Master Node Setup]()
-* [Worker Nodes Setup]()
+* [Single Node Setup]()
+* [Cluster Setup]()
 
 ## [References](References)
