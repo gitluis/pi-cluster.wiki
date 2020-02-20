@@ -1,0 +1,10 @@
+# References
+List of read, used and available resources.
+
+### [1] [Hadoop: Setting up a Single Node Cluster. Apache Hadoop.](https://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html)
+
+### [2] [Hadoop: Cluster Setup. Apache Hadoop.](https://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/ClusterSetup.html)
+
+### [3] [Building a Raspberry Pi Hadoop / Spark Cluster. Andrew (he/him).](https://dev.to/awwsmm/building-a-raspberry-pi-hadoop-spark-cluster-8b2#software)
+
+### [4] [Build a Raspberry Pi cluster computer. PJ Evans.](https://magpi.raspberrypi.org/articles/build-a-raspberry-pi-cluster-computer)
