@@ -15,4 +15,4 @@
 * 5V DC via GPIO header (minimum 3A*)
 * Power over Ethernet (PoE) enabled (requires separate PoE HAT)
 
-Full Specifications: [https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/)
+Full Specifications: [Here](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/)
