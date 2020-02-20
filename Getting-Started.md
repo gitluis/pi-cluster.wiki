@@ -29,7 +29,7 @@ So, save yourself some days of troubleshooting and proceed with Raspbian and mak
 
 ## Install NOOBS
 
-In order to install NOOBS, we must first know how to format SD cards.
+We must first format our microSD cards, copy NOOBS to each microSD card then install NOOBS.
 
 ### How-to Format SD Cards
 Formatting an SD card depends on the type of operating system you are using. Whether you use Linux, Windows or Max is not the issue, the issue comes in the method on how to format the SD card which is different per operating system. Thus, for formatting steps refer to the Full Guide below.
