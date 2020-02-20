@@ -1,4 +1,4 @@
-## [Home](Home)
+## [Raspberry Pi Cluster](Home)
 
 * [Background](Background)
 * [Purpose](Purpose)
