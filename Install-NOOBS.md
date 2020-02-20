@@ -27,7 +27,3 @@ Full Guide: https://www.raspberrypi.org/documentation/installation/noobs.md
 1. Done
 
 Full Guide: https://www.raspberrypi.org/documentation/installation/noobs.md
-
-#
-
-[<< Software](Software) | Install NOOBS | [Install Raspbian >>](Install-Raspbian)
