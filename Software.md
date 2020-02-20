@@ -21,6 +21,6 @@ I tried Ubuntu 19.10 (non-LTS) but since I could not reach my router through LAN
 
 So, save yourself some days of troubleshooting and proceed with Raspbian and make sure you can get your cluster to work properly. Once you are sure your cluster is up and fully-functioning, feel free to play around with other OS as the base-OS for your cluster.
 
-***
+#
 
-### [<< Overclocking](Overclocking) | [Install NOOBS >>](Install-NOOBS)
+[<< Overclocking](Overclocking) | [Install NOOBS >>](Install-NOOBS)
