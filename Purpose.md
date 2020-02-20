@@ -1,3 +1,6 @@
+<img src="https://image.flaticon.com/icons/svg/2286/2286719.svg" width="100px" height="100px"/>
+<img src="https://image.flaticon.com/icons/svg/2103/2103607.svg" width="100px" height="100px"/>
+
 # Purpose
 
 The main reason for building and configuring this cluster is to leverage hadoop and spark's distributed storage and processing capabilities in order to build, train, test and assess Machine Learning models in-parallel for different projects at work and also to demonstrate you may not need to invest in multiple full-powered computers or servers to build a cluster.
