@@ -5,20 +5,20 @@
 
 ## [Getting Started](Getting-Started)
 
-* [Hardware](Getting-Started#hardware)
-* [Overclocking](Getting-Started#raspberry-pi-overclocking)
+* [Hardware](Hardware)
+* [Overclocking](Overclocking)
 * [Software](Software)
 * [Install NOOBS](Install-NOOBS)
-* [Install Raspbian](Getting-Started#install-raspbian)
-* [Software Upgrades](Getting-Started#software-upgrades)
-* [Desktop Environment](Getting-Started#desktop-environment)
-* [WiFi Network](Getting-Started#wifi-network)
+* [Install Raspbian](Install-Raspbian)
+* [Software Upgrades](Software-Upgrades)
+* [Desktop Environment](Desktop-Environment)
+* [WiFi Network](WiFi-Network)
 
 ## [Cluster Guide](Cluster-Guide)
 
-* [The Pi Network](Cluster-Guide#the-pi-network)
-* [Cluster Security](Cluster-Guide#cluster-security)
-* [Single Node Setup](Cluster-Guide#single-node-setup)
-* [Cluster Setup](Cluster-Guide#cluster-setup)
+* [The Pi Network](The-Pi-Network)
+* [Cluster Security](Cluster-Security)
+* [Single Node Setup](Single-Node-Setup)
+* [Cluster Setup](Cluster-Setup)
 
 ## [References](References)
