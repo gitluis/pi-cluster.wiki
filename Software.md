@@ -6,7 +6,7 @@ Raspberry Pi is a small computers that needs an operating system (OS) to operate
 Raspbian is a Debian Buster linux-based distribution specifically designed and optimized for the low-performance hardware of the Raspberry Pi.
 
 ## Third-Party Operating Systems
-Third-part operating systems for the Raspberry Pi are available for download at [raspberrypi.org/downloads](https://www.raspberrypi.org/downloads/).
+Third-party OS for the Raspberry Pi are available for download at [raspberrypi.org/downloads](https://www.raspberrypi.org/downloads/).
 
 ## I strongly recommend NOOBS or Raspbian
 If you are new to this, go with NOOBS.
