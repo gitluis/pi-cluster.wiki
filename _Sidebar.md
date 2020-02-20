@@ -1,5 +1,8 @@
 # [Home](Home)
 
+* [Background](Background)
+* [Purpose](Purpose)
+
 ## [Getting Started]()
 
 * [Hardware](Hardware)
