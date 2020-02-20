@@ -1,15 +1,3 @@
 # Getting Started
 
-## Hardware
-
-## Raspberry Pi Overclocking
-
-
-
-## Install Raspbian
-
-## Software Upgrades
-
-## Desktop Environment
-
-## WiFi Network
+Each of the following sections will prepare you for all of your needs during the blah blah blah
