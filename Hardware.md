@@ -20,12 +20,12 @@ Full Specifications: [Here](https://www.raspberrypi.org/products/raspberry-pi-4-
 
 
 ## Overclocking Raspberry Pi
-**DO AT YOUR OWN RISK**. Make sure to have heatsinks & at least a small fan to overcome any heating issues.
+**DO AT YOUR OWN RISK**.
 
 Overclocking Recommended Requirements:
 * CPU Heatsink
 * RAM Heatsink
-* ??? Heatsink
+* [**???**]() Heatsink
 * Small Fan (mounted on top of raspberry pi)
 
 Raspberry Pi Information:
