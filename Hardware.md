@@ -22,16 +22,16 @@ Full Specifications: [Here](https://www.raspberrypi.org/products/raspberry-pi-4-
 ## Overclocking Raspberry Pi
 **DO AT YOUR OWN RISK**.
 
-Overclocking Recommended Requirements:
-* CPU Heatsink
-* RAM Heatsink
-* [**???**]() Heatsink
-* Small Fan (mounted on top of raspberry pi)
-
 Raspberry Pi Information:
 * Voltage increased due to overclocking
 * Stock CPU speed: 1.5 GHz
 * Stock GPU speed: 500 Mhz
+
+Overclocking Requirements:
+* CPU Heatsink
+* RAM Heatsink
+* [**???**]() Heatsink
+* Small Fan (mounted on top of raspberry pi)
 
 Known Overclocking Limitations:
 * Max Voltage: 6 V
