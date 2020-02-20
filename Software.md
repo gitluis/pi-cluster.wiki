@@ -1,7 +1,7 @@
 # Software
 Raspberry Pi is a small computer that needs an operating system (OS) to operate just like you may probably have a copy of Windows OS installed in your computer. There are multiple operating systems that you can install into your raspberry board, however, the official operating system for the Raspberry Pi is **Raspbian**.
 
-<img src="https://www.raspberrypi.org/app/uploads/2016/09/origdesk.jpg" width="55%"/>
+<img src="https://www.raspberrypi.org/app/uploads/2016/09/origdesk.jpg" width="75%"/>
 
 Raspbian is a Debian-based linux distribution specifically designed and optimized for the low-performance hardware of the Raspberry Pi.
 
