@@ -10,3 +10,5 @@ List of read, used and available resources.
 ### [4] [Build a Raspberry Pi cluster computer. PJ Evans.](https://magpi.raspberrypi.org/articles/build-a-raspberry-pi-cluster-computer)
 
 ### [5] [Big Data Ecosystem. Clearpeaks.](https://www.clearpeaks.com/big-data-ecosystem-spark-and-tableau/)
+
+### [6## ] [Overclocking the Raspberry Pi 4. Gareth Halfacree](https://www.tomshardware.com/reviews/raspberry-pi-4-b-overclocking,6188.html)
