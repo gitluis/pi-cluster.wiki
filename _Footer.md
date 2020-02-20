@@ -1,1 +1,0 @@
-**[<< Overclocking](Getting-Started#overclocking) | [Install NOOBS >>](Getting-Started#install-noobs)**
