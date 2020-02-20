@@ -7,6 +7,7 @@
 
 * [Hardware](Getting-Started#hardware)
 * [Overclocking](Getting-Started#raspberry-pi-overclocking)
+* [Software](Getting-Started#software)
 * [Install NOOBS](Getting-Started#install-noobs)
 * [Install Raspbian](Getting-Started#install-raspbian)
 * [Software Upgrades](Getting-Started#software-upgrades)
