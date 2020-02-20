@@ -1,3 +1,0 @@
-# Hardware
-
-# Raspberry Pi Overclocking
