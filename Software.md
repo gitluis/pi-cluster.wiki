@@ -3,7 +3,7 @@ Raspberry Pi is a small computer that needs an operating system (OS) to operate 
 
 <img src="https://www.raspberrypi.org/app/uploads/2016/09/origdesk.jpg" width="55%"/>
 
-Raspbian is a Debian Buster linux-based distribution specifically designed and optimized for the low-performance hardware of the Raspberry Pi.
+Raspbian is a Debian-based linux distribution specifically designed and optimized for the low-performance hardware of the Raspberry Pi.
 
 ## Third-Party Operating Systems
 Third-party OS for the Raspberry Pi are available for download at [raspberrypi.org/downloads](https://www.raspberrypi.org/downloads/).
