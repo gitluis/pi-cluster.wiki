@@ -6,10 +6,9 @@
 
 
 # Raspberry Pi Cluster
-A [full-guide]() on how to build a portable cluster of small computer boards using [Raspberry Pi 4 Model B](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)'s.
+This wiki provides a [full guide]() on how to build a small-sized and portable cluster of tiny computer boards using [Raspberry Pi 4 Model B](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)'s.
 
-| Latest Update | **[Feb 19 2020](https://github.com/gitluis/rpi-cluster/wiki)** |
-|:---:|:---:|
+<img src="https://images.ctfassets.net/tvfg2m04ppj4/5LhT20PZvvANcXRAEvkd6v/cf8adcc5c652c0be55acbb7cabec806e/assembly_4.jpg?w=800" width="400px"/>
 
 
 
