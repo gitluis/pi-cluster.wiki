@@ -8,7 +8,7 @@
 * [Hardware](Hardware)
 * [Software](Software)
 * [Formatting SD Cards](Formatting-SD-Cards)
-* [Install Raspbian](Install-Raspbian)
+* [Writing OS Images](Writing-OS-Images)
 * [Software Upgrades](Software-Upgrades)
 * [Desktop Environment](Desktop-Environment)
 * [WiFi Network](WiFi-Network)
