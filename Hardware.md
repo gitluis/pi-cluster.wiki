@@ -22,10 +22,10 @@ Describe the following (in a table):
 
 Official information: [Overclocking options in config.txt](https://www.raspberrypi.org/documentation/configuration/config-txt/overclocking.md)
 
-| Status      | CPU Speed | GPU Speed | Over Voltage |
-|:------------|:----------|:----------|:-------------|
-| Default     | 1500 MHz  | 500 MHz   | =0           |
-| Overclocked | 2147 MHz  | 750 MHz   | =6           |
+| Status         | CPU Speed | GPU Speed | Over Voltage |
+|:---------------|:----------|:----------|:-------------|
+| Default        | 1500 MHz  | 500 MHz   | =0           |
+| Max. Overclock | 2147 MHz  | 750 MHz   | =6           |
 
 ### `over_voltage`
 
