@@ -1,30 +1,40 @@
+<img src="https://image.flaticon.com/icons/svg/2526/2526509.svg" width="100px" height="100px"/>
+
+
 # WiFi Network
+
+## Ethernet Connection
+
+//
+
+
+## WiFi Connection
+
+//
+
 
 ## Manual WiFi Setup
 
 ### WiFi Network
-_NOT FULLY TESTED YET_. An attempt to configure wireless network manually.
+> **NOT FULLY TESTED YET!**
 
-Scan wireless interfaces
+An attempt to configure wireless network manually on Linux-based operating systems.
 
-```python
+1. Scan wireless interfaces
+```cli
 sudo apt update
 nmcli -f ALL dev wifi
 ```
 
-Set up a DHCP network interface in `/etc/network/interfaces`
-
-
-```python
+2. Set up a DHCP network interface in `/etc/network/interfaces`
+```
 # wpa supplicant format
 auto wlan0
 iface wlan0 inet dhcp
     wpa-ssid <network ssid>
     wpa-psk <your wifi password or pre-shared key>
 ```
-
-
-```python
+```
 # iwconfig format
 auto wlan0
 iface wlan0 inet dhcp
@@ -33,53 +43,41 @@ iface wlan0 inet dhcp
     wireless-key <your wifi password>
 ```
 
-Bring network up/down
-
-
-```python
+3. Bring network up/down or try restarting the network service
+```cli
 sudo ifconfig wlan0 down
 sudo ifconfig wlan0 up
 ```
-
-Or try restarting the network service
-
-
-```python
+```cli
 sudo service network-manager restart
 ```
 
-Source: https://linuxconfig.org/etcnetworkinterfacesto-connect-ubuntu-to-a-wireless-network
+Reference: https://linuxconfig.org/etcnetworkinterfacesto-connect-ubuntu-to-a-wireless-network
 
-### WPA-based WiFi Network
-_DOES NOT FULLY WORKS YET_. An attempt to configure a wpa-based wireless network manually.
+### WPA WiFi Network
+> **NOT FULLY TESTED YET!**
 
-Scan networks
+An attempt to configure a WPA-based wireless network manually.
 
-
-```python
+1. Scan networks
+```cli
 sudo iwlist wlan0 scan
 ```
 
-Create config file
-
-
-```python
+2. Create config file
+```cli
 sudo touch /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 
-__Note:__ For your specific country-code, find it in [en.wikipedia.org/wiki/ISO_3166-1](https://en.wikipedia.org/wiki/ISO_3166-1).
+Refer to [en.wikipedia.org/wiki/ISO_3166-1](https://en.wikipedia.org/wiki/ISO_3166-1) for your specific country code.
 
-Generate an encrypted pre-shared key (psk)
-
-
-```python
+3. Generate an encrypted pre-shared key (psk)
+```cli
 wpa_passphrase "<network ssid>" >> /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 
 `wpa_supplicant.conf` example:
-
-
-```python
+```conf
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
 country=<country-code-here>
@@ -91,12 +89,10 @@ network={
 }
 ```
 
-Re-configure the network interface
-
-
+4. Re-configure the network interface
 ```python
 sudo wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf
 wpa_cli -i wlan0 reconfigure
 ```
 
-Source: https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
+Reference: https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
