@@ -20,7 +20,7 @@ After the OS is installed in your Raspberry Pi, both, hardware and software need
 
 Open a Terminal window (Ctrl+Alt+T) and run the following commands to fully update and upgrade your Raspberry Pi.
 
-```sh
+```python
 sudo apt update -y
 sudo apt full-upgrade -y
 ```
