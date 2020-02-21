@@ -26,30 +26,32 @@ Describe the following:
 Full Specifications: [Here](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/)
 
 
-## Overclocking a Raspberry Pi
+# Raspberry Pi Overclocking
 **OVERCLOCK AT YOUR OWN RISK!**
 
-### Raspberry Pi Information
+## General Raspberry Pi Information
 * Voltage increased due to overclocking
 * Stock CPU speed: 1.5 GHz
 * Stock GPU speed: 500 Mhz
 
-### Overclocking Requirements
+## Overclocking Requirements
 * CPU, RAM & USB Heatsinks
 * Small Fan (mounted on top of raspberry pi)
 
 Heat sinks and fan "hats" may vary for each Raspberry Pi version.
 
-### Known Overclocking Limitations
+## Known Overclocking Limitations
 * Max Voltage: 6 V
 * Max CPU speed: 2.147 GHz
 * Max GPU speed: 750 Mhz
 
-### How-to Overclock
+## Overclocking
 
-Insert microSD card to a PC and open file `config.txt`, then add the following under your Raspberry Pi version section noted as [piX] where X is the version:
-
+1. Connect your microSD card to a PC
+2. Open file `boot/config.txt` inside the microSD
+3. Modify the file by adding the following under your Raspberry Pi respective version:
 ```python
+[pi4]
 over_voltage=6
 arm_freq=2000
 gpu_freq=600
