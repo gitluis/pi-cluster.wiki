@@ -1,4 +1,4 @@
-# NOOBS Installation Steps
+# Installing NOOBS (How-to)
 
 1. Format your microSD card
 1. Download [NOOBS](https://www.raspberrypi.org/downloads/noobs/)
