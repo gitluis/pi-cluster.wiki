@@ -2,9 +2,7 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Apache_Spark_logo.svg/388px-Apache_Spark_logo.svg.png" width="20%"/>
 
 
-
 # Background
-
 We live in a digital world full of data. Whether that is un-, semi- or structured data, there is a lot of things we can do with it if we make use of Machine Learning (ML). More specifically, supervised, unsupervised or reinforcement learning algorithms are used to build models that learn and discover (train) patterns from the data in order to predict an outcome. There are numerous applications of ML such as weather forecast (prediction), storm models, among others.
 
 Nomenclature:
