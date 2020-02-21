@@ -26,7 +26,7 @@ Describe the following:
 Full Specifications: [Here](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/)
 
 
-## Overclocking Raspberry Pi
+## Overclocking a Raspberry Pi
 **OVERCLOCK AT YOUR OWN RISK!**
 
 ### Raspberry Pi Information
