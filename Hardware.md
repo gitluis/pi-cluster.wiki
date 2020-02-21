@@ -9,7 +9,7 @@ Describe the following (in a table):
 * Cost of each RPI
 
 
-# Raspberry Pi Overclocking
+# Overclocking
 **OVERCLOCK AT YOUR OWN RISK!**
 
 ## Requirements
@@ -33,7 +33,7 @@ CPU/GPU core voltage adjustment. [-16,8] equates to [0.8V,1.4V] with 0.025V step
 
 This means that if `force_turbo` is specified (whether it is 0 or 1) and the `over_voltage` is set **above 6** then the `warranty` bit is set, thus **voiding your Raspberry Pi warranty**.
 
-## Overclocking
+## How-to Overclock CPU/GPU
 
 1. Connect your microSD card to a PC
 2. Open file `boot/config.txt` inside the microSD
