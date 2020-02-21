@@ -23,14 +23,13 @@ Describe the following:
 * 5V DC via GPIO header (minimum 3A*)
 * Power over Ethernet (PoE) enabled (requires separate PoE HAT)
 
-Full Specifications: [Here](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/)
+You can find the full specification list at the Raspberry Pi official website [here](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/).
 
 
 # Raspberry Pi Overclocking
 **OVERCLOCK AT YOUR OWN RISK!**
 
 ## General Raspberry Pi Information
-* Voltage increased due to overclocking
 * Stock CPU speed: 1.5 GHz
 * Stock GPU speed: 500 Mhz
 
@@ -38,10 +37,10 @@ Full Specifications: [Here](https://www.raspberrypi.org/products/raspberry-pi-4-
 * CPU, RAM & USB Heatsinks
 * Small Fan (mounted on top of raspberry pi)
 
-Heat sinks and fan "hats" may vary for each Raspberry Pi version.
+**Note**: Heat sinks and fan "hats" may vary for each Raspberry Pi version.
 
 ## Known Overclocking Limitations
-* Max Voltage: 6 V
+* Max Over Voltage: 6
 * Max CPU speed: 2.147 GHz
 * Max GPU speed: 750 Mhz
 
@@ -57,6 +56,6 @@ arm_freq=2000
 gpu_freq=600
 ```
 
-Truth is, you can start with `over_voltage=2` (+0.05 V) then increase it by a step of 1 until the Raspberry Pi boots up properly. Anything above an `over_voltage=6` will not be benefit you.
+Truth is, you can start with `over_voltage=2` (+0.05 V) then increase it by a step of 1 until the Raspberry Pi boots up properly.
 
 **Note:** Every `over_voltage` increase represents a voltage-load increase of $over\_voltage * 0.025V$. For instance, when `over_voltage=3`, total voltage load increases by 0.075 V.
