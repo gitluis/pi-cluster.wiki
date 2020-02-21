@@ -6,7 +6,7 @@
 
 # Raspberry Pi Cluster
 
-This wiki provides a [full guide]() on how to build a small-sized and portable cluster of credit-card sized Raspberry Pi computer boards.
+This wiki provides a [full guide](Cluster-Guide) on how to build a small-sized and portable cluster of credit-card sized Raspberry Pi computer boards.
 
 <img src="https://images.ctfassets.net/tvfg2m04ppj4/5LhT20PZvvANcXRAEvkd6v/cf8adcc5c652c0be55acbb7cabec806e/assembly_4.jpg?w=800" width="400px"/>
 
@@ -22,9 +22,13 @@ A Raspberry Pi is credit-card sized, low-cost and high-performance computer boar
 
 A Raspberry Pi is a small-sized computer compared to a full desktop computer. With the latest release of the Raspberry Pi 4 Model B which now offers the choice of bigger memory (RAM) sizes of 1GB, 2GB or 4GB than it's previous versions, we can barely tell the difference since you can do the same tasks you would do in a regular computer.
 
-Although that is the case, the one major difference is in their [**central processing unit (CPU)**](https://www.tutorialspoint.com/computer_fundamentals/computer_cpu.htm). Processors (CPUs) in full-desktop computers are based off an [x86 architecture](https://www.techopedia.com/definition/5334/x86-architecture) mainly built by [Intel](https://www.intel.com/) or [AMD](https://www.amd.com/) while processors in a Raspberry Pi are based off an [ARM](https://www.techopedia.com/definition/14875/arm-processor) architecture design bought and built by other companies. Since the architecture is different, operating system (OS) support is also different. That means an OS released for x86 arch will not fully support ARM-based processors, the difference in processor speed, RAM size, video cards (GFx), among other.
+Although that is the case, the one major difference is in their [**central processing unit (CPU)**](https://www.tutorialspoint.com/computer_fundamentals/computer_cpu.htm).
 
-You can still use a Raspberry Pi as your main computer and would still be able to accomplish almost the same as in a full-desktop PC if the desired operating system supports ARM processors. There is a whole open world when it comes to using a Raspberry Pi. Check out some cool and fun projects at [https://projects.raspberrypi.org](https://projects.raspberrypi.org/en).
+Processors (CPUs) in full-desktop computers are based off an [x86 architecture](https://www.techopedia.com/definition/5334/x86-architecture) mainly built by [Intel](https://www.intel.com/) or [AMD](https://www.amd.com/) while processors in small circuit boards such as the Raspberry Pi are based off an [ARM architecture ](https://www.techopedia.com/definition/14875/arm-processor) design bought and built by other companies. 
+
+It is worth mentioning that operating system (OS) support is also different given each architecture has it's own instruction set architecture (ISA). That means an OS released to support a x86 architecture will not support ARM-based processors mainly because the ISA with which the OS is built with is different.
+
+You can still use a Raspberry Pi as your main computer and would still be able to accomplish almost the same as in a full-desktop PC if the desired operating system supports ARM processors. There is a whole open world when it comes to using a Raspberry Pi. I encourage you to check out some cool and fun projects at [https://projects.raspberrypi.org](https://projects.raspberrypi.org/en).
 
 <img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="100px" height="100px"/>
 <img src="https://cloud.githubusercontent.com/assets/10035308/22178091/cf7ebdf8-dfe2-11e6-9d19-f7bd06cc7751.png" width="100px" height="100px"/>
