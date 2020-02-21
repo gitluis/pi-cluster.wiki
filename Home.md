@@ -3,6 +3,7 @@
 <img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="100px" height="100px"/>
 <img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="100px" height="100px"/>
 
+
 # Raspberry Pi Cluster
 This wiki provides a [full guide]() on how to build a small-sized and portable cluster of credit-card sized Raspberry Pi computer boards.
 
