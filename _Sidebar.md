@@ -6,7 +6,6 @@
 ## [Getting Started](Getting-Started)
 
 * [Hardware](Hardware)
-* [Overclocking](Overclocking)
 * [Software](Software)
 * [Formatting SD Cards](Formatting-SD-Cards)
 * [Install Raspbian](Install-Raspbian)
