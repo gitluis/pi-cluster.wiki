@@ -15,7 +15,7 @@
 
 ## [Cluster Guide](Cluster-Guide)
 
-* [Installation](Installation)
+* [Install OS](Install-OS)
 * [The Pi Network](The-Pi-Network)
 * [Cluster Security](Cluster-Security)
 * [Single Node Setup](Single-Node-Setup)
