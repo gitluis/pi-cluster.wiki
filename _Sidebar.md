@@ -12,6 +12,7 @@
 * [Installing NOOBS](Installing-NOOBS)
 * [Installing Raspbian](Installing-Raspbian)
 * [Internet Connection](Internet-Connection)
+* [Software Updates](Software-Updates)
 * [Front-end Desktop](Front-end-Desktop)
 
 ## [Cluster Guide](Cluster-Guide)
