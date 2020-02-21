@@ -5,6 +5,7 @@
 
 Raspbian can be installed the same way you write any other operating system image. For a full guide, refer to Raspberry Pi Foundation's [full guide here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) on how to install Raspbian.
 
+
 ## How-to Install Raspbian
 
 1. Format your microSD card ([how-to](Formatting-SD-Cards))
@@ -15,13 +16,6 @@ Raspbian can be installed the same way you write any other operating system imag
 1. Done
 
 
-## Software Upgrades
+## Software Updates
 
-After the OS is installed in your Raspberry Pi, both, hardware and software needs to be updated and possibly upgraded to any recent firmware and operating system updates (if any). Your Raspberry Pi will need to be connected to the internet via Ethernet or WiFi.
-
-Open a Terminal window (Ctrl+Alt+T) and run the following commands to fully update and upgrade your Raspberry Pi.
-
-```cli
-sudo apt update -y
-sudo apt full-upgrade -y
-```
+Refer to the [Software Updates](Software-Updates) wiki page.
