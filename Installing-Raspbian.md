@@ -1,4 +1,4 @@
-<img src="https://i.pinimg.com/originals/a4/29/ff/a429ff063cbd4a5760c352cf98c51351.png" width="100px" height="115px"/>
+<img src="https://www.raspberrypi.org/app/uploads/2015/08/raspbian"/>
 
 
 # Installing Raspbian
