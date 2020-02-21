@@ -1,4 +1,4 @@
-# Read/Write OS Images
+# Read & Write OS Images
 
 Operating system images are similar but different from zipped files. Similar because contents are "packaged" but different because an image cannot be extracted like a zipped file.
 
