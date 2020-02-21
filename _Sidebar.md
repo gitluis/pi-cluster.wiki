@@ -9,6 +9,8 @@
 * [Software](Software)
 * [Formatting SD Cards](Formatting-SD-Cards)
 * [Read & Write Images](Read-&-Write-OS-Images)
+* [Installing NOOBS](Installing-NOOBS)
+* [Installing Raspbian](Installing-Raspbian)
 * [Software Upgrades](Software-Upgrades)
 * [Desktop Environment](Desktop-Environment)
 * [WiFi Network](WiFi-Network)
