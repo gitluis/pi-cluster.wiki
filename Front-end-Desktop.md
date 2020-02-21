@@ -1,28 +1,29 @@
+<img src="https://image.flaticon.com/icons/svg/2482/2482403.svg" width="100px" height="100px"/>
+<img src="https://image.flaticon.com/icons/svg/888/888929.svg" width="100px" height="100px"/>
+
+
 # Front-end Desktop
 
 ## Ubuntu Desktop Environment
-_NOT FULLY TESTED YET_. Use one of the following commands to install a desired Ubuntu desktop environment:
 
-
-```shell
+1. Use one of the following commands to install a desired Ubuntu desktop environment:
+```cli
 sudo apt install ubuntu-desktop
 sudo apt install ubuntu-bungie-desktop
 sudo apt install lubuntu-desktop
 sudo apt install xubuntu-desktop
 ```
 
-__Note:__ If it asks for a display manager, select the bottom or last option
+**Note**: If it asks for a display manager, select the bottom or last option
 
-Reboot board
-
-```shell
+2. Reboot board
+```cli
 shutdown -r now
 ```
 
-If desktop does not start up, start it manually as follows:
-
-```shell
+3. If desktop does not start up, start it manually as follows:
+```cli
 startx
 ```
 
-Upon boot, at the login screen, select desktop session you installed!
+4. Upon boot, at the login screen, **select the desktop session you just installed**!
