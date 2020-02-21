@@ -38,7 +38,7 @@ You can find the full specification list at the Raspberry Pi official website [h
 ## Pi Information & Overclocking Limitations
 
 | Status      | CPU Speed       | GPU Speed     | Over Voltage |
-|-------------|-----------------|---------------|--------------|
+|:------------|:----------------|:--------------|:-------------|
 | Stock       | 1.5 GHz         | 500 MHz       | =1           |
 | Overclocked | 2.147 GHz (max) | 750 MHz (max) | =6           |
 
