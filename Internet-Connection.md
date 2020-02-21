@@ -71,8 +71,6 @@ sudo iwlist wlan0 scan
 sudo touch /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 
-Refer to [en.wikipedia.org/wiki/ISO_3166-1](https://en.wikipedia.org/wiki/ISO_3166-1) for your specific country code.
-
 3. Generate an encrypted pre-shared key (psk)
 ```cli
 wpa_passphrase "<network ssid>" >> /etc/wpa_supplicant/wpa_supplicant.conf
@@ -90,6 +88,8 @@ network={
     key_mgmt=WPA-PSK
 }
 ```
+
+Refer to [en.wikipedia.org/wiki/ISO_3166-1](https://en.wikipedia.org/wiki/ISO_3166-1) for your specific country code.
 
 4. Re-configure the network interface
 ```python
