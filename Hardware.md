@@ -1,8 +1,12 @@
 <img src="https://image.flaticon.com/icons/svg/2422/2422428.svg" width="100px" height="100px"/>
 
+
 # Hardware
 
-## Raspberry Pi 4 Model B - Specifications
+//
+
+
+## Raspberry Pi 4 Model B Specifications
 
 * Broadcom BCM2711, Quad core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz
 * 1GB, 2GB or 4GB LPDDR4-3200 SDRAM (depending on model)
@@ -20,7 +24,6 @@
 Full Specifications: [Here](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/)
 
 
-
 ## Overclocking Raspberry Pi
 **OVERCLOCK AT YOUR OWN RISK!**
 
@@ -33,7 +36,7 @@ Full Specifications: [Here](https://www.raspberrypi.org/products/raspberry-pi-4-
 * CPU, RAM & USB Heatsinks
 * Small Fan (mounted on top of raspberry pi)
 
-Heatsinks and fan "hats" may vary for each Raspberry Pi version.
+Heat sinks and fan "hats" may vary for each Raspberry Pi version.
 
 ### Known Overclocking Limitations
 * Max Voltage: 6 V
@@ -41,6 +44,7 @@ Heatsinks and fan "hats" may vary for each Raspberry Pi version.
 * Max GPU speed: 750 Mhz
 
 ### How-to Overclock
+
 Insert microSD card to a PC and open file `config.txt`, then add the following under your Raspberry Pi version section noted as [piX] where X is the version:
 
 ```python
