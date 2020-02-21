@@ -3,6 +3,9 @@
 
 # Internet Connection
 
+This section cover the how-to connect to the internet via Ethernet and WiFi (wireless).
+
+
 ## Ethernet Connection
 
 //
