@@ -37,10 +37,18 @@ You can find the full specification list at the Raspberry Pi official website [h
 
 ## Pi Information & Overclocking Limitations
 
-| Status      | CPU Speed       | GPU Speed     | Over Voltage |
-|:------------|:----------------|:--------------|:-------------|
-| Stock       | 1.5 GHz         | 500 MHz       | =0           |
-| Overclocked | 2.147 GHz (max) | 750 MHz (max) | =6           |
+Official information: [Overclocking options in config.txt](https://www.raspberrypi.org/documentation/configuration/config-txt/overclocking.md)
+
+| Status      | CPU Speed | GPU Speed | Over Voltage |
+|:------------|:----------|:----------|:-------------|
+| Default     | 1500 MHz  | 500 MHz   | =0           |
+| Overclocked | 2147 MHz  | 750 MHz   | =6           |
+
+### `over_voltage`
+
+CPU/GPU core voltage adjustment. [-16,8] equates to [0.8V,1.4V] with 0.025V steps. In other words, specifying -16 will give 0.8V as the GPU/core voltage, and specifying 8 will give 1.4V. For defaults see table below. **Values above 6 are only allowed when `force_turbo` is specified: this sets the warranty bit if `over_voltage_*` is also set.**
+
+This means that if `force_turbo` is specified (whether it is 0 or 1) and the `over_voltage` is set **above 6** then the `warranty` bit is set, thus **voiding your Raspberry Pi warranty**.
 
 ## Overclocking
 
