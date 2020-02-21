@@ -1,3 +1,5 @@
+<img src="https://image.flaticon.com/icons/svg/713/713715.svg" width="100px" height="100px"/>
+
 # Formatting SD Cards
 
 Formatting an SD card depends on the type of operating system you are using. Whether you use Linux, Windows or Max is not the issue, the issue comes in the method on how to format the SD card which is different per operating system. Thus, for formatting steps refer to the Full Guide below.
