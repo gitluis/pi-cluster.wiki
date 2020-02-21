@@ -15,7 +15,7 @@
 
 ## Manual WiFi Setup
 
-This section covers multiple ways that I have tried to setup WiFi manually on the Pi 4 Model B. Although it was unsuccessful, sharing knowledge is key. I only tried this because router was way far from where I was working 😄!
+This section covers multiple ways that I have tried to setup WiFi manually on the Pi 4 Model B. Although these attempts were unsuccessful, sharing knowledge is key and you may know the answer. I only tried this because router was way far from where I was working 😄!
 
 ### WiFi Network
 > Does not work properly yet.
