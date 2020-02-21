@@ -1,4 +1,4 @@
-<img src="https://image.flaticon.com/icons/svg/713/713715.svg" width="100px" height="100px"/>
+<img src="https://image.flaticon.com/icons/svg/2489/2489788.svg" width="100px" height="100px"/>
 
 # Formatting SD Cards
 
