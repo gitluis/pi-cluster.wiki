@@ -1,7 +1,7 @@
 <img src="https://image.flaticon.com/icons/svg/2526/2526509.svg" width="100px" height="100px"/>
 
 
-# WiFi Network
+# Internet Connection
 
 ## Ethernet Connection
 
