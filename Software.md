@@ -13,7 +13,7 @@ There are multiple operating systems that you can install into your raspberry bo
 ## Third-Party Operating Systems
 Third-party OS for the Raspberry Pi are available for download at [raspberrypi.org/downloads](https://www.raspberrypi.org/downloads/).
 
-## I strongly recommend NOOBS or Raspbian
+### I strongly recommend NOOBS or Raspbian
 If all of this is new to you, I encourage you to choose NOOBS.
 - [NOOBS](https://www.raspberrypi.org/downloads/noobs/) is an easy operating system installer for beginners.
 - [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) is an image of the Raspbian operating system in which the OS is already pre-installed.
