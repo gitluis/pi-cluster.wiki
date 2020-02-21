@@ -3,7 +3,7 @@
 
 # Installing NOOBS
 
-The following is a quick step-by-step procedure on how to install NOOBS Raspbian installer into a [microSD card](https://en.wikipedia.org/wiki/SD_card).
+This section provides a quick step-by-step procedure on how to install NOOBS Raspbian installer into a [microSD card](https://en.wikipedia.org/wiki/SD_card). For a full guide, refer to Raspberry Pi Foundation's [full guide here](https://www.raspberrypi.org/documentation/installation/noobs.md) on how to install NOOBS.
 
 1. Format your microSD card ([how-to](Formatting-SD-Cards))
 1. Download [NOOBS](https://www.raspberrypi.org/downloads/noobs/)
@@ -14,8 +14,6 @@ The following is a quick step-by-step procedure on how to install NOOBS Raspbian
 1. When in the OS selection menu, select **Raspbian**
 1. Follow the installation instructions
 1. Done
-
-Full Guide: https://www.raspberrypi.org/documentation/installation/noobs.md
 
 ## Software Upgrades
 
