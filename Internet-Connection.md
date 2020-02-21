@@ -59,7 +59,7 @@ Reference: https://linuxconfig.org/etcnetworkinterfacesto-connect-ubuntu-to-a-wi
 ### WPA WiFi Network
 > Does not work properly yet.
 
-An attempt to configure a WPA-based wireless network manually.
+An attempt to configure WiFi Protected Access (WPA) based wireless network manually on Linux-based operating systems.
 
 1. Scan networks
 ```cli
