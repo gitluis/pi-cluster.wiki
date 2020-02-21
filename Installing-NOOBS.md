@@ -13,3 +13,14 @@ The following is a quick step-by-step procedure on how to install the NOOBS Rasp
 1. Done
 
 Full Guide: https://www.raspberrypi.org/documentation/installation/noobs.md
+
+## Software Upgrades
+
+After the OS is installed in your Raspberry Pi, both, hardware and software needs to be updated and possibly upgraded to any recent firmware and operating system updates (if any). Your Raspberry Pi will need to be connected to the internet via Ethernet or WiFi.
+
+Open a Terminal window (Ctrl+Alt+T) and run the following commands to fully update and upgrade your Raspberry Pi.
+
+```sh
+sudo apt update -y
+sudo apt full-upgrade -y
+```
