@@ -13,12 +13,15 @@ The purpose of this Wiki is to provide a [full guide](Cluster-Guide) on how to b
 
 ## What is a Raspberry Pi?
 
-A Raspberry Pi is credit-card sized, low-cost and high-performance computer board. This device enables people to explore computing, programming and is capable of doing everything you would expect a desktop or full-sized computer to do; that is browsing the internet, playing video games, working on spreadsheets, word processing and playing high-definition video.
+A Raspberry Pi is credit-card sized, low-cost and high-performance computer board. This little device is capable of doing everything you would expect a desktop or full-sized computer to do; that is browsing the internet, playing video games, working on spreadsheets, word processing and playing high-definition video.
 
 [<img src="https://www.raspberrypi.org/homepage-9df4b/static/f1682eef7da7e8d989662d147f48977c/7fd5d/f532739a-171e-4aa0-b9f3-d05e20710b69_raspberry-pi-4-model-b.jpg" width="400px"/>](https://www.raspberrypi.org/)
 
 
 ## How is a Raspberry Pi different from a Computer?
+
+### TODO
+Ivan's suggestion: Explain a little bit more about ARM processors
 
 A Raspberry Pi is a small-sized computer compared to a full desktop computer. With the latest release of the Raspberry Pi 4 Model B which now offers the choice of bigger memory (RAM) sizes of 1GB, 2GB or 4GB than it's previous versions, we can barely tell the difference since you can do the same tasks you would do in a regular computer.
 
