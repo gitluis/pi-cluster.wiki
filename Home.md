@@ -3,20 +3,16 @@
 <img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="100px" height="100px"/>
 <img src="https://cloud.githubusercontent.com/assets/10035308/22178093/cf7ecf00-dfe2-11e6-8fb3-dab3b1e17f7d.png" width="100px" height="100px"/>
 
-
-
 # Raspberry Pi Cluster
 This wiki provides a [full guide]() on how to build a small-sized and portable cluster of credit-card sized Raspberry Pi computer boards.
 
 <img src="https://images.ctfassets.net/tvfg2m04ppj4/5LhT20PZvvANcXRAEvkd6v/cf8adcc5c652c0be55acbb7cabec806e/assembly_4.jpg?w=800" width="400px"/>
 
 
-
 ## What is a Raspberry Pi?
 A Raspberry Pi is credit-card sized, low-cost and high-performance computer board. This device enables people to explore computing, programming and is capable of doing everything you would expect a desktop or full-sized computer to do; that is browsing the internet, playing video games, working on spreadsheets, word processing and playing high-definition video.
 
 [<img src="https://www.raspberrypi.org/homepage-9df4b/static/f1682eef7da7e8d989662d147f48977c/7fd5d/f532739a-171e-4aa0-b9f3-d05e20710b69_raspberry-pi-4-model-b.jpg" width="400px"/>](https://www.raspberrypi.org/)
-
 
 
 ## How is a Raspberry Pi different from a Computer?
