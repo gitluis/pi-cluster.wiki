@@ -7,11 +7,11 @@
 
 * [Hardware](Hardware)
 * [Software](Software)
-* [WiFi Network](WiFi-Network)
 * [Formatting SD Cards](Formatting-SD-Cards)
 * [Read & Write Images](Read-&-Write-OS-Images)
 * [Installing NOOBS](Installing-NOOBS)
 * [Installing Raspbian](Installing-Raspbian)
+* [WiFi Network](WiFi-Network)
 * [Front-end Desktop](Front-end-Desktop)
 
 ## [Cluster Guide](Cluster-Guide)
