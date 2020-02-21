@@ -4,9 +4,9 @@
 <img src="https://image.flaticon.com/icons/svg/2/2235.svg" width="100px" height="100px"/>
 
 # Software
-Raspberry Pi is a small computer that needs an operating system (OS) to operate just like you may probably have a copy of Windows OS installed in your computer. There are multiple operating systems that you can install into your raspberry board, however, the official operating system is [**Raspbian**](https://www.raspberrypi.org/downloads/raspbian/).
+Raspberry Pi is a small computer that needs an operating system (OS) to operate just like you may probably have a copy of Windows OS installed in your computer. An OS is also software that supports and performs the basic functions of a computer.
 
-Raspbian is a Debian-based Linux distribution specifically designed and optimized for the low-performance hardware of the Raspberry Pi.
+There are multiple operating systems that you can install into your raspberry board, however, the official operating system is [**Raspbian**](https://www.raspberrypi.org/downloads/raspbian/). Raspbian is a Debian-based Linux distribution specifically designed and optimized for the low-performance hardware of the Raspberry Pi.
 
 <img src="https://www.raspberrypi.org/app/uploads/2016/09/origdesk.jpg" width="60%"/>
 
