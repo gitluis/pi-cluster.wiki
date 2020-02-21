@@ -11,7 +11,7 @@
 * [Read & Write Images](Read-&-Write-OS-Images)
 * [Installing NOOBS](Installing-NOOBS)
 * [Installing Raspbian](Installing-Raspbian)
-* [WiFi Network](WiFi-Network)
+* [Internet Connection](Internet-Connection)
 * [Front-end Desktop](Front-end-Desktop)
 
 ## [Cluster Guide](Cluster-Guide)
