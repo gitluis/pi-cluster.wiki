@@ -8,7 +8,7 @@ Describe the following:
 * Cost & Specs
 
 
-## Raspberry Pi 4 Model B Specifications
+## Pi 4 Model B
 
 * Broadcom BCM2711, Quad core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz
 * 1GB, 2GB or 4GB LPDDR4-3200 SDRAM (depending on model)
@@ -29,20 +29,18 @@ You can find the full specification list at the Raspberry Pi official website [h
 # Raspberry Pi Overclocking
 **OVERCLOCK AT YOUR OWN RISK!**
 
-## General Raspberry Pi Information
-* Stock CPU speed: 1.5 GHz
-* Stock GPU speed: 500 Mhz
-
 ## Overclocking Requirements
 * CPU, RAM & USB Heatsinks
 * Small Fan (mounted on top of raspberry pi)
 
 **Note**: Heat sinks and fan "hats" may vary for each Raspberry Pi version.
 
-## Known Overclocking Limitations
-* Max Over Voltage: 6
-* Max CPU speed: 2.147 GHz
-* Max GPU speed: 750 Mhz
+## Pi Information & Overclocking Limitations
+
+| Status      | CPU Speed       | GPU Speed     | Over Voltage |
+|-------------|-----------------|---------------|--------------|
+| Stock       | 1.5 GHz         | 500 MHz       | =1           |
+| Overclocked | 2.147 GHz (max) | 750 MHz (max) | =6           |
 
 ## Overclocking
 
