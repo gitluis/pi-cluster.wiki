@@ -1,3 +1,6 @@
+<img src="https://www.raspberrypi.org/app/uploads/2015/08/noobs.png"/>
+
+
 # Installing NOOBS
 
 The following is a quick step-by-step procedure on how to install the NOOBS Raspbian installer into a [microSD card](https://en.wikipedia.org/wiki/SD_card).
