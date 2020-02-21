@@ -13,11 +13,11 @@
 //
 
 
-### Manual WiFi Setup
+## Manual WiFi Setup
 
 This section covers multiple ways that I have tried to setup WiFi manually on the Pi 4 Model B. Although it was unsuccessful, sharing knowledge is key. I only tried this because router was way far from where I was working 😄!
 
-#### WiFi Network
+### WiFi Network
 > **NOT FULLY TESTED YET!**
 
 An attempt to configure wireless network manually on Linux-based operating systems.
