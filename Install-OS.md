@@ -1,7 +1,3 @@
 # Install OS
 
-Explain here:
-* Which OS to install
-    * Why this OS and not another?
-* How to install it in all Pi's for the cluster
-    * don't forget the install once, read image and write image
+Describe how to install NOOBS (which we've already done in diff page) and how to replicate it to other Pi's microSD cards.
