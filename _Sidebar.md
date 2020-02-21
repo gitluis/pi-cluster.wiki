@@ -8,7 +8,7 @@
 * [Hardware](Hardware)
 * [Software](Software)
 * [Formatting SD Cards](Formatting-SD-Cards)
-* [Read/Write OS Images](Read/Write-OS-Images)
+* [Read/Write Images](Read/Write-OS-Images)
 * [Software Upgrades](Software-Upgrades)
 * [Desktop Environment](Desktop-Environment)
 * [WiFi Network](WiFi-Network)
