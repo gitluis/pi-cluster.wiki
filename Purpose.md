@@ -1,5 +1,4 @@
-<img src="https://image.flaticon.com/icons/svg/2286/2286719.svg" width="100px" height="100px"/>
-<img src="https://image.flaticon.com/icons/svg/2103/2103607.svg" width="100px" height="100px"/>
+<img src="https://image.flaticon.com/icons/svg/2104/2104715.svg" width="100px" height="100px"/>
 
 # Purpose
 
