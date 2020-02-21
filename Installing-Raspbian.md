@@ -3,7 +3,7 @@
 
 # Installing Raspbian
 
-Raspbian can be installed the same way you install any other operating system image.
+Raspbian can be installed the same way you _write_ any other operating system image.
 
 1. Format your microSD card
 1. Download an image of [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)
