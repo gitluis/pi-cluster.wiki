@@ -1,3 +1,5 @@
+<img src="https://image.flaticon.com/icons/svg/2422/2422428.svg" width="100px" height="100px"/>
+
 # Hardware
 
 ## Raspberry Pi 4 Model B - Specifications
