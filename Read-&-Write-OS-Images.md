@@ -16,7 +16,7 @@ Refer to Raspberry Pi Foundation's [full guide here](https://www.raspberrypi.org
 
 ## Flash Images
 
-1. Format your microSD card
+1. Format your microSD card ([how-to](Formatting-SD-Cards))
 1. Download [balenaEtcher](https://www.balena.io/etcher/)
 1. Open balenaEtcher
 1. Select the OS image
@@ -26,7 +26,7 @@ Refer to Raspberry Pi Foundation's [full guide here](https://www.raspberrypi.org
 
 ## Write Images
 
-1. Format your microSD card
+1. Format your microSD card ([how-to](Formatting-SD-Cards))
 1. Download [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/)
 1. Open Win32 Disk Imager
 1. Select the Image File (blue folder to browse)
