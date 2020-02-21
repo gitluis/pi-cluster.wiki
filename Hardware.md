@@ -3,7 +3,7 @@
 
 # Hardware
 
-Describe the following:
+Describe the following (in a table):
 * Different Raspberry Pi's
 * Link each to full specs
 * Cost of each RPI
@@ -12,13 +12,13 @@ Describe the following:
 # Raspberry Pi Overclocking
 **OVERCLOCK AT YOUR OWN RISK!**
 
-## Overclocking Requirements
+## Requirements
 * CPU, RAM & USB Heatsinks
 * Small Fan (mounted on top of raspberry pi)
 
 **Note**: Heat sinks and fan "hats" may vary for each Raspberry Pi version.
 
-## Pi Information & Overclocking Limitations
+## Information & Limitations
 
 Official information: [Overclocking options in config.txt](https://www.raspberrypi.org/documentation/configuration/config-txt/overclocking.md)
 
