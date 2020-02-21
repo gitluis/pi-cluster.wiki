@@ -3,7 +3,9 @@
 
 # Hardware
 
-//
+Describe the following:
+* Different Raspberry Pi's
+* Cost & Specs
 
 
 ## Raspberry Pi 4 Model B Specifications
