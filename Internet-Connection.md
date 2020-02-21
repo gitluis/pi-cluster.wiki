@@ -8,12 +8,28 @@ This section cover the how-to connect to the internet via Ethernet and WiFi (wir
 
 ## Ethernet Connection
 
-//
+Requirements:
+* <img src="https://image.flaticon.com/icons/svg/361/361390.svg" width="20px" height="20px"/> Internet access (router)
+* <img src="https://image.flaticon.com/icons/svg/403/403084.svg" width="20px" height="20px"/> An Ethernet cable
+
+Steps to connect:
+1. Make sure that your router is connected to the internet.
+2. Connect one (1) Ethernet cable end to your Raspberry Pi and the other end to your router.
+3. Access [https://github.com/gitluis/rpi-cluster](https://github.com/gitluis/rpi-cluster) through the web browser.
+4. If page shows up, you have successfully connected your board to the internet.
+5. If page _did not_ show up, check that your router is connected to the internet.
+6. Done
+
+Troubleshooting:
+* [How to Fix Your Internet Connection: 15 Steps (with Pictures)](https://www.wikihow.com/Fix-Your-Internet-Connection)
 
 
 ## WiFi Connection
 
 //
+
+Troubleshooting:
+* [Rasp. Pi Foundation - Wireless connectivity](https://www.raspberrypi.org/documentation/configuration/wireless/README.md)
 
 
 ## Manual WiFi Setup
