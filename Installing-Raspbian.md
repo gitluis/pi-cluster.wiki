@@ -3,7 +3,9 @@
 
 # Installing Raspbian
 
-Raspbian can be installed the same way you _write_ any other operating system image.
+Raspbian can be installed the same way you _write_ any other operating system image. For a full guide, refer to Raspberry Pi Foundation's [full guide here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) on how to install Raspbian.
+
+## How-to Install Raspbian
 
 1. Format your microSD card ([how-to](Formatting-SD-Cards))
 1. Download an image of [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)
@@ -12,7 +14,6 @@ Raspbian can be installed the same way you _write_ any other operating system im
 1. Boot up your Raspberry Pi
 1. Done
 
-Full Guide: https://www.raspberrypi.org/documentation/installation/installing-images/README.md
 
 ## Software Upgrades
 
