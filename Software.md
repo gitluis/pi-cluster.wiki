@@ -1,15 +1,20 @@
+<img src="https://cloud.githubusercontent.com/assets/10035308/22178091/cf7ebdf8-dfe2-11e6-9d19-f7bd06cc7751.png" width="100px" height="100px"/>
+<img src="https://image.flaticon.com/icons/svg/226/226772.svg" width="100px" height="100px"/>
+<img src="https://image.flaticon.com/icons/svg/888/888882.svg" width="100px" height="100px"/>
+<img src="https://image.flaticon.com/icons/svg/2/2235.svg" width="100px" height="100px"/>
+
 # Software
-Raspberry Pi is a small computer that needs an operating system (OS) to operate just like you may probably have a copy of Windows OS installed in your computer. There are multiple operating systems that you can install into your raspberry board, however, the official operating system for the Raspberry Pi is **Raspbian**.
+Raspberry Pi is a small computer that needs an operating system (OS) to operate just like you may probably have a copy of Windows OS installed in your computer. There are multiple operating systems that you can install into your raspberry board, however, the official operating system is [**Raspbian**](https://www.raspberrypi.org/downloads/raspbian/).
 
-<img src="https://www.raspberrypi.org/app/uploads/2016/09/origdesk.jpg" width="75%"/>
+Raspbian is a Debian-based Linux distribution specifically designed and optimized for the low-performance hardware of the Raspberry Pi.
 
-Raspbian is a Debian-based linux distribution specifically designed and optimized for the low-performance hardware of the Raspberry Pi.
+<img src="https://www.raspberrypi.org/app/uploads/2016/09/origdesk.jpg" width="60%"/>
 
 ## Third-Party Operating Systems
 Third-party OS for the Raspberry Pi are available for download at [raspberrypi.org/downloads](https://www.raspberrypi.org/downloads/).
 
 ## I strongly recommend NOOBS or Raspbian
-If you are new to this, go with NOOBS.
+If all of this is new to you, I encourage you to choose NOOBS.
 - [NOOBS](https://www.raspberrypi.org/downloads/noobs/) is an easy operating system installer for beginners.
 - [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) is an image of the Raspbian operating system in which the OS is already pre-installed.
 
