@@ -3,7 +3,7 @@
 
 # Internet Connection
 
-This section covers how-to connect to the internet via Ethernet and WiFi (wireless) on your Raspberry Pi.
+This section covers how-to set up and connect to the internet on your Raspberry Pi.
 
 * [Ethernet Connection](#ethernet-connection)
 * [WiFi Connection](#wifi-connection)
@@ -152,9 +152,9 @@ sudo reboot
 
 #### How can I install Netplan without an internet connection?
 
-Keep in mind that if you cannot connect to the internet and you are not using Ubuntu 18.04 LTS (which comes with Netplan installed by default) then you will have to install Netplan first. However, if you are not or cannot connect to the internet via Ethernet, how will you download and install Netplan?
+Keep in mind that if you are not using Ubuntu 18.04 LTS which comes with Netplan installed by default then you will have to install Netplan first. However, if you are not or cannot connect to the internet via Ethernet, _how will you download and install Netplan?_
 
-For such specific cases I would recommend attempting to configure your network with the previous guides (above). If none of them worked out for you, I would suggest switching to Ubuntu 18.04 LTS or a newer version.
+For such specific cases I would recommend attempting to configure your network with the previous guides (above). If none of them worked out for you, I would suggest to stick to Raspbian with Desktop in which network can be set up easily or switch to Ubuntu 18.04 LTS or a newer version.
 
 
 ### Getting network details
@@ -194,9 +194,11 @@ network:
   ethernets:
     enp3s0:
       addresses:
-        - 192.168.0.25
+        - 192.168.0.25/24
       gateway4: 192.168.0.1
 ```
+
+For your IP address mask value, e.g. your `Subnet Mask` is `255.255.255.0` then the IP address mask is `xxx.xxx.xxx.xxx/24` as specified above, refer to [this guide here](https://www.aelius.com/njh/subnet_sheet.html) for more details.
 
 Now refer to [Network configuration](#network-configuration) to apply the new configuration.
 
@@ -228,14 +230,16 @@ network:
     wlp2s0b1:
       dhcp4: no
       dhcp6: no
-      addresses: [192.168.0.25]
+      addresses: [192.168.0.25/24]
       gateway4: 192.168.0.1
       access-points:
         "network_ssid_name":
           password: "**********"
 ```
 
-Don't forget to replace `"network_ssid_name` with your network SSID and `password` with your network's passphrase key or pre-shared key password.
+For your IP address mask value, e.g. your `Subnet Mask` is `255.255.255.0` then the IP address mask is `xxx.xxx.xxx.xxx/24` as specified above, refer to [this guide here](https://www.aelius.com/njh/subnet_sheet.html) for more details.
+
+Don't forget to replace `"network_ssid_name"` with your network SSID and `"**********"` with your network's passphrase key or pre-shared key password.
 
 Now refer to [Network configuration](#network-configuration) to apply the new configuration.
 
