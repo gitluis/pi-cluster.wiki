@@ -32,75 +32,47 @@ Troubleshooting:
 * [Rasp. Pi Foundation - Wireless connectivity](https://www.raspberrypi.org/documentation/configuration/wireless/README.md)
 
 
-## Manual WiFi Setup
+## Setting WiFi Network via the Command Line Interface (CLI)
 
-This section covers multiple ways that I have tried to setup WiFi manually on the Pi 4 Model B. Although these attempts were unsuccessful, sharing knowledge is key and you may know the answer. I only tried this because router was way far from where I was working 😄!
+An attempt to configure WiFi Protected Access (WPA) based wireless network interfaces manually on Linux-based operating systems.
 
-### WiFi Network
-> Does not work properly yet.
+### Using raspi-config
 
-An attempt to configure wireless network manually on Linux-based operating systems.
+Run `sudo raspi-config` and select the **Network Options** item from the menu, then the **Wi-fi** option. You will then set the Network SSID and the passphrase for the network.
 
-1. Scan wireless interfaces
-```cli
-sudo apt update
-nmcli -f ALL dev wifi
-```
+If you do not know the SSID of the network, the next section details how to list all available networks prior to running `raspi-config` command.
 
-2. Set up a DHCP network interface in `/etc/network/interfaces`
-```
-# wpa supplicant format
-auto wlan0
-iface wlan0 inet dhcp
-    wpa-ssid <network ssid>
-    wpa-psk <your wifi password or pre-shared key>
-```
-```
-# iwconfig format
-auto wlan0
-iface wlan0 inet dhcp
-    wireless-essid <network ssid>
-    wireless-mode Managed
-    wireless-key <your wifi password>
-```
 
-3. Bring network up/down or try restarting the network service
-```cli
-sudo ifconfig wlan0 down
-sudo ifconfig wlan0 up
-```
-```cli
-sudo service network-manager restart
-```
+### Getting WiFi network details
 
-Reference: https://linuxconfig.org/etcnetworkinterfacesto-connect-ubuntu-to-a-wireless-network
-
-### WPA WiFi Network
-> Does not work properly yet.
-
-An attempt to configure WiFi Protected Access (WPA) based wireless network manually on Linux-based operating systems.
-
-1. Scan networks
+To scan and list all available WiFi networks along with other useful information, run the following command in a terminal window
 ```cli
 sudo iwlist wlan0 scan
 ```
 
-2. Create config file
+Retrieve the following information from your WiFi Network:
+* 'ESSID:"testing" which is the name of the WiFi network
+* 'IE:IEEE 802.11i/WPA2 Version 1' which is the authentication method that such network uses.
+* The password for the wireless network (commonly found in the back of the router)
+
+You may proceed with `sudo raspi-config` after you know your network details. If `raspi-config` fails to connect the Pi to the desired network, the next section covers how to manually add such network to the Pi and connect to it.
+
+### Adding network details to Raspberry Pi
+
+1. Create a `wpa-supplicant` configuration file
 ```cli
-sudo touch /etc/wpa_supplicant/wpa_supplicant.conf
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 
-3. Generate an encrypted pre-shared key (psk)
+2. Generate an encrypted pre-shared key (psk)
 ```cli
 wpa_passphrase "<network ssid>" >> /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 
-`wpa_supplicant.conf` example:
-```conf
-ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-update_config=1
-country=<country-code-here>
+Enter the network SSID and WPA password or keyphrase then hit Enter again.
 
+Here is how `wpa_supplicant.conf` should look like so far:
+```conf
 network={
     ssid="network ssid"
     psk="encrypted pre-shared key"
@@ -108,12 +80,24 @@ network={
 }
 ```
 
+4. Add the following information at the top of the `wpa_supplicant.conf` file
+```conf
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=<country-code-here>
+```
+
 Refer to [en.wikipedia.org/wiki/ISO_3166-1](https://en.wikipedia.org/wiki/ISO_3166-1) for your specific country code.
 
-4. Re-configure the network interface
-```python
+5. Re-configure the network interface
+```cli
 sudo wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf
 wpa_cli -i wlan0 reconfigure
 ```
 
-Reference: https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
+6. Verify whether the Raspberry Pi has successfully connected to the internet using:
+```cli
+ifconfig wlan0
+```
+
+If `inet addr` displays an IP address beside it, the Raspberry PI is connected to the internet. Otherwise, please refer to the Raspberry Pi Foundation's [guideline](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md) on how to connect to WiFi via command line.
