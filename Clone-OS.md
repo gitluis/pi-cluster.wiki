@@ -1,4 +1,7 @@
-# Install OS
+<img src="https://image.flaticon.com/icons/svg/2126/2126739.svg" width="100px" height="100px"/>
+
+
+# Clone OS
 
 We will use Raspbian for this quick-guide on how to install an operating system then clone that image to your microSD cards so that you don't have to install the OS over and over (5+ times).
 
