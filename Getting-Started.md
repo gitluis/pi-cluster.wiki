@@ -5,7 +5,7 @@
 
 Each of the following sections is intended to prepare you for all of your needs during the build and configuration of your Pi-cluster.
 
-* [Hardware](Hardware) - contains general Pi hardware information, specifications, costs and overclocking (at your own risk)
+* [Hardware](Hardware) - contains general Pi hardware information, specifications, costs and overclocking
 * [Software](Software) - contains high-level operating system information
 * [Formatting SD Cards](Formatting-SD-Cards) - is a quick-guide on how to format SD cards
 * [Read & Write Images](Read-&-Write-OS-Images) - is a quick-guide on how to flash, write, and read operating system images
