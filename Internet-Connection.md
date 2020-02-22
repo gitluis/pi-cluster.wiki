@@ -54,7 +54,7 @@ sudo iwlist wlan0 scan
 
 Retrieve the following information from your WiFi Network:
 * 'ESSID:"testing" which is the name of the WiFi network
-* 'IE:IEEE 802.11i/WPA2 Version 1' which is the authentication method that such network uses.
+* 'IE:IEEE 802.11i/WPA2 Version 1' which is the authentication method that such network uses
 * The password for the wireless network (commonly found in the back of the router)
 
 Try [using raspi-config](#Using-raspi-config) after writing down the network details. If `raspi-config` fails to connect the Pi to the desired network, the next section covers how to manually add such network to the Pi and connect to it.
