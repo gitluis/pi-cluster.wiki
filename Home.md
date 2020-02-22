@@ -20,7 +20,7 @@ A Raspberry Pi a is credit-card sized, low-cost and high-performance computer bo
 
 ## How is a Raspberry Pi different from a Computer?
 
-TODO ---> Explain a little bit more about ARM processors
+**TODO ---> Explain a little bit more about ARM processors**
 
 A Raspberry Pi is a small-sized computer compared to a full desktop computer. With the latest release of the Raspberry Pi 4 Model B which now offers the choice of bigger memory (RAM) sizes of 1GB, 2GB or 4GB than it's previous versions, we can barely tell the difference since you can do the same tasks you would do in a regular computer.
 
