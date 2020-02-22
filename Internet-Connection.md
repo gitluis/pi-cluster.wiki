@@ -38,7 +38,7 @@ For troubleshooting possible wireless connectivity issues, refer to Raspberry Pi
 
 ## Setting WiFi Network via the Command Line Interface (CLI)
 
-An attempt to configure WiFi Protected Access (WPA) based wireless network interfaces manually on Linux-based operating systems.
+Guide to configure WiFi Protected Access (WPA) based wireless network interfaces manually on Linux-based operating systems.
 
 
 ### Using raspi-config
@@ -113,3 +113,48 @@ If `inet addr` displays an IP address beside it, the Raspberry PI is connected t
 
 
 ## Network configuration using Netplan
+
+As of Ubuntu 18.04 LTS, ubuntu has switched to [Netplan](https://netplan.io/) for configuring network interfaces. Netplan is a [YAML](https://en.wikipedia.org/wiki/YAML)-based configuration system that makes the process of configuring a network simple and very straightforward.
+
+### Install Netplan
+
+For those not using Ubuntu 18.04 LTS, you will have to manually install netplan
+```cli
+sudo apt update -y
+sudo apt install netplan
+```
+
+By default, it may be disabled, thus we have to enable it
+```cli
+echo "ENABLED=1" | sudo tee /etc/default/netplan
+```
+
+Reboot the computer for changes to take effect
+```cli
+sudo reboot
+```
+
+
+### Configuration
+
+Save your configuration files under `/etc/netplan/` with the `.yaml` extension
+```
+/etc/netplan/ens33-config.yaml
+```
+
+Run `sudo netplan apply` to apply such configuration. The configuration will be written to disk under `/etc/netplan/`
+
+
+### Set up network via DHCP using Netplan
+
+List all network interfaces
+```cli
+ip a
+```
+
+You typically have two (2) or more network interfaces:
+* First one is always **lo** which stands for loopback interface. This is a network interface that identifies the device and points to the local IP address of your system, most well known as 127.0.0.0/8 and also called **localhost**.
+* The second is the network interface we're looking for to configure whose name may vary between _eth0_, _ens33_, among others depending on your operating system.
+
+For now, let's assume your network interface name is **ens33**.
+
