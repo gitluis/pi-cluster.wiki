@@ -8,7 +8,17 @@ This section covers how-to connect to the internet via Ethernet and WiFi (wirele
 * [Ethernet Connection](#ethernet-connection)
 * [WiFi Connection](#wifi-connection)
 * [Setting WiFi Network via the Command Line Interface (CLI)](#setting-wifi-network-via-the-command-line-interface-cli)
+    * [Using raspi-config](#using-raspi-config)
+    * [Getting WiFi network details](#getting-wifi-network-details)
+    * [Adding network details to Raspberry Pi](#adding-network-details-to-raspberry-pi)
 * [Network configuration using Netplan](#network-configuration-using-netplan)
+    * [Install Netplan](#install-netplan)
+    * [Getting network details](#getting-network-details)
+    * [Set up network via DHCP](#set-up-network-via-dhcp)
+    * [Set up a static network](#set-up-a-static-network)
+    * [Set up an open wireless network (WiFi)](#set-up-an-open-wireless-network-wifi)
+    * [Set up a WPA-based wireless network](#set-up-a-wpa-based-wireless-network-wifi)
+    * [Network configuration](#configuration)
 
 
 ## Ethernet Connection
@@ -129,23 +139,25 @@ By default, it may be disabled, thus we have to enable it
 echo "ENABLED=1" | sudo tee /etc/default/netplan
 ```
 
-Reboot the computer for changes to take effect
+For Netplan, we will use the `NetworkManager` renderer. If you are unsure whether network manager service is installed in your computer, try the following:
+```cli
+sudo apt install network-manager
+```
+
+Reboot the system
 ```cli
 sudo reboot
 ```
 
 
-### Configuration
+#### How can I install Netplan without an internet connection?
 
-Save your configuration files under `/etc/netplan/` with the `.yaml` extension
-```
-/etc/netplan/ens33-config.yaml
-```
+Keep in mind that if you cannot connect to the internet and you are not using Ubuntu 18.04 LTS (which comes with Netplan installed by default) then you will have to install Netplan first. However, if you are not or cannot connect to the internet via Ethernet, how will you download and install Netplan?
 
-Run `sudo netplan apply` to apply such configuration. The configuration will be written to disk under `/etc/netplan/`
+For such specific cases I would recommend attempting to configure your network with the previous guides (above). If none of them worked out for you, I would suggest switching to Ubuntu 18.04 LTS or a newer version.
 
 
-### Set up network via DHCP using Netplan
+### Getting network details
 
 List all network interfaces
 ```cli
@@ -156,5 +168,89 @@ You typically have two (2) or more network interfaces:
 * First one is always **lo** which stands for loopback interface. This is a network interface that identifies the device and points to the local IP address of your system, most well known as 127.0.0.0/8 and also called **localhost**.
 * The second is the network interface we're looking for to configure whose name may vary between _eth0_, _ens33_, among others depending on your operating system.
 
-For now, let's assume your network interface name is **ens33**.
 
+### Set up network via DHCP
+
+To set up a network interface named `enp3s0` via Ethernet to get an automatically IP address assigned via DHCP, create a `enp3s0-config.yaml` configuration file with the following:
+```yaml
+network:
+  version: 2
+  renderer: NetworkManager
+  ethernets:
+    enp3s0:
+      dhcp4: true
+```
+
+Now refer to [Network configuration](#network-configuration) to apply the new configuration.
+
+
+### Set up a static network
+
+To set up a network interface named `enp3s0` via Ethernet to have a static IP address assigned to it, create a `enp3s0-config.yaml` configuration file with the following:
+```yaml
+network:
+  version: 2
+  renderer: NetworkManager
+  ethernets:
+    enp3s0:
+      addresses:
+        - 192.168.0.25
+      gateway4: 192.168.0.1
+```
+
+Now refer to [Network configuration](#network-configuration) to apply the new configuration.
+
+
+### Set up an open wireless network (WiFi)
+
+To set up a network interface named `wl0` and connect to a open wireless connection (public WiFi), create a `wl0-config.yaml` configuration file with the following:
+```yaml
+network:
+  version: 2
+  wifis:
+    wl0:
+      access-points:
+        opennetwork: {}
+      dhcp4: yes
+```
+
+Now refer to [Network configuration](#network-configuration) to apply the new configuration.
+
+
+### Set up a WPA-based wireless network (WiFi)
+
+To set up a network interface named `wlp2s0b1` and connect to a private wireless connection (WPA/WPA2 WiFi), create a `wlp2s0b1-config.yaml` configuration file with the following:
+```yaml
+network:
+  version: 2
+  renderer: NetworkManager
+  wifis:
+    wlp2s0b1:
+      dhcp4: no
+      dhcp6: no
+      addresses: [192.168.0.25]
+      gateway4: 192.168.0.1
+      access-points:
+        "network_ssid_name":
+          password: "**********"
+```
+
+Don't forget to replace `"network_ssid_name` with your network SSID and `password` with your network's passphrase key or pre-shared key password.
+
+Now refer to [Network configuration](#network-configuration) to apply the new configuration.
+
+
+### Network configuration
+
+Save your configuration files under `/etc/netplan/` with the `.yaml` extension, e.g. `/etc/netplan/enp3s0-config.yaml`.
+
+Apply the new configuration
+```cli
+sudo netplan apply
+```
+The configuration will be written to disk under `/etc/netplan/` and will persist between reboots if accepted and properly configured.
+
+Reboot the system
+```cli
+sudo reboot
+```
