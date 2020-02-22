@@ -2,7 +2,7 @@
 <img src="https://image.flaticon.com/icons/svg/2620/2620921.svg" width="100px" height="100px"/>
 
 
-# Software Upgrades
+# Software Updates
 
 After the OS is installed in your Raspberry Pi, both, hardware and software may need to be updated and possibly upgraded to any recent firmware and operating system updates (if any).
 
