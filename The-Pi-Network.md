@@ -5,7 +5,17 @@
 
 The so called Local Area Network (LAN). In order for the cluster to communicate, we need to set up a LAN switch so that each Pi board knows where to send and receive data, commands, and output results.
 
-### Network Lookup Table
+* [Network Lookup Table](#network-lookup-table)
+* [Assign a static IP address](#assign-a-static-ip-address)
+* [Change Hostname](#change-hostname)
+    * [Hostname](#hostname)
+    * [Mapping the hostname](#mapping-the-hostname) 
+* [Enable Secure Shell (SSH)](#enable-secure-shell-ssh)
+    * [Enabling SSH via Terminal](#enabling-ssh-via-terminal)
+    * [Enabling SSH via Desktop](#enabling-ssh-via-desktop)
+    * [Enabling SSH via raspi-config](#enabling-ssh-via-raspi-config)
+
+## Network Lookup Table
 
 Let's enumerate each Pi and outline the network configuration we want to achieve below.
 
