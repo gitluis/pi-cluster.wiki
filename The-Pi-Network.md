@@ -5,26 +5,87 @@
 
 The so called Local Area Network (LAN). In order for the cluster to communicate, we need to set up a LAN switch so that each Pi board knows where to send and receive data, commands, and output results.
 
-### The Network
+### Network Lookup Table
 
 Let's enumerate each Pi and outline the network configuration we want to achieve below.
 
-| Pi Number | Name    | Network Interface Name | IP Address    |
-|:---------:|:--------|:-----------------------|:--------------|
-|     1     | master  | eth0                   | 192.168.0.100 |
-|     2     | worker1 | eth0                   | 192.168.0.101 |
-|     3     | worker2 | eth0                   | 192.168.0.102 |
-|     4     | worker3 | eth0                   | 192.168.0.103 |
-|     5     | worker4 | eth0                   | 192.168.0.104 |
+| Pi Number | Interface | IP Address    | Hostname |
+|:---------:|:----------|:--------------|:---------|
+|     1     | eth0      | 192.168.0.101 | master   |
+|     2     | eth0      | 192.168.0.102 | worker2  |
+|     3     | eth0      | 192.168.0.103 | worker3  |
+|     4     | eth0      | 192.168.0.104 | worker4  |
+|     5     | eth0      | 192.168.0.105 | worker5  |
 
 
 ## Assign a static IP address
 
 To facilitate communication between the cluster, let's assign a static local IP address to each of the Raspberry Pi board on the network switch. This you will have to do in every Pi (or OS).
 
-Edit the `/etc/dhcpcd.conf` on each Raspberry Pi to uncomment and edit the following lines:
+On each Pi, edit file `/etc/dhcpcd.conf` and modify the following lines:
 ```conf
 interface eth0
 static ip_address=192.168.0.10X/24
 ```
-Where `X` represents the Raspberry Pi number, e.g. `1`
+Where `X` represents the Raspberry Pi number. See the [Network Lookup Table](#network-lookup-table).
+
+
+## Change Hostname
+
+Raspbian by default, sets the `hostname` of each Pi to `raspberrypi`. Such hostname is not mapped to the IP address given it can change but since we assigned a static IP address we can map it. Mapping the hostname to the static IP will ease communication between the network.
+
+### Hostname
+
+On each Pi, replace file `/etc/hostname` hostname `raspberrypi` with it's new hostname respectively
+```cli
+echo "workerX" > /etc/hostname
+```
+See the [Network Lookup Table](#network-lookup-table)
+
+
+### Mapping the hostname
+
+On each Pi, to map all Pi's IP addresses to it's new respective hostname, edit file `/etc/hosts` and add the following:
+```
+192.168.0.101    master
+192.168.0.102    worker2
+192.168.0.103    worker3
+192.168.0.104    worker4
+192.168.0.105    worker5
+```
+
+All of your Raspberry Pi's must have each of their IP addresses mapped to their hostnames in the `/etc/hosts` file so that each Pi can fully communicate with each other (full communication).
+
+
+## Enable Secure Shell (SSH)
+
+SSH is disabled by default as of latest Raspbian versions. Thus, we need to enable it but first, you must change your default password.
+
+To change your default password, simply open a terminal window and type in `passwd` then hit Enter. Type in your new password and confirm it.
+
+
+### Enabling SSH via Terminal
+
+Open a terminal window and type in
+```cli
+sudo systemctl enable ssh
+sudo systemctl start ssh
+```
+
+
+### Enabling SSH via Desktop
+
+1. Go to `Preferences` menu and open `Raspberry Pi Configuration`
+1. Head over to the `Interfaces` tab
+1. Select `Enabled` right next to `SSH`
+1. Click `OK`
+1. Start the service
+
+### Enabling SSH via `raspi-config`
+
+1. Open a terminal window and type in `sudo raspi-config`
+1. Select `Interfacing Options`
+1. Navigate to `SSH` and select it
+1. Choose `Yes`
+1. Select `Ok`
+1. Choose `Finish`
