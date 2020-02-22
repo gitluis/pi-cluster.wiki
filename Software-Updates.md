@@ -15,4 +15,4 @@ sudo apt update -y
 sudo apt full-upgrade -y
 ```
 
-**Note**: These commands work only for debian-based linux distributions. If you are using a different linux distro you will have to search the software aptitude package manager that such distro uses to install software from the command line. The same applies with Windows operating systems.
+**Note**: These commands work only for debian-based linux distributions. If you are using a different linux distro you will have to search the software package manager that such distro uses to install software from the command line. The same applies with Windows operating systems.
