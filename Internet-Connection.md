@@ -5,6 +5,11 @@
 
 This section covers how-to connect to the internet via Ethernet and WiFi (wireless) on your Raspberry Pi.
 
+* [Ethernet Connection](#ethernet-connection)
+* [WiFi Connection](#wifi-connection)
+* [Setting WiFi Network via the Command Line Interface (CLI)](#setting-wifi-network-via-the-command-line-interface-cli)
+* [Network configuration using Netplan](#network-configuration-using-netplan)
+
 
 ## Ethernet Connection
 
@@ -35,6 +40,7 @@ For troubleshooting possible wireless connectivity issues, refer to Raspberry Pi
 
 An attempt to configure WiFi Protected Access (WPA) based wireless network interfaces manually on Linux-based operating systems.
 
+
 ### Using raspi-config
 
 1. Run `sudo raspi-config`
@@ -58,6 +64,7 @@ Retrieve the following information from your WiFi Network:
 * The password for the wireless network (commonly found in the back of the router)
 
 Try [using raspi-config](#Using-raspi-config) after writing down the network details. If `raspi-config` fails to connect the Pi to the desired network, the next section covers how to manually add such network to the Pi and connect to it.
+
 
 ### Adding network details to Raspberry Pi
 
@@ -103,3 +110,6 @@ ifconfig wlan0
 ```
 
 If `inet addr` displays an IP address beside it, the Raspberry PI is connected to the internet. Otherwise, please refer to the Raspberry Pi Foundation's [guide](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md) on how to connect to WiFi via command line.
+
+
+## Network configuration using Netplan
