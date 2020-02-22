@@ -20,16 +20,16 @@ Steps to connect:
 5. If page _did not_ show up, check that your router is connected to the internet.
 6. Done
 
-Troubleshooting:
-* [How to Fix Your Internet Connection: 15 Steps (with Pictures)](https://www.wikihow.com/Fix-Your-Internet-Connection)
+For troubleshooting possible Ethernet connectivity issues, refer to [How to Fix Your Internet Connection: 15 Steps (with Pictures)](https://www.wikihow.com/Fix-Your-Internet-Connection).
 
 
 ## WiFi Connection
 
-https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md
+If you are using the command-line interface, refer to the next section for details on how to set up WiFi through the command line.
 
-Troubleshooting:
-* [Rasp. Pi Foundation - Wireless connectivity](https://www.raspberrypi.org/documentation/configuration/wireless/README.md)
+If you are using the Raspberry Pi Desktop or another Desktop Environment, you can set up wireless networking by going to the network icon at the right-hand end of the menu bar. See [image reference here](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md).
+
+For troubleshooting possible wireless connectivity issues, refer to Raspberry Pi Foundation's [wireless connectivity guideline](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md).
 
 
 ## Setting WiFi Network via the Command Line Interface (CLI)
@@ -38,7 +38,10 @@ An attempt to configure WiFi Protected Access (WPA) based wireless network inter
 
 ### Using raspi-config
 
-Run `sudo raspi-config` and select the **Network Options** item from the menu, then the **Wi-fi** option. You will then set the Network SSID and the passphrase for the network.
+1. Run `sudo raspi-config`
+1. Select the **Network Options** item from the menu
+1. Select **Wi-fi** option
+1. Set the network SSID and the passphrase for the network
 
 If you do not know the SSID of the network, the next section details how to list all available networks prior to running `raspi-config` command.
 
@@ -55,7 +58,7 @@ Retrieve the following information from your WiFi Network:
 * 'IE:IEEE 802.11i/WPA2 Version 1' which is the authentication method that such network uses.
 * The password for the wireless network (commonly found in the back of the router)
 
-You may proceed with `sudo raspi-config` after you know your network details. If `raspi-config` fails to connect the Pi to the desired network, the next section covers how to manually add such network to the Pi and connect to it.
+Try [using raspi-config](#Using-raspi-config) after writing down the network details. If `raspi-config` fails to connect the Pi to the desired network, the next section covers how to manually add such network to the Pi and connect to it.
 
 ### Adding network details to Raspberry Pi
 
