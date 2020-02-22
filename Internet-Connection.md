@@ -171,13 +171,13 @@ You typically have two (2) or more network interfaces:
 
 ### Set up network via DHCP
 
-To set up a network interface named `enp3s0` via Ethernet to get an automatically IP address assigned via DHCP, create a `enp3s0-config.yaml` configuration file with the following:
+To set up a network interface named `eth0` via Ethernet to get an automatically IP address assigned via DHCP, create a `eth0-config.yaml` configuration file with the following:
 ```yaml
 network:
   version: 2
   renderer: NetworkManager
   ethernets:
-    enp3s0:
+    eth0:
       dhcp4: true
 ```
 
@@ -186,13 +186,13 @@ Now refer to [Network configuration](#network-configuration) to apply the new co
 
 ### Set up a static network
 
-To set up a network interface named `enp3s0` via Ethernet to have a static IP address assigned to it, create a `enp3s0-config.yaml` configuration file with the following:
+To set up a network interface named `eth0` via Ethernet to have a static IP address assigned to it, create a `eth0-config.yaml` configuration file with the following:
 ```yaml
 network:
   version: 2
   renderer: NetworkManager
   ethernets:
-    enp3s0:
+    eth0:
       addresses:
         - 192.168.0.25/24
       gateway4: 192.168.0.1
@@ -205,12 +205,12 @@ Now refer to [Network configuration](#network-configuration) to apply the new co
 
 ### Set up an open wireless network (WiFi)
 
-To set up a network interface named `wl0` and connect to a open wireless connection (public WiFi), create a `wl0-config.yaml` configuration file with the following:
+To set up a network interface named `wlan0` and connect to a open wireless connection (public WiFi), create a `wlan0-config.yaml` configuration file with the following:
 ```yaml
 network:
   version: 2
   wifis:
-    wl0:
+    wlan0:
       access-points:
         opennetwork: {}
       dhcp4: yes
@@ -221,13 +221,13 @@ Now refer to [Network configuration](#network-configuration) to apply the new co
 
 ### Set up a WPA-based wireless network (WiFi)
 
-To set up a network interface named `wlp2s0b1` and connect to a private wireless connection (WPA/WPA2 WiFi), create a `wlp2s0b1-config.yaml` configuration file with the following:
+To set up a network interface named `wlan0` and connect to a private wireless connection (WPA/WPA2 WiFi), create a `wlan0-config.yaml` configuration file with the following:
 ```yaml
 network:
   version: 2
   renderer: NetworkManager
   wifis:
-    wlp2s0b1:
+    wlan0:
       dhcp4: no
       dhcp6: no
       addresses: [192.168.0.25/24]
@@ -246,7 +246,7 @@ Now refer to [Network configuration](#network-configuration) to apply the new co
 
 ### Network configuration
 
-Save your configuration files under `/etc/netplan/` with the `.yaml` extension, e.g. `/etc/netplan/enp3s0-config.yaml`.
+Save your configuration files under `/etc/netplan/` with the `.yaml` extension, e.g. `/etc/netplan/eth0-config.yaml`.
 
 Apply the new configuration
 ```cli
