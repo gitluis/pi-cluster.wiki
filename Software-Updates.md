@@ -1,5 +1,5 @@
+<img src="https://image.flaticon.com/icons/svg/1857/1857091.svg" width="100px" height="100px"/>
 <img src="https://image.flaticon.com/icons/svg/2562/2562026.svg" width="100px" height="100px"/>
-<img src="https://image.flaticon.com/icons/svg/2620/2620921.svg" width="100px" height="100px"/>
 
 
 # Software Updates
