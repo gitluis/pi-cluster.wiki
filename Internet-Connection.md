@@ -26,7 +26,7 @@ Troubleshooting:
 
 ## WiFi Connection
 
-//
+https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md
 
 Troubleshooting:
 * [Rasp. Pi Foundation - Wireless connectivity](https://www.raspberrypi.org/documentation/configuration/wireless/README.md)
