@@ -64,7 +64,7 @@ On each Pi, to map all Pi's IP addresses to it's new respective hostname, edit f
 192.168.0.105    worker5
 ```
 
-All of your Raspberry Pi's must have each of their IP addresses mapped to their hostnames in the `/etc/hosts` file so that each Pi can fully communicate with each other (full communication).
+All of your Raspberry Pi's must have each of their IP addresses mapped to their hostnames in the `/etc/hosts` file so that each Pi can fully communicate with each other.
 
 
 ## Enable Secure Shell (SSH)
