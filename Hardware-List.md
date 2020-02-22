@@ -19,6 +19,6 @@ The following contains a list of required (and optional) hardware components for
 | USB Type C 1ft Cables             | 5        | Required          |
 | USB Wall Charger 2.4A Multi-port* | 1        | Required          |
 
-> The [full specifications list](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/) for Raspberry Pi 4 Model B specifically establish that the board requires a 5V DC via USB-C connector with a minimum of 3A. Yet it also says that a good quality 2.5A power supply would do the job if the USB peripherals are kept under 500mA load consumption in total.
+> The [full specification list](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/) for Raspberry Pi 4 Model B specifically establish that the board requires a 5V DC via USB-C connector with a minimum of 3A. Yet it also says that a good quality 2.5A power supply would do the job if the USB peripherals are kept under 500mA load consumption in total.
 
 I have not had any issues with this, but wanted to share in case your Raspberry Pi board does not power up properly, you may need to verify this.
