@@ -64,6 +64,8 @@ On each Pi, to map all Pi's IP addresses to it's new respective hostname, edit f
 192.168.0.105    worker5
 ```
 
+This needs to be done manually on each Pi.
+
 All of your Raspberry Pi's must have each of their IP addresses mapped to their hostnames in the `/etc/hosts` file so that each Pi can fully communicate with each other.
 
 
@@ -71,7 +73,7 @@ All of your Raspberry Pi's must have each of their IP addresses mapped to their 
 
 SSH is disabled by default as of latest Raspbian versions. Thus, we need to enable it but first, you must change your default password.
 
-To change your default password, simply open a terminal window and type in `passwd` then hit Enter. Type in your new password and confirm it.
+To change your default password, simply open a terminal window and type in `passwd` then hit Enter. Type in your new password and confirm it. You can use the same password for all Pi's or a custom one per Pi (use the pi number).
 
 
 ### Enabling SSH via Terminal
