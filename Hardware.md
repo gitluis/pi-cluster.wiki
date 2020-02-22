@@ -3,10 +3,13 @@
 
 # Hardware
 
-Describe the following (in a table):
-* Different Raspberry Pi's
-* Link each to full specs
-* Cost of each RPI
+| Board Model                                                                                  | RAM                | Cost            | Full Specifications                                                                       |
+|----------------------------------------------------------------------------------------------|--------------------|-----------------|-------------------------------------------------------------------------------------------|
+| [Raspberry Pi 4 Model B](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)       | 1 GB / 2 GB / 4 GB | $35 / $45 / $55 | [Click Here](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/) |
+| [Raspberry Pi 3 Model B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/) | 1 GB               | $35             | [Click Here](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)           |
+| [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)             | 512 MB             | $10             | [Click Here](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)                   |
+
+You can buy any of the Rapsberry Pi boards at [canakit.com](https://www.canakit.com/raspberry-pi/raspberry-pi-boards).
 
 
 # Overclocking
