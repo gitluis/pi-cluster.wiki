@@ -17,6 +17,7 @@
 
 ## [Cluster Guide](Cluster-Guide)
 
+* [Hardware List](Hardware-List)
 * [Install OS](Install-OS)
 * [The Pi Network](The-Pi-Network)
 * [Cluster Security](Cluster-Security)
