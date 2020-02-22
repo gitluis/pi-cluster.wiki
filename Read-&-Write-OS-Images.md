@@ -10,7 +10,7 @@ Operating system images are similar but different from zipped files. Similar bec
 
 It is worth mentioning that sometimes images can come in zip format. The reason for that is to compress the image even further and have a lighter file.
 
-Tools like [balenaEtcher](https://www.balena.io/etcher/)are able to read images off zipped files but for [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) you would have to extract the zip file contents (the image) to some location in your computer first.
+Tools like [balenaEtcher](https://www.balena.io/etcher/) are able to read images off zipped files but for [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) you would have to extract the zip file contents (the image) to some location in your computer first.
 
 Refer to Raspberry Pi Foundation's [full guide here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) on how to download and write an image.
 
