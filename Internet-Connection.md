@@ -17,8 +17,7 @@ Steps to connect:
 2. Connect one (1) Ethernet cable end to your Raspberry Pi and the other end to your router.
 3. Access [https://github.com/gitluis/rpi-cluster](https://github.com/gitluis/rpi-cluster) through the web browser.
 4. If page shows up, you have successfully connected your board to the internet.
-5. If page _did not_ show up, check that your router is connected to the internet.
-6. Done
+6. Done!
 
 For troubleshooting possible Ethernet connectivity issues, refer to [How to Fix Your Internet Connection: 15 Steps (with Pictures)](https://www.wikihow.com/Fix-Your-Internet-Connection).
 
