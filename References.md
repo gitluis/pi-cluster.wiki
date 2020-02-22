@@ -14,3 +14,5 @@ List of read, used and available resources.
 ### [6] [Overclocking the Raspberry Pi 4. Gareth Halfacree.](https://www.tomshardware.com/reviews/raspberry-pi-4-b-overclocking,6188.html)
 
 ### [7] [Hadoop - MapReduce - Tutorialspoint. Tutorialspoint.](https://www.tutorialspoint.com/hadoop/hadoop_mapreduce.htm)
+
+### [8] [Netplan | Backend-agnostic network configuration in YAML. Canonical Ltd.](https://netplan.io/)
