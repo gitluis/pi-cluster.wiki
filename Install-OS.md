@@ -1,11 +1,26 @@
 # Install OS
 
-Describe how to install NOOBS (which we've already done in diff page) and how to replicate it to other Pi's microSD cards.
+We will use Raspbian for this quick-guide on how to install an operating system then clone that image to your microSD cards so that you don't have to install the OS over and over (5+ times).
 
-## FAQ: Why NOOBS or Raspbian and NOT a Third-Party OS?
 
-In general, it seems third-party operating systems are slowly starting to support the new Raspberry Pi 4 Model B but not quite yet. So, I would rather go with the official OS.
+## Install Raspbian
 
-I tried Ubuntu 19.10 (non-LTS) but since I could not reach my router through LAN (or ethernet cable), I had many issues trying to setup the wireless network interface manually through command-line interface (CLI). Not to mention the fact that Ubuntu 19.10 is CLI-based only, thus requiring you to update, upgrade then install a desktop environment to have a user-friendly graphical user interface (GUI) for the OS.
+Refer to the [Installing Raspbian](Installing-Raspbian) page to install Raspbian into one of your microSD cards.
 
-So, save yourself some days of troubleshooting and proceed with Raspbian and make sure you can get your cluster to work properly. Once you are sure your cluster is up and fully-functioning, feel free to play around with other OS as the base-OS for your cluster.
+After you have successfully installed a clean-Raspbian image and also updated and fully-upgraded your OS, we need to do the following:
+1. Turn off your Raspberry Pi properly with `sudo shutdown now`
+1. Insert the microSD card into your laptop or computer (not the raspberry pi)
+1. Read the Raspbian pre-installed image ([How-to Read Images](Read-&-Write-OS-Images#read-images))
+1. Save the image as `raspbian-preinstalled-cluster.img`
+
+## Clone Image
+
+Essentially what we need to do here is clone image `raspbian-preinstalled-cluster.img` to the rest of your microSD cards. That way we avoid having to go through the OS installation steps more than once.
+
+Now for each microSD card you have (excluding the one with Raspbian on it), we do the following:
+1. Insert microSD card into your laptop or computer (not the raspberry pi)
+1. Format the microSD card ([How-to Format SD Cards](Formatting-SD-Cards))
+1. Write the `raspbian-preinstalled.img` to the microSD card ([How-to Write Images](Read-&-Write-OS-Images#write-images))
+
+That's it, you are done!
+
