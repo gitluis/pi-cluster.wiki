@@ -31,5 +31,3 @@ startx
 ```
 
 4. Upon boot, at the login screen and **select the desktop session you just installed**.
-
-5. BOOMSHAKALAKA!
