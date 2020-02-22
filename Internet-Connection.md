@@ -29,7 +29,7 @@ If you are using the command-line interface, refer to the next section for detai
 
 If you are using the Raspberry Pi Desktop or another Desktop Environment, you can set up wireless networking by going to the network icon at the right-hand end of the menu bar. See [image reference here](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md).
 
-For troubleshooting possible wireless connectivity issues, refer to Raspberry Pi Foundation's [wireless connectivity guideline](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md).
+For troubleshooting possible wireless connectivity issues, refer to Raspberry Pi Foundation's [wireless connectivity guide](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md).
 
 
 ## Setting WiFi Network via the Command Line Interface (CLI)
@@ -103,4 +103,4 @@ wpa_cli -i wlan0 reconfigure
 ifconfig wlan0
 ```
 
-If `inet addr` displays an IP address beside it, the Raspberry PI is connected to the internet. Otherwise, please refer to the Raspberry Pi Foundation's [guideline](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md) on how to connect to WiFi via command line.
+If `inet addr` displays an IP address beside it, the Raspberry PI is connected to the internet. Otherwise, please refer to the Raspberry Pi Foundation's [guide](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md) on how to connect to WiFi via command line.
