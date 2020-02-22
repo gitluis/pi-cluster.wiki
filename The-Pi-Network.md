@@ -5,7 +5,9 @@
 
 The so called Local Area Network (LAN). In order for the cluster to communicate, we need to set up a LAN switch so that each Pi board knows where to send and receive data, commands, and output results.
 
-From the beginning, let's enumerate each Pi and outline the network configuration we want to achieve below:
+### The Network
+
+Let's enumerate each Pi and outline the network configuration we want to achieve below.
 
 | Pi Number | Name    | Network Interface Name | IP Address    |
 |:---------:|:--------|:-----------------------|:--------------|
@@ -20,7 +22,9 @@ From the beginning, let's enumerate each Pi and outline the network configuratio
 
 To facilitate communication between the cluster, let's assign a static local IP address to each of the Raspberry Pi board on the network switch. This you will have to do in every Pi (or OS).
 
-Edit the `/etc/dhcpcd.conf`
-
-
-
+Edit the `/etc/dhcpcd.conf` on each Raspberry Pi to uncomment and edit the following lines:
+```conf
+interface eth0
+static ip_address=192.168.0.10X/24
+```
+Where `X` represents the Raspberry Pi number, e.g. `1`
