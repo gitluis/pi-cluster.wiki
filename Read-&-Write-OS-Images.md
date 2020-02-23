@@ -14,6 +14,7 @@ Tools like [balenaEtcher](https://www.balena.io/etcher/) are able to read images
 
 Refer to Raspberry Pi Foundation's [full guide here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) on how to download and write an image.
 
+
 ## Flash Images
 
 1. Format your microSD card ([how-to](Formatting-SD-Cards))
