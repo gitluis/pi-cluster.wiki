@@ -3,7 +3,7 @@
 
 # The Pi Network
 
-The so called Local Area Network (LAN). In order for the cluster to communicate, we need to set up a LAN switch so that each Pi board knows where to send and receive data, commands, and output results.
+The so called [Local Area Network (LAN)](https://www.howtogeek.com/353283/what-is-a-local-area-network-lan/). In order for the cluster to communicate, we need to set up a LAN switch so that each Pi board knows where to send and receive data, commands, and output results.
 
 * [Network Lookup Table](#network-lookup-table)
 * [Assign a static IP address](#assign-a-static-ip-address)
