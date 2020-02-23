@@ -15,4 +15,6 @@ List of read, used and available resources.
 
 ### [7] [Hadoop - MapReduce - Tutorialspoint. Tutorialspoint.](https://www.tutorialspoint.com/hadoop/hadoop_mapreduce.htm)
 
-### [8] [Netplan | Backend-agnostic network configuration in YAML. Canonical Ltd.](https://netplan.io/)
+### [8] [What is A Local Area Network (LAN)?. Brady Gavin.](https://www.howtogeek.com/353283/what-is-a-local-area-network-lan/)
+
+### [9] [Netplan | Backend-agnostic network configuration in YAML. Canonical Ltd.](https://netplan.io/)
