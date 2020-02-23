@@ -3,6 +3,7 @@
 <img src="https://image.flaticon.com/icons/svg/888/888882.svg" width="100px" height="100px"/>
 <img src="https://image.flaticon.com/icons/svg/2/2235.svg" width="100px" height="100px"/>
 
+
 # Software
 Raspberry Pi is a small computer that needs an operating system (OS) to operate just like you may probably have a copy of Windows OS installed in your computer. An OS is also software that supports and performs the basic functions of a computer.
 
@@ -10,8 +11,10 @@ There are multiple operating systems that you can install into your raspberry bo
 
 <img src="https://www.raspberrypi.org/app/uploads/2016/09/origdesk.jpg" width="60%"/>
 
-## Third-Party Operating Systems
+
+# Third-Party Operating Systems
 Third-party OS for the Raspberry Pi are available for download at [raspberrypi.org/downloads](https://www.raspberrypi.org/downloads/).
+
 
 ### I strongly recommend NOOBS or Raspbian
 If all of this is new to you, I encourage you to choose NOOBS.
