@@ -20,6 +20,7 @@
 * [Hardware List](Hardware-List)
 * [Clone OS](Clone-OS)
 * [The Pi Network](The-Pi-Network)
+* [Cluster Commands](#Cluster-Commands)
 * [Cluster Security](Cluster-Security)
 * [Single Node Setup](Single-Node-Setup)
 * [Cluster Setup](Cluster-Setup)
