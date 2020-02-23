@@ -14,7 +14,7 @@ The Ubuntu desktop environments are very well known and most common due to Ubunt
 
 ## Installing a Desktop Environment
 
-Use one of the following commands to install a desired Ubuntu desktop environment:
+Use one of the following commands to install a desired Ubuntu desktop environment
 ```cli
 sudo apt install ubuntu-desktop
 sudo apt install ubuntu-bungie-desktop
@@ -29,7 +29,7 @@ Reboot board
 shutdown -r now
 ```
 
-If desktop GUI does not starts upon boot, start it manually as follows:
+If desktop GUI does not starts upon boot, start it manually as follows
 ```cli
 startx
 ```
