@@ -3,7 +3,7 @@
 
 # Clone OS
 
-We will use Raspbian for this quick-guide on how to install an operating system then clone that image to your microSD cards so that you don't have to install the OS over and over (5+ times).
+We will use Raspbian for this quick-guide on how to install an operating system then clone that image to all other microSD cards so that you don't have to install the OS over and over (5+ times).
 
 
 ## Install Raspbian
