@@ -21,7 +21,7 @@ This section covers how-to set up and connect to the internet on your Raspberry 
     * [Network configuration](#configuration)
 
 
-## Ethernet Connection
+# Ethernet Connection
 
 Requirements:
 * <img src="https://image.flaticon.com/icons/svg/361/361390.svg" width="20px" height="20px"/> Internet access (router)
@@ -37,7 +37,7 @@ Steps to connect:
 For troubleshooting possible Ethernet connectivity issues, refer to [How to Fix Your Internet Connection: 15 Steps (with Pictures)](https://www.wikihow.com/Fix-Your-Internet-Connection).
 
 
-## WiFi Connection
+# WiFi Connection
 
 If you are using the command-line interface, refer to the next section for details on how to set up WiFi through the command line.
 
@@ -46,12 +46,12 @@ If you are using the Raspberry Pi Desktop or another Desktop Environment, you ca
 For troubleshooting possible wireless connectivity issues, refer to Raspberry Pi Foundation's [wireless connectivity guide](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md).
 
 
-## Setting WiFi Network via the Command Line Interface (CLI)
+# Setting WiFi Network via the Command Line Interface (CLI)
 
-Guide to configure WiFi Protected Access (WPA) based wireless network interfaces manually on Linux-based operating systems.
+How-to configure WiFi Protected Access (WPA) based wireless network interfaces manually on Linux-based operating systems.
 
 
-### Using raspi-config
+## Using raspi-config
 
 1. Run `sudo raspi-config`
 1. Select the **Network Options** item from the menu
@@ -61,7 +61,7 @@ Guide to configure WiFi Protected Access (WPA) based wireless network interfaces
 If you do not know the SSID of the network, the next section details how to list all available networks prior to running `raspi-config` command.
 
 
-### Getting WiFi network details
+## Getting WiFi network details
 
 To scan and list all available WiFi networks along with other useful information, run the following command in a terminal window
 ```cli
@@ -76,7 +76,7 @@ Retrieve the following information from your WiFi Network:
 Try [using raspi-config](#Using-raspi-config) after writing down the network details. If `raspi-config` fails to connect the Pi to the desired network, the next section covers how to manually add such network to the Pi and connect to it.
 
 
-### Adding network details to Raspberry Pi
+## Adding network details to Raspberry Pi
 
 1. Create a `wpa-supplicant` configuration file
 ```cli
@@ -122,11 +122,11 @@ ifconfig wlan0
 If `inet addr` displays an IP address beside it, the Raspberry PI is connected to the internet. Otherwise, please refer to the Raspberry Pi Foundation's [guide](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md) on how to connect to WiFi via command line.
 
 
-## Network configuration using Netplan
+# Network configuration using Netplan
 
 As of Ubuntu 18.04 LTS, ubuntu has switched to [Netplan](https://netplan.io/) for configuring network interfaces. Netplan is a [YAML](https://en.wikipedia.org/wiki/YAML)-based configuration system that makes the process of configuring a network simple and very straightforward.
 
-### Install Netplan
+## Install Netplan
 
 For those not using Ubuntu 18.04 LTS, you will have to manually install netplan
 ```cli
@@ -150,14 +150,14 @@ sudo reboot
 ```
 
 
-#### How can I install Netplan without an internet connection?
+### How can I install Netplan without an internet connection?
 
 Keep in mind that if you are not using Ubuntu 18.04 LTS which comes with Netplan installed by default then you will have to install Netplan first. However, if you are not or cannot connect to the internet via Ethernet, _how will you download and install Netplan?_
 
 For such specific cases I would recommend attempting to configure your network with the previous guides (above). If none of them worked out for you, I would suggest to stick to Raspbian with Desktop in which network can be set up easily or switch to Ubuntu 18.04 LTS or a newer version.
 
 
-### Getting network details
+## Getting network details
 
 List all network interfaces
 ```cli
@@ -169,7 +169,7 @@ You typically have two (2) or more network interfaces:
 * The second is the network interface we're looking for to configure whose name may vary between _eth0_, _ens33_, among others depending on your operating system.
 
 
-### Set up network via DHCP
+## Set up network via DHCP
 
 To set up a network interface named `eth0` via Ethernet to get an automatically IP address assigned via DHCP, create a `eth0-config.yaml` configuration file with the following:
 ```yaml
@@ -184,7 +184,7 @@ network:
 Now refer to [Network configuration](#network-configuration) to apply the new configuration.
 
 
-### Set up a static network
+## Set up a static network
 
 To set up a network interface named `eth0` via Ethernet to have a static IP address assigned to it, create a `eth0-config.yaml` configuration file with the following:
 ```yaml
@@ -203,7 +203,7 @@ For your IP address mask value, e.g. your `Subnet Mask` is `255.255.255.0` then 
 Now refer to [Network configuration](#network-configuration) to apply the new configuration.
 
 
-### Set up an open wireless network (WiFi)
+## Set up an open wireless network (WiFi)
 
 To set up a network interface named `wlan0` and connect to a open wireless connection (public WiFi), create a `wlan0-config.yaml` configuration file with the following:
 ```yaml
@@ -219,7 +219,7 @@ network:
 Now refer to [Network configuration](#network-configuration) to apply the new configuration.
 
 
-### Set up a WPA-based wireless network (WiFi)
+## Set up a WPA-based wireless network (WiFi)
 
 To set up a network interface named `wlan0` and connect to a private wireless connection (WPA/WPA2 WiFi), create a `wlan0-config.yaml` configuration file with the following:
 ```yaml
@@ -244,7 +244,7 @@ Don't forget to replace `"network_ssid_name"` with your network SSID and `"*****
 Now refer to [Network configuration](#network-configuration) to apply the new configuration.
 
 
-### Network configuration
+## Network configuration
 
 Save your configuration files under `/etc/netplan/` with the `.yaml` extension, e.g. `/etc/netplan/eth0-config.yaml`.
 
