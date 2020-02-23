@@ -1,6 +1,6 @@
-<img src="https://image.flaticon.com/icons/svg/2535/2535492.svg" width="100px" height="100px"/>
+<img src="https://image.flaticon.com/icons/svg/719/719184.svg" width="100px" height="100px"/>
 
 
-# Cluster Commands
+# Cluster Security
 
-The following are user-defined cluster command functions that may also facilitate communication across the cluster network.
+While this section is under construction, refer to <a href="https://www.raspberrypi.org/documentation/configuration/security.md" target="_blank">this guide</a> to implement security in your Raspberry Pi boards.
