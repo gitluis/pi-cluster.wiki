@@ -9,14 +9,14 @@ A [full guide](Cluster-Guide) on how to build a portable cluster of credit-card 
 <img src="https://images.ctfassets.net/tvfg2m04ppj4/5LhT20PZvvANcXRAEvkd6v/cf8adcc5c652c0be55acbb7cabec806e/assembly_4.jpg?w=800" width="400px"/>
 
 
-# What is a Raspberry Pi?
+## What is a Raspberry Pi?
 
 A Raspberry Pi a is credit-card sized, low-cost and high-performance computer board. This little device is capable of doing everything you would expect a desktop or full-sized computer to do; that is browsing the internet, playing video games, working on spreadsheets, word processing and playing high-definition video.
 
 [<img src="https://www.raspberrypi.org/homepage-9df4b/static/f1682eef7da7e8d989662d147f48977c/7fd5d/f532739a-171e-4aa0-b9f3-d05e20710b69_raspberry-pi-4-model-b.jpg" width="400px"/>](https://www.raspberrypi.org/)
 
 
-# How is a Raspberry Pi different from a Computer?
+## How is a Raspberry Pi different from a Computer?
 
 **TODO ---> Explain a little bit more about ARM processors**
 
