@@ -3,6 +3,8 @@
 
 # Hardware
 
+The following table show the latest Raspberry Pi computer boards along with some extra information about each of them.
+
 | Board Model                                                                                  | RAM                | Cost            | Full Specifications                                                                       |
 |----------------------------------------------------------------------------------------------|--------------------|-----------------|-------------------------------------------------------------------------------------------|
 | [Raspberry Pi 4 Model B](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)       | 1 GB / 2 GB / 4 GB | $35 / $45 / $55 | [Click Here](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/) |
