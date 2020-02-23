@@ -10,7 +10,7 @@ Your Raspberry Pi will need to be connected to the internet via Ethernet or WiFi
 
 ## How-to Update & Upgrade
 
-Open a Terminal window (Ctrl+Alt+T) and run the following commands:
+Open a Terminal window (Ctrl+Alt+T) and run the following commands
 ```cli
 sudo apt update -y
 sudo apt full-upgrade -y
