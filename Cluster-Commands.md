@@ -7,12 +7,16 @@ The following are user-defined cluster command functions that will also facilita
 
 All of these `functions` are to be defined in each Pi's `~/.bashrc` file and note that some of these depend on having the IP addresses mapped to each hostname in the `/etc/hosts` file.
 
-* [Back-up file ~/.bashrc](#back-up-file-bashrc)
-* [nodes and workers](#nodes-and-workers)
-* [master-cmd and cluster-cmd](#master-cmd-and-cluster-cmd)
+* [Back-up file `~/.bashrc`](#back-up-file-bashrc)
+* [`nodes` command ](#nodes-command)
+* [`workers` command](#workers-command)
+* [`master-cmd` command](#master-cmd-command)
+* [`cluster-cmd` command](#cluster-cmd-command)
+* [`cluster-reboot` command](#cluster-reboot-command)
+* [`cluster-shutdown` command](#cluster-shutdown-command)
 
 
-## Back-up file `~/.bashrc`
+# Back-up file `~/.bashrc`
 
 Before we proceed, let's back up current `~/.bashrc` file in every Pi just in case
 ```cli
@@ -26,32 +30,30 @@ source ~/.bashrc
 ```
 
 
-## `nodes` and `workers`
+# `nodes` command
 
-Here we create two command functions:
-* `nodes` to return the IP address and mapped hostname of each node in the cluster
-* `workers` to return only the hostname of each worker in the cluster
+Return the IP address and mapped hostname of each node in the cluster.
 
-Add the function(s) at the bottom of file `~/.bashrc`
+Edit `~/.bashrc`
+```cli
+nano ~/.bashrc
+```
+
+Add at the bottom of the file
 ```shell
 # return the IP address and mapped hostname of each node in the cluster
 function nodes {
   grep "master" /etc/hosts | awk '{print $0}' && \
   grep "worker" /etc/hosts | awk '{print $0}'
 }
-
-# return only the hostname of each worker in the cluster
-function workers {
-  grep "worker" /etc/hosts | awk '{print $2}'
-}
 ```
 
-Then source the file for changes to take effect
+Source for changes to take effect
 ```cli
 source ~/.bashrc
 ```
 
-Usage examples
+Usage example
 ```cli
 $ nodes
 192.168.0.101    master
@@ -59,7 +61,33 @@ $ nodes
 192.168.0.103    worker3
 192.168.0.104    worker4
 192.168.0.105    worker5
+```
 
+
+# `workers` command
+
+Return only the hostname of each worker in the cluster.
+
+Edit `~/.bashrc`
+```cli
+nano ~/.bashrc
+```
+
+Add at the bottom of the file
+```shell
+# return only the hostname of each worker in the cluster
+function workers {
+  grep "worker" /etc/hosts | awk '{print $2}'
+}
+```
+
+Source for changes to take effect
+```cli
+source ~/.bashrc
+```
+
+Usage example
+```cli
 $ workers
 worker2
 worker3
@@ -68,15 +96,16 @@ worker5
 ```
 
 
-## `master-cmd` and `cluster-cmd`
+# `master-cmd` command
 
-Here we create two command functions:
-* `master-cmd` to send a command to be executed by all workers in the cluster
-* `cluster-cmd` to send a command to be executed by all nodes in the cluster
+Send a command to be executed by all workers in the cluster.
 
-The difference between these two is that, sometimes you want workers to do something but not the master, for that case you can use `master-cmd`. And for the case in which you want all nodes in the cluster to do something, you use `cluster-cmd` instead.
+Edit `~/.bashrc`
+```cli
+nano ~/.bashrc
+```
 
-Add the function(s) at the bottom of file `~/.bashrc`
+Add at the bottom of the file
 ```shell
 # send a command to be executed by all workers in the cluster
 function master-cmd {
@@ -85,17 +114,44 @@ function master-cmd {
     ssh $worker "$@"
   done
 }
+```
 
+Source for changes to take effect
+```cli
+source ~/.bashrc
+```
+
+Usage example
+```cli
+$ master-cmd date
+Sat Feb 23 10:38:56 IST 2019
+Sat Feb 23 10:42:21 IST 2019
+Sat Feb 23 11:21:60 IST 2019
+Sat Feb 23 12:53:50 IST 2019
+```
+
+
+# `cluster-cmd` command
+
+Send a command to be executed by all nodes in the cluster.
+
+The difference between these `master-cmd` and `cluster-cmd` is that sometimes you want workers to do something but not the master, for that case you can use `master-cmd`. And for the case in which you want all nodes in the cluster to do something, you use `cluster-cmd` instead.
+
+Edit `~/.bashrc`
+```cli
+nano ~/.bashrc
+```
+
+Add at the bottom of the file
+```shell
 # send a command to be executed by all nodes in the cluster
 function cluster-cmd {
-  $@
   master-cmd $@
+  $@
 }
 ```
 
-This will forward all commands passed as arguments of `master-cmd` or `cluster-cmd` to all workers or nodes in the cluster respectively.
-
-Then source the file for changes to take effect
+Source for changes to take effect
 ```cli
 source ~/.bashrc
 ```
@@ -103,9 +159,11 @@ source ~/.bashrc
 Usage example
 ```cli
 $ cluster-cmd date
-Sat Feb 23 09:42:30 IST 2019
 Sat Feb 23 10:38:56 IST 2019
 Sat Feb 23 10:42:21 IST 2019
 Sat Feb 23 11:21:60 IST 2019
 Sat Feb 23 12:53:50 IST 2019
+Sat Feb 23 09:42:30 IST 2019
 ```
+
+**Note**: The reason for `$@` being after `master-cmd $@` is so that the command is executed in the workers first and then in the master node. If a command was to be executed in the master node first and a `reboot` or `shutdown` command is passed then the master would be halted before it can tell the workers what they were supposed to do, thus rebooting/shutting down the master but not the rest of the nodes.
