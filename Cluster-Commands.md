@@ -93,7 +93,7 @@ function cluster-cmd {
 }
 ```
 
-This will forward all commands passed in the argument (`$@`) of `master-cmd` or `cluster-cmd` to all workers or nodes in the cluster respectively.
+This will forward all commands passed as arguments of `master-cmd` or `cluster-cmd` to all workers or nodes in the cluster respectively.
 
 Then source the file for changes to take effect
 ```cli
