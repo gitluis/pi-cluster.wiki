@@ -192,7 +192,7 @@ You should now be able to log in remotely to any Pi on the network from any othe
 
 # Reboot Cluster
 
-Upon completion of the previous three steps; simply reboot each Pi.
+Upon completion of all previous steps; simply reboot each Pi.
 ```cli
 sudo reboot
 ```
