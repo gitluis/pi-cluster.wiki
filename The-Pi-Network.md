@@ -172,7 +172,9 @@ Then, to replicate this work on all workers, simply copy over the master's `auth
 ```cli
 scp ~/.ssh/authorized_keys pi@workerX:~/.ssh/authorized_keys
 ```
-Where `X` represents the Pi Number in the [Network Lookup Table](#network-lookup-table). You should now be able to log in remotely to any Pi on the network from any other Pi.
+Where `X` represents the Pi Number in the [Network Lookup Table](#network-lookup-table).
+
+You should now be able to log in remotely to any Pi on the network from any other Pi.
 
 
 # Reboot Pi
