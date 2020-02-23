@@ -8,7 +8,7 @@ The so called Local Area Network (LAN). In order for the cluster to communicate,
 * [Network Lookup Table](#network-lookup-table)
 * [Assign a static IP address](#assign-a-static-ip-address)
 * [Change Hostname](#change-hostname)
-    * [Hostname](#hostname)
+    * [Rename the hostname](#rename-the-hostname)
     * [Mapping the hostname](#mapping-the-hostname) 
 * [Enable Secure Shell (SSH)](#enable-secure-shell-ssh)
     * [Enabling SSH via Terminal](#enabling-ssh-via-terminal)
@@ -42,12 +42,12 @@ Where `X` represents the Pi Number in the [Network Lookup Table](#network-lookup
 **Reminder**: You have to do this manually on each Raspberry Pi.
 
 
-# Change Hostname
+# 3. Change Hostname
 
 Raspbian by default, sets the `hostname` of each Pi to `raspberrypi`. Such hostname is not mapped to the IP address given it can change via DHCP but since we assigned a static IP address we can map it. Mapping the hostname to the static IP will ease communication between the network.
 
 
-## Hostname
+## Rename the hostname
 
 Edit file `/etc/hostname` and replace `raspberrypi` with the Pi's new specfied hostname in the [Network Lookup Table](#network-lookup-table)
 ```cli
