@@ -8,8 +8,9 @@ After the OS is installed in your Raspberry Pi, both, hardware and software may 
 
 Your Raspberry Pi will need to be connected to the internet via Ethernet or WiFi.
 
-Open a Terminal window (Ctrl+Alt+T) and run the following commands to fully update and upgrade your Raspberry Pi.
+## How-to Update & Upgrade
 
+Open a Terminal window (Ctrl+Alt+T) and run the following commands:
 ```cli
 sudo apt update -y
 sudo apt full-upgrade -y
