@@ -1,5 +1,6 @@
 <img src="https://image.flaticon.com/icons/svg/2489/2489788.svg" width="100px" height="100px"/>
 
+
 # Formatting SD Cards
 
 Formatting an SD card depends on the type of operating system you are using. Whether you use Linux, Windows or Max is not the issue, the issue comes in the method on how to format the SD card which is different per operating system. Refer to the Raspberry Pi Foundation's [recommended full guide](https://www.raspberrypi.org/documentation/installation/noobs.md) for the formatting steps per your operating system.
