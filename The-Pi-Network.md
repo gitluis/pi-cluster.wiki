@@ -49,7 +49,7 @@ Raspbian by default, sets the `hostname` of each Pi to `raspberrypi`. Such hostn
 
 ## Rename the hostname
 
-Edit file `/etc/hostname` and replace `raspberrypi` with the Pi's new specfied hostname in the [Network Lookup Table](#network-lookup-table)
+Edit file `/etc/hostname` and replace `raspberrypi` hostname with the new one for each Pi as specfied in the [Network Lookup Table](#network-lookup-table)
 ```cli
 sudo nano /etc/hostname
 ```
