@@ -15,7 +15,11 @@ You can buy any of the Rapsberry Pi boards at [canakit.com](https://www.canakit.
 
 
 # Overclocking
-**OVERCLOCK AT YOUR OWN RISK!**
+
+```
+OVERCLOCK AT YOUR OWN RISK !!!!!!
+```
+
 
 ## Requirements
 * CPU, RAM & USB Heatsinks
