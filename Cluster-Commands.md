@@ -12,8 +12,11 @@ All of these `functions` are to be defined in each Pi's `~/.bashrc` file and not
 * [`workers` command](#workers-command)
 * [`master-cmd` command](#master-cmd-command)
 * [`cluster-cmd` command](#cluster-cmd-command)
+* [`node-scp` command](#node-scp-command)
+* [`cluster-scp` command](#custer-scp-command)
 * [`cluster-reboot` command](#cluster-reboot-command)
 * [`cluster-shutdown` command](#cluster-shutdown-command)
+* [All commands](#all-commands)
 
 
 # Back-up file `~/.bashrc`
@@ -167,3 +170,77 @@ Sat Feb 23 09:42:30 IST 2019
 ```
 
 **Note**: The reason for `$@` being after `master-cmd $@` is so that the command is executed in the workers first and then in the master node. If a command was to be executed in the master node first and a `reboot` or `shutdown` command is passed then the master would be halted before it can tell the workers what they were supposed to do, thus rebooting/shutting down the master but not the rest of the nodes.
+
+
+# `node-scp` command
+
+Transfer files between two nodes.
+
+_Section under construction!_
+
+
+# `cluster-scp` command
+
+Transfer files between all nodes.
+
+_Section under construction!_
+
+
+# `cluster-reboot` command
+
+Reboot all nodes in the cluster at the same time.
+
+Edit `~/.bashrc`
+```cli
+nano ~/.bashrc
+```
+
+Add at the bottom of the file
+```shell
+# reboot all nodes in the cluster at the same time
+function cluster-reboot {
+  cluster-cmd sudo shutdown -r now
+}
+```
+
+Source for changes to take effect
+```cli
+source ~/.bashrc
+```
+
+Usage example
+```cli
+cluster-reboot
+```
+
+Simply execute this command and each system will be rebooted.
+
+
+# `cluster-shutdown` command
+
+Shutdown all nodes in the cluster at the same time.
+
+Edit `~/.bashrc`
+```cli
+nano ~/.bashrc
+```
+
+Add at the bottom of the file
+```shell
+# shutdown all nodes in the cluster at the same time
+function cluster-shutdown {
+  cluster-cmd sudo shutdown now
+}
+```
+
+Source for changes to take effect
+```cli
+source ~/.bashrc
+```
+
+Usage example
+```cli
+cluster-shutdown
+```
+
+Simply execute this command and each system will be shutdown.
