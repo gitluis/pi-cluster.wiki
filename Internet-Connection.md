@@ -78,12 +78,12 @@ Try [using raspi-config](#Using-raspi-config) after writing down the network det
 
 ## Adding network details to Raspberry Pi
 
-1. Create a `wpa-supplicant` configuration file
+Create a `wpa-supplicant` configuration file
 ```cli
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 
-2. Generate an encrypted pre-shared key (psk)
+Generate an encrypted pre-shared key (psk)
 ```cli
 wpa_passphrase "<network ssid>" >> /etc/wpa_supplicant/wpa_supplicant.conf
 ```
@@ -99,7 +99,7 @@ network={
 }
 ```
 
-4. Add the following information at the top of the `wpa_supplicant.conf` file
+Add the following information at the top of the `wpa_supplicant.conf` file
 ```conf
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
@@ -108,13 +108,13 @@ country=<country-code-here>
 
 Refer to [en.wikipedia.org/wiki/ISO_3166-1](https://en.wikipedia.org/wiki/ISO_3166-1) for your specific country code.
 
-5. Re-configure the network interface
+Re-configure the network interface
 ```cli
 sudo wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf
 wpa_cli -i wlan0 reconfigure
 ```
 
-6. Verify whether the Raspberry Pi has successfully connected to the internet using:
+Verify whether the Raspberry Pi has successfully connected to the internet using:
 ```cli
 ifconfig wlan0
 ```
