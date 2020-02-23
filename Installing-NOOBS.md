@@ -3,7 +3,7 @@
 
 # Installing NOOBS
 
-This section provides a quick step-by-step procedure on how to install NOOBS Raspbian installer into a [microSD card](https://en.wikipedia.org/wiki/SD_card). For a full guide, refer to Raspberry Pi Foundation's [full guide here](https://www.raspberrypi.org/documentation/installation/noobs.md) on how to install NOOBS.
+This section provides a quick step-by-step procedure on how to install NOOBS Raspbian installer into a [microSD card](https://en.wikipedia.org/wiki/SD_card). For a full guide, refer to Raspberry Pi Foundation's [guide](https://www.raspberrypi.org/documentation/installation/noobs.md) on how to install NOOBS.
 
 
 ## How-to Install NOOBS
