@@ -4,11 +4,15 @@
 
 # Front-end Desktop
 
-## Ubuntu Desktop Environment
+There is a wide variety of linux distribution desktop environments. While you can search and install the ones you prefer the most, we wanted to complete this section by adding how to install some of the most common desktop environments in the Linux world.
 
-This section aims to install different linux desktop environments in your Raspberry Pi board. This works when you install a third-party linux-based operating system in your Pi. **I have never tested these commands** on a Pi with Raspbian on it.
+# Ubuntu Desktop Environment
 
-### Installing a Desktop Environment
+The Ubuntu desktop environments are very well known and most common due to Ubuntu's different flavors across Linux-based systems. These shall work on any linux-based OS, although that may not be the case.
+
+**Note**: I have never tested these commands on a Pi with Raspbian on it. I have only tested these with Ubuntu installed on the Pi.
+
+## Installing a Desktop Environment
 
 1. Use one of the following commands to install a desired Ubuntu desktop environment:
 ```cli
