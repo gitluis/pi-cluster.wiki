@@ -30,6 +30,6 @@ That's it, you are done!
 
 ## Why clone now and NOT after the entire Pi setup is done?
 
-Well, that is a good question. The reason for that is because even if we cloned the image of the Pi's operating system after networking, hadoop and spark are set. We would still need to manually edit the same exact files. Thus, there is no real value in cloning after all that.
+Well, that is a good question. The reason for that is because even if we cloned the image of the Pi's operating system after networking, hadoop and spark are set, we would still need to manually edit the same exact files. Thus, there is no real value in cloning after all that.
 
 Not to mention that by cloning at this stage, your operating system is completely working. Therefore if something doesn't work you always have a clean pre-installed image of your OS.
