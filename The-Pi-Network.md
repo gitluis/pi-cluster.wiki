@@ -15,6 +15,7 @@ The so called [Local Area Network (LAN)](https://www.howtogeek.com/353283/what-i
         * [Enable via Terminal](#enable-via-terminal)
         * [Enable via Desktop](#enable-via-desktop)
         * [Enable via raspi-config](#enable-via-raspi-config)
+    * [Start SSH](#start-ssh)
     * [How to Login Remotely](#how-to-login-remotely)
     * [Generate SSH Keys](#generate-ssh-keys)
     * [Append to Authorized Keys File](#append-to-authorized-keys-file)
@@ -39,7 +40,7 @@ You guessed right! There is a "master" node that will oversee and control the cl
 
 To facilitate communication between the cluster, let's assign a static local IP address to each Raspberry Pi board on the network switch.
 
-Edit file `/etc/dhcpcd.conf` and modify the following lines
+Edit file `/etc/dhcpcd.conf` and modify the following lines:
 ```conf
 interface eth0
 static ip_address=192.168.0.10X/24
@@ -61,9 +62,9 @@ Edit file `/etc/hostname` and replace `raspberrypi` hostname with the new one fo
 sudo nano /etc/hostname
 ```
 
-**Reminder**: You have to do this manually on each Raspberry Pi.
+**Reminder**: You have to change the hostname manually on each Raspberry Pi.
 
-By changing the hostname to `master` and `workerX` you will be able to distinguish them without having to remember their IP addresses.
+By changing the hostname to `master` and `workerX` you will be able to distinguish them.
 
 
 ## Mapping the hostname
@@ -84,7 +85,7 @@ All of your Raspberry Pi's must have each of their IP addresses mapped to their 
 
 # Enable Secure Shell (SSH)
 
-_You may ask what is SSH?_ Well, SSH is a network protocol for operating network services **securely** such as log into a remote computer, execute commands, tunneling, forwarding TCP ports and transfer files (via secure copy or scp).
+SSH is a network protocol for operating network services **securely** such as log into a remote computer, execute commands, tunneling, forwarding TCP ports and transfer files (via secure copy or scp).
 
 We need SSH for each Pi to communicate with each other and be able to execute commands coming from the Master node.
 
@@ -101,7 +102,6 @@ To change your default password, simply open a terminal window and type in `pass
 Open a terminal window and type in
 ```cli
 sudo systemctl enable ssh
-sudo systemctl start ssh
 ```
 
 
@@ -122,9 +122,18 @@ sudo systemctl start ssh
 1. Select `Ok`
 1. Choose `Finish`
 
+
+## Start SSH
+
+To start up the SSH service, run the following command
+```cli
+sudo systemctl start ssh
+```
+
+
 ## How to Login Remotely
 
-With the `hostname` mapped to each IP address on each Pi, remote login becomes easier
+With the `hostname` mapped to each IP address on each Pi and SSH enabled, remote login becomes easier
 ```cli
 ssh pi@worker3
 ```
@@ -136,11 +145,11 @@ The **problem** here is that everytime you log in remotely to any other Pi, it w
 
 ## Generate SSH Keys
 
-To avoid typing in the password of the computer we're trying to remotely log in to, we create what is called a **private** and **public** key-pairs.
+To avoid typing in the password of the computer we're trying to remotely log in to, we create what is called **private** and **public** key-pairs.
 
 In theory, if you generate private/public key-pairs for computer `A`, another computer `B` without the public key of computer `A` will not be able to log in or connect to that computer.
 
-The private key is solely for the computer in which the key is being generated while the public key can be shared among other computers for these to be able to securely login remotely without entering a password.
+The private key is solely for the computer in which the key is being generated (**not to be shared**) while the public key can be shared among other computers for these to be able to securely login remotely without entering a password.
 
 ### Generating Keys
 
@@ -156,7 +165,9 @@ That will generate a private and public key-pair within the `~/.ssh` hidden dire
 
 ### Append to Authorized Keys File
 
-Now, each public key will have to be appended to file `~/.ssh/authorized_keys` on every other Pi. The simplest way to do this is to generate all keys on each Pi then append each public key to the master node. Once the master has access to all public keys, you can copy (overwrite) this file to all workers.
+Now, each public key will have to be appended to file `~/.ssh/authorized_keys` on every Pi. 
+
+The simplest way to accomplish this is to generate all keys on each Pi (including the master) then append each public key to the master node. Once the master has access to all public keys, including it's own, you can copy (overwrite) this file to all workers.
 
 First, on the master, we need to copy the master's public key to it's own `authorized_keys` file
 ```cli
@@ -168,6 +179,8 @@ Next, run the following command on each worker
 cat ~/.ssh/id_ed22519.pub | ssh pi@master 'cat >> ~/.ssh/authorized_keys'
 ```
 
+Enter the password when prompted.
+
 Then, to replicate this work on all workers, simply copy over the master's `authorized_keys` file to all workers
 ```cli
 scp ~/.ssh/authorized_keys pi@workerX:~/.ssh/authorized_keys
@@ -177,11 +190,9 @@ Where `X` represents the Pi Number in the [Network Lookup Table](#network-lookup
 You should now be able to log in remotely to any Pi on the network from any other Pi.
 
 
-# Reboot Pi
+# Reboot Cluster
 
-Upon completion of the previous three steps; [assigning a static IP address](#assign-a-static-ip-address), [changing the hostname](#change-hostname), and [enabling SSH](#enable-secure-shell-ssh), we must reboot in order for these changes to take effect
+Upon completion of the previous three steps; simply reboot each Pi.
 ```cli
 sudo reboot
 ```
-
-**Reminder**: You have to do this manually on each Raspberry Pi.
