@@ -227,7 +227,7 @@ To set up a network interface named `wlan0` and connect to a private wireless co
 ```yaml
 network:
   version: 2
-  renderer: NetworkManager
+  renderer: networkd
   wifis:
     wlan0:
       dhcp4: no
