@@ -147,8 +147,6 @@ The **problem** here is that everytime you log in remotely to any other Pi, it w
 
 To avoid typing in the password of the computer we're trying to remotely log in to, we create what is called **private** and **public** key-pairs.
 
-In theory, if you generate private/public key-pairs for computer `A`, another computer `B` without the public key of computer `A` will not be able to log in or connect to that computer.
-
 The private key is solely for the computer in which the key is being generated (**not to be shared**) while the public key can be shared among other computers for these to be able to securely login remotely without entering a password.
 
 ### Generating Keys
