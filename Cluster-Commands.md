@@ -3,7 +3,7 @@
 
 # Cluster Commands
 
-The following are user-defined cluster command functions that will also facilitate communication across the cluster network. Many thanks to [Andrew's guide](https://dev.to/awwsmm/building-a-raspberry-pi-hadoop-spark-cluster-8b2) for coming up with these.
+The following are user-defined cluster command functions that will also facilitate communication across the cluster network. Many thanks to [Andrew and his guide](https://dev.to/awwsmm/building-a-raspberry-pi-hadoop-spark-cluster-8b2) for coming up with this idea.
 
 All of these `functions` are to be defined in each Pi's `~/.bashrc` file and note that some of these depend on having the IP addresses mapped to each hostname in the `/etc/hosts` file.
 
@@ -12,6 +12,7 @@ All of these `functions` are to be defined in each Pi's `~/.bashrc` file and not
 * [`workers` command](#workers-command)
 * [`master-cmd` command](#master-cmd-command)
 * [`cluster-cmd` command](#cluster-cmd-command)
+    * [Date Sync](#date-sync)
 * [`cluster-reboot` command](#cluster-reboot-command)
 * [`cluster-shutdown` command](#cluster-shutdown-command)
 * [`node-scp` command](#node-scp-command)
@@ -172,6 +173,25 @@ Sat Feb 23 09:42:30 IST 2019
 **Note**: The reason for `$@` being after `master-cmd $@` is so that the command is executed in the workers first and then in the master node. If a command was to be executed in the master node first and a `reboot` or `shutdown` command is passed then the master would be halted before it can tell the workers what they were supposed to do, thus rebooting/shutting down the master but not the rest of the nodes.
 
 
+## Date Sync
+
+As you may have seen, each Pi's date and time may not be synchronized. It may not be a problem now, but for those people who intend on creating "crontab" jobs, which are nothing more but scheduled job or tasks, it could be a critical issue.
+
+First, we need to make sure `htpdate` is installed on all of our Pi boards
+```cli
+cluster-cmd "sudo apt install htpdate -y > /dev/null 2&1"
+```
+
+That will align the nodes within +/- 10 seconds.
+
+A more reliable and robust way is to have them synchronized using a remote server such as `time.nist.gov`
+```cli
+cluster-cmd sudo htpdate -a -l time.nist.gov
+```
+
+This may take a few minutes before it finished yet it will sync all clocks. Being off by less than 5 seconds is good enough.
+
+
 # `cluster-reboot` command
 
 Reboot all nodes in the cluster at the same time.
@@ -266,3 +286,8 @@ cluster-scp ~/.bashrc
 ```
 
 This copies over (overwrite) the `.bashrc` file to all workers.
+
+
+# All commands
+
+//
