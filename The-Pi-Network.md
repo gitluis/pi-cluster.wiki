@@ -138,7 +138,7 @@ With the `hostname` mapped to each IP address on each Pi and SSH enabled, remote
 ssh pi@worker3
 ```
 
-If that is your first time remotely logging in to `worker3`, it will ask you if you trust the destination, type in `y` and hit Enter.
+If that is your first time remotely logging in to `worker3`, it will ask you if you trust the destination, type in `yes` and hit Enter.
 
 The **problem** here is that everytime you log in remotely to any other Pi, it will ask you for that Pi's password. Not cool!
 
