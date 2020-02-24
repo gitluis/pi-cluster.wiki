@@ -175,7 +175,7 @@ To set up a network interface named `eth0` via Ethernet to get an automatically 
 ```yaml
 network:
   version: 2
-  renderer: NetworkManager
+  renderer: networkd
   ethernets:
     eth0:
       dhcp4: true
@@ -190,12 +190,14 @@ To set up a network interface named `eth0` via Ethernet to have a static IP addr
 ```yaml
 network:
   version: 2
-  renderer: NetworkManager
+  renderer: networkd
   ethernets:
     eth0:
       addresses:
         - 192.168.0.25/24
       gateway4: 192.168.0.1
+      nameservers:
+        addresses: [192.168.0.1, 8.8.8.8]
 ```
 
 For your IP address mask value, e.g. your `Subnet Mask` is `255.255.255.0` then the IP address mask is `xxx.xxx.xxx.xxx/24` as specified above, refer to [this guide here](https://www.aelius.com/njh/subnet_sheet.html) for more details.
@@ -232,6 +234,8 @@ network:
       dhcp6: no
       addresses: [192.168.0.25/24]
       gateway4: 192.168.0.1
+      nameservers:
+        addresses: [192.168.0.1, 8.8.8.8]
       access-points:
         "network_ssid_name":
           password: "**********"
