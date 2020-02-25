@@ -258,7 +258,8 @@ sudo netplan apply
 ```
 The configuration will be written to disk under `/etc/netplan/` and will persist between reboots if accepted and properly configured.
 
-Reboot the system
+Verify you are connected to the internet
 ```cli
-sudo reboot
+ping google.com
 ```
+You should start seeing data being received constantly, meaning you are downloading packets from google.com as a test. Type `Ctrl+C`
