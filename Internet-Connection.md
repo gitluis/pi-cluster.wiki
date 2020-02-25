@@ -3,7 +3,7 @@
 
 # Internet Connection
 
-This section covers how-to set up and connect to the internet on your Raspberry Pi.
+This section covers different methods on how-to set up and connect to the internet on your Raspberry Pi. Select the one that suits you the best and also works for you.
 
 * [Ethernet Connection](#ethernet-connection)
 * [WiFi Connection](#wifi-connection)
