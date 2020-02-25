@@ -2,6 +2,7 @@
 
 * [Background](Background)
 * [Purpose](Purpose)
+* [References](References)
 
 ## [Getting Started](Getting-Started)
 
@@ -24,5 +25,3 @@
 * [Cluster Security](Cluster-Security)
 * [Single Node Setup](Single-Node-Setup)
 * [Cluster Setup](Cluster-Setup)
-
-## [References](References)
