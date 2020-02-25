@@ -140,16 +140,6 @@ By default, it may be disabled, thus we have to enable it
 echo "ENABLED=1" | sudo tee /etc/default/netplan
 ```
 
-For Netplan, we will use the `NetworkManager` renderer. If you are unsure whether network manager service is installed in your computer, try the following:
-```cli
-sudo apt install network-manager
-```
-
-Reboot the system
-```cli
-sudo reboot
-```
-
 
 ### How can I install Netplan without an internet connection?
 
