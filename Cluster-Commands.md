@@ -12,7 +12,7 @@ All of these `functions` are to be defined in each Pi's `~/.bashrc` file and not
 * [`workers` command](#workers-command)
 * [`master-cmd` command](#master-cmd-command)
 * [`cluster-cmd` command](#cluster-cmd-command)
-    * [Date Sync](#date-sync)
+    * [`date` sync](#date-sync)
 * [`cluster-reboot` command](#cluster-reboot-command)
 * [`cluster-shutdown` command](#cluster-shutdown-command)
 * [`node-scp` command](#node-scp-command)
@@ -173,7 +173,7 @@ Sat Feb 23 09:42:30 IST 2019
 **Note**: The reason for `$@` being after `master-cmd $@` is so that the command is executed in the workers first and then in the master node. If a command was to be executed in the master node first and a `reboot` or `shutdown` command is passed then the master would be halted before it can tell the workers what they were supposed to do, thus rebooting/shutting down the master but not the rest of the nodes.
 
 
-## Date Sync
+## `date` sync
 
 As you may have seen, each Pi's date and time may not be synchronized. It may not be a problem now, but for those people who intend on creating "crontab" jobs, which are nothing more but scheduled job or tasks, it could be a critical issue.
 
