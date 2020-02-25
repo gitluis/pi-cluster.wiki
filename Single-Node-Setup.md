@@ -1,3 +1,3 @@
 # Single Node Setup
 
-Describe how to setup one single Pi i nthe cluster (master)
+Describe how to setup one single Pi inthe cluster (master)
