@@ -28,16 +28,21 @@ Steps to connect:
 4. If page shows up, you have successfully connected your board to the internet.
 6. Done!
 
-For troubleshooting possible Ethernet connectivity issues, refer to [How to Fix Your Internet Connection: 15 Steps (with Pictures)](https://www.wikihow.com/Fix-Your-Internet-Connection).
+Troubleshooting:
+* Refer to [How to Fix Your Internet Connection: 15 Steps (with Pictures)](https://www.wikihow.com/Fix-Your-Internet-Connection).
 
 
 # WiFi Connection
 
-If you are using the command-line interface, refer to the next section for details on how to set up WiFi through the command line.
+Requirements:
+* <img src="https://image.flaticon.com/icons/svg/361/361390.svg" width="20px" height="20px"/> Internet access (router)
 
-If you are using the Raspberry Pi Desktop or another Desktop Environment, you can set up wireless networking by going to the network icon at the right-hand end of the menu bar. See [image reference here](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md).
+Steps to connect:
+1. If you are using the command-line interface, refer to the next section for details on how to set up WiFi through the command line.
+1. If you are using the Raspberry Pi Desktop or another Desktop Environment, you can set up wireless networking by going to the network icon at the right-hand end of the menu bar. See [image reference here](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md).
 
-For troubleshooting possible wireless connectivity issues, refer to Raspberry Pi Foundation's [wireless connectivity guide](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md).
+Troubleshooting:
+* Refer to Raspberry Pi Foundation's [wireless connectivity guide](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md).
 
 
 # Setting WiFi Network via CLI
@@ -63,8 +68,8 @@ sudo iwlist wlan0 scan
 ```
 
 Retrieve the following information from your WiFi Network:
-* 'ESSID:"testing" which is the name of the WiFi network
-* 'IE:IEEE 802.11i/WPA2 Version 1' which is the authentication method that such network uses
+* `'ESSID:"testing"'` which is the name of the WiFi network
+* `'IE:IEEE 802.11i/WPA2 Version 1'` which is the authentication method that such network uses
 * The password for the wireless network (commonly found in the back of the router)
 
 Try [using raspi-config](#Using-raspi-config) after writing down the network details. If `raspi-config` fails to connect the Pi to the desired network, the next section covers how to manually add such network to the Pi and connect to it.
