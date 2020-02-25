@@ -140,6 +140,11 @@ By default, it may be disabled, thus we have to enable it
 echo "ENABLED=1" | sudo tee /etc/default/netplan
 ```
 
+Reboot the system
+```cli
+sudo reboot
+```
+
 
 ### How can I install Netplan without an internet connection?
 
