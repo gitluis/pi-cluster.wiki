@@ -27,22 +27,25 @@ OVERCLOCK AT YOUR OWN RISK !!!!!!
 
 **Note**: Heat sinks and fan "hats" may vary for each Raspberry Pi version.
 
-## Information & Limitations
+
+## Known Information
 
 | Status         | CPU Speed | GPU Speed | Over Voltage |
 |:---------------|:----------|:----------|:-------------|
 | Default        | 1500 MHz  | 500 MHz   | =0           |
 | Max. Overclock | 2147 MHz  | 750 MHz   | =6           |
 
-### `over_voltage`
+
+## `over_voltage` Limitations
 
 Values above 6 are only allowed when `force_turbo` is specified: this sets the warranty bit if `over_voltage_*` is also set. This means that if `force_turbo` is specified (whether it is 0 or 1) and the `over_voltage` is set **above 6** then the `warranty` bit is set, thus **voiding your Raspberry Pi warranty**. For more information, please refer to [Overclocking options in config.txt](https://www.raspberrypi.org/documentation/configuration/config-txt/overclocking.md).
+
 
 ## How-to Overclock CPU/GPU
 
 1. Connect your microSD card to a PC
 2. Open file `boot/config.txt` inside the microSD
-3. Modify the file by adding the following under your Raspberry Pi respective version:
+3. Modify the file by adding the following under your corresponding Raspberry Pi version (mine is a Pi 4):
 ```python
 [pi4]
 over_voltage=6
