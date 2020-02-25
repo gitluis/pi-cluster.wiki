@@ -13,7 +13,7 @@
 * [Installing Raspbian](Installing-Raspbian)
 * [Internet Connection](Internet-Connection)
 * [Software Updates](Software-Updates)
-* [Front-end Desktop](Front-end-Desktop)
+* [Miscellaneous](Miscellaneous)
 
 ## [Cluster Guide](Cluster-Guide)
 
