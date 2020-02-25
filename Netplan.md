@@ -1,17 +1,17 @@
-
-* [Network configuration using Netplan](#network-configuration-using-netplan)
-    * [Install Netplan](#install-netplan)
-    * [Getting network details](#getting-network-details)
-    * [Set up network via DHCP](#set-up-network-via-dhcp)
-    * [Set up a static network](#set-up-a-static-network)
-    * [Set up an open wireless network (WiFi)](#set-up-an-open-wireless-network-wifi)
-    * [Set up a WPA-based wireless network](#set-up-a-wpa-based-wireless-network-wifi)
-    * [Network configuration](#network-configuration)
+<img src="https://image.flaticon.com/icons/svg/2526/2526509.svg" width="100px" height="100px"/>
 
 
 # Network configuration using Netplan
 
 As of Ubuntu 18.04 LTS, ubuntu has switched to [Netplan](https://netplan.io/) for configuring network interfaces. Netplan is a [YAML](https://en.wikipedia.org/wiki/YAML)-based configuration system that makes the process of configuring a network simple and very straightforward.
+
+* [Install Netplan](#install-netplan)
+* [Getting network details](#getting-network-details)
+* [Set up network via DHCP](#set-up-network-via-dhcp)
+* [Set up a static network](#set-up-a-static-network)
+* [Set up an open wireless network (WiFi)](#set-up-an-open-wireless-network-wifi)
+* [Set up a WPA-based wireless network](#set-up-a-wpa-based-wireless-network-wifi)
+* [Network configuration](#network-configuration)
 
 ## Install Netplan
 
