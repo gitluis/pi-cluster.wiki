@@ -7,7 +7,7 @@ This section covers how-to set up and connect to the internet on your Raspberry 
 
 * [Ethernet Connection](#ethernet-connection)
 * [WiFi Connection](#wifi-connection)
-* [Setting WiFi Network via the Command Line Interface (CLI)](#setting-wifi-network-via-the-command-line-interface-cli)
+* [Setting WiFi Network via CLI](#setting-wifi-network-via-the-cli)
     * [Using raspi-config](#using-raspi-config)
     * [Getting WiFi network details](#getting-wifi-network-details)
     * [Adding network details to Raspberry Pi](#adding-network-details-to-raspberry-pi)
@@ -46,9 +46,9 @@ If you are using the Raspberry Pi Desktop or another Desktop Environment, you ca
 For troubleshooting possible wireless connectivity issues, refer to Raspberry Pi Foundation's [wireless connectivity guide](https://www.raspberrypi.org/documentation/configuration/wireless/desktop.md).
 
 
-# Setting WiFi Network via the Command Line Interface (CLI)
+# Setting WiFi Network via CLI
 
-How-to configure WiFi Protected Access (WPA) based wireless network interfaces manually on Linux-based operating systems.
+How-to configure WiFi Protected Access (WPA) based wireless network interfaces manually on Linux-based operating systems via the Command Line Interface (CLI).
 
 
 ## Using raspi-config
