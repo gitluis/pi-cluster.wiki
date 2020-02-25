@@ -18,7 +18,7 @@ This section covers how-to set up and connect to the internet on your Raspberry 
     * [Set up a static network](#set-up-a-static-network)
     * [Set up an open wireless network (WiFi)](#set-up-an-open-wireless-network-wifi)
     * [Set up a WPA-based wireless network](#set-up-a-wpa-based-wireless-network-wifi)
-    * [Network configuration](#configuration)
+    * [Network configuration](#network-configuration)
 
 
 # Ethernet Connection
@@ -262,4 +262,4 @@ Verify you are connected to the internet
 ```cli
 ping google.com
 ```
-You should start seeing data being received constantly, meaning you are downloading packets from google.com as a test. Type `Ctrl+C`
+You should start seeing data being received constantly, meaning you are downloading packets from google.com as a test. Type `Ctrl+C` to interrupt.
