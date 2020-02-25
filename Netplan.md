@@ -1,7 +1,7 @@
 <img src="https://image.flaticon.com/icons/svg/2526/2526509.svg" width="100px" height="100px"/>
 
 
-# Network configuration using Netplan
+# Netplan
 
 As of Ubuntu 18.04 LTS, ubuntu has switched to [Netplan](https://netplan.io/) for configuring network interfaces. Netplan is a [YAML](https://en.wikipedia.org/wiki/YAML)-based configuration system that makes the process of configuring a network simple and very straightforward.
 
