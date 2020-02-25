@@ -5,7 +5,7 @@
 
 This section covers different methods on how-to set up and connect to the internet on your Raspberry Pi.
 
-**Ethernet** is the preferred and reliable method.
+**Ethernet** is the preferred and easiest method.
 
 * [Ethernet Connection](#ethernet-connection)
 * [WiFi Connection](#wifi-connection)
