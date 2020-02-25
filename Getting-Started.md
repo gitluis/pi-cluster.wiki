@@ -13,6 +13,4 @@ Each of the following sections is intended to prepare you for all of your needs 
 * [Installing Raspbian](Installing-Raspbian) - provides a guide on how to install Raspbian into your Pi
 * [Internet Connection](Internet-Connection) - contains information on how to connect your Pi to the internet
 * [Software Updates](Software-Updates) - learn how to update and upgrade operating system, software and hardware
-* [Front-end Desktop](Front-end-Desktop) - helps you discover other desktop environment alternatives
-
-Enjoy the road ahead 😀!
+* [Miscellaneous](Miscellaneous) - discover other "good-to-know" information
