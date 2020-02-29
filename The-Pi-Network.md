@@ -156,6 +156,8 @@ To generate private/public keys, run this command
 ssh-keygen -t ed25519
 ```
 
+Press Enter twice.
+
 That will generate a private and public key-pair within the `~/.ssh` hidden directory. The private key is stored in file `~/.ssh/id_ed25519` and the public key is in file `~/.ssh/id_ed25519.pub`. **DO NOT TOUCH THE PRIVATE KEY!**
 
 **Reminder**: You have to generate keys manually on each Raspberry Pi.
