@@ -8,7 +8,7 @@ Formatting an SD card depends on the type of operating system you are using. Whe
 **Note:** SD cards higher than 32GB are considered SDXC cards instead, read  [SDXC Formatting Guide](https://www.raspberrypi.org/documentation/installation/sdxc_formatting.md) for more details.
 
 
-## Raspberry Pi Imager
+## Raspberry Pi Imager Downloads
 
 * [Download Raspberry Pi Imager for Windows](https://downloads.raspberrypi.org/imager/imager.exe)
 * [Download Raspberry Pi Imager for macOS](https://downloads.raspberrypi.org/imager/imager.dmg)
@@ -17,7 +17,7 @@ Formatting an SD card depends on the type of operating system you are using. Whe
 
 ## Format SD Card
 
-1. Install [Raspberry Pi Imager](#raspberry-pi-imager) in your computer
+1. Install **Raspberry Pi Imager** in your computer
 2. Insert your microSD card to your computer
 3. Open Raspberry Pi Imager
 4. Click on `Choose OS`
