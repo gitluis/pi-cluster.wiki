@@ -12,8 +12,8 @@ Raspbian can be installed the same way you write any other operating system imag
 
 1. Format your micro SD card ([how-to](Formatting-SD-Cards))
 2. Download [Raspberry Pi Imager](Formatting-SD-Cards#raspberry-pi-imager-downloads)
-3. Install **Raspberry Pi Imager**
-4. Open **Raspberry Pi Imager**
+3. Install Raspberry Pi Imager in your computer
+4. Open Raspberry Pi Imager
 5. Click on `Choose OS`
 <img src="https://i.ibb.co/YX9fHVk/format-sd-card-1.png" width="600px" height="400px"/>
 
