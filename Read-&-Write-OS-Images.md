@@ -10,29 +10,28 @@ Operating system images are similar but different from zipped files. Similar bec
 
 It is worth mentioning that sometimes images can come in zip format. The reason for that is to compress the image even further and have a lighter file.
 
-Tools like [balenaEtcher](https://www.balena.io/etcher/) are able to read images off zipped files but for [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) you would have to extract the zip file contents (the image) to some location in your computer first.
 
-Refer to Raspberry Pi Foundation's [full guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) on how to download and write an image.
-
-
-## Flash Images
+## Write Raspbian Images
 
 1. Format your microSD card ([how-to](Formatting-SD-Cards))
-1. Download [balenaEtcher](https://www.balena.io/etcher/)
-1. Open balenaEtcher
-1. Select the OS image
-1. Select target drive (microSD drive)
-1. Flash!
+1. Download [Raspberry Pi Imager](Formatting-SD-Cards#raspberry-pi-imager-downloads)
+1. Install **Raspberry Pi Imager**
+1. Open **Raspberry Pi Imager**
+1. Click on `Choose OS`
+1. Select between `Raspbian`, `Raspbian Lite`, and `Raspbian Full` images
+    * Raspbian - A port of Debian with the Raspberry Pi Desktop **(recommended)**
+    * Raspbian Lite - A port of Debian with NO desktop environment (command-line interface / terminal only)
+    * Raspbian Full - A port of Debian with desktop and recommended applications
+1. Click on `Choose SD Card`
+1. Select your microSD card
+1. Click on `Write`
+1. Imager will start writing the image to the microSD card and verify its contents
+1. Wait until finished
 
 
-## Write Images
+## Write Custom Images
 
-1. Format your microSD card ([how-to](Formatting-SD-Cards))
-1. Download [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/)
-1. Open Win32 Disk Imager
-1. Select the Image File (blue folder to browse)
-1. Select the Device (microSD drive)
-1. Click on Write
+//
 
 
 ## Read Images
