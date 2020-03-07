@@ -28,7 +28,7 @@ sudo shutdown now
 
 Now for each micro SD card you have (excluding the one with Raspbian on it), we do the following:
 1. Insert micro SD card into your laptop or computer (not the Raspberry Pi)
-1. Format the micro SD card ([How-to Format SD Cards](Formatting-SD-Cards))
-1. Write the `raspbian-preinstalled.img` to the micro SD card ([How-to Write Images](Read-&-Write-OS-Images#write-images))
+1. Format the micro SD card ([How-to Format SD Cards](Formatting-SD-Cards#format-sd-card))
+1. Write the `raspbian-preinstalled.img` to the micro SD card ([How-to Write Images](Read-&-Write-OS-Images#write-custom-images))
 
 That's it, you are done!
