@@ -66,6 +66,11 @@ sudo nano /etc/hostname
 
 By changing the hostname to `master` and `workerX` you will be able to distinguish them.
 
+Reboot for changes to take effect
+```cli
+shutdown -r now
+```
+
 
 ## Mapping the hostname
 
@@ -188,11 +193,3 @@ scp ~/.ssh/authorized_keys pi@workerX:~/.ssh/authorized_keys
 Where `X` represents the Pi Number in the [Network Lookup Table](#network-lookup-table).
 
 You should now be able to log in remotely to any Pi on the network from any other Pi.
-
-
-# Reboot Cluster
-
-Upon completion of all previous steps; simply reboot each Pi.
-```cli
-sudo reboot
-```
