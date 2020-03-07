@@ -6,7 +6,7 @@
 The following set of sections cover all required information to build a cluster of Raspberry Pi's from hardware to software, installation, configuration and test of applications.
 
 * [Hardware List](Hardware-List) - List of hardware required for the cluster
-* [Clone OS](Clone-OS) - Information on operating system installation across all computers
+* [Install OS](Install-OS) - Information on operating system installation across all computers
 * [The Pi Network](The-Pi-Network) - Information on how to connect computers together
 * [Cluster Commands](Cluster-Commands) - Create functions for cluster command execution
 * [Cluster Security](Cluster-Security) - A guide on how to secure your cluster
