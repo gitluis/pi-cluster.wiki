@@ -38,4 +38,4 @@ Formatting an SD card depends on the type of operating system you are using. Whe
 
 10. micro SD Card is now formatted successfully
 11. Remove micro SD card from your computer
-12. Done!
+12. Done
