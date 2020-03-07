@@ -59,7 +59,7 @@ Raspbian by default, sets the `hostname` of each Pi to `raspberrypi`. Such hostn
 
 By changing the hostname to `master` and `workerX` you will be able to distinguish between the nodes.
 
-Edit file `/etc/hostname` and replace `raspberrypi` hostname with the new one
+Edit file `/etc/hostname` and replace `raspberrypi` with each the Pi's hostname
 ```cli
 sudo nano /etc/hostname
 ```
