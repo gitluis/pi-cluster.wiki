@@ -25,7 +25,7 @@ Formatting an SD card depends on the type of operating system you are using. Whe
 1. Click on `Choose SD Card`
 1. Select your microSD card
 1. Click on `Write`
-1. Eject/unmount the microSD card
+1. Eject the microSD card
 
 
 ## Format SD Card with Images
