@@ -27,11 +27,11 @@ Let's enumerate each Pi and outline the network configuration we want to achieve
 
 | Pi Number | Interface | IP Address    | Hostname |
 |:---------:|:----------|:--------------|:---------|
-|     1     | eth0      | 192.168.0.100 | master   |
-|     2     | eth0      | 192.168.0.101 | worker1  |
-|     3     | eth0      | 192.168.0.102 | worker2  |
-|     4     | eth0      | 192.168.0.103 | worker3  |
-|     5     | eth0      | 192.168.0.104 | worker4  |
+|     0     | eth0      | 192.168.0.100 | master   |
+|     1     | eth0      | 192.168.0.101 | worker1  |
+|     2     | eth0      | 192.168.0.102 | worker2  |
+|     3     | eth0      | 192.168.0.103 | worker3  |
+|     4     | eth0      | 192.168.0.104 | worker4  |
 
 You guessed right! There is a "master" node that will oversee and control the cluster while each "worker" executes whatever command the master issued.
 
