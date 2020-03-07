@@ -35,4 +35,5 @@ Formatting an SD card depends on the type of operating system you are using. Whe
 8. Click on `Write`
 <img src="https://i.ibb.co/hXMKyLq/format-sd-card-5.png" border="0" width="600px" height="400px"/>
 
-9. MicroSD Card is now formatted, eject the microSD card
+9. microSD Card is now formatted successfully
+10. Remove microSD card from your computer
