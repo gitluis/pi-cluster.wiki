@@ -57,20 +57,25 @@ Raspbian by default, sets the `hostname` of each Pi to `raspberrypi`. Such hostn
 
 ## Rename the hostname
 
-Edit file `/etc/hostname` and replace `raspberrypi` hostname with the new one for each Pi as specfied in the [Network Lookup Table](#network-lookup-table)
+By changing the hostname to `master` and `workerX` you will be able to distinguish between the nodes.
+
+Edit file `/etc/hostname` and replace `raspberrypi` hostname with the new one
 ```cli
 sudo nano /etc/hostname
 ```
 
-**Reminder**: You have to change the hostname manually on each Raspberry Pi.
+Each Pi's hostname is specified in the [Network Lookup Table](#network-lookup-table).
 
-By changing the hostname to `master` and `workerX` you will be able to distinguish between the nodes.
+**Reminder**: You have to change the hostname manually on each Raspberry Pi.
 
 
 ## Mapping the hostname
 
-To map each Pi's IP address to it's new respective hostname, edit file `/etc/hosts` and add the following:
+All of your Raspberry Pi's must have each of their IP addresses mapped to their hostnames in the `/etc/hosts` file so that each Pi can fully communicate with each other.
+
+Edit file `/etc/hosts` and add the following:
 ```
+# pi-cluster network
 192.168.0.100    master
 192.168.0.101    worker1
 192.168.0.102    worker2
@@ -78,17 +83,12 @@ To map each Pi's IP address to it's new respective hostname, edit file `/etc/hos
 192.168.0.104    worker4
 ```
 
-**Reminder**: You have to do this manually on each Raspberry Pi.
-
-All of your Raspberry Pi's must have each of their IP addresses mapped to their hostnames in the `/etc/hosts` file so that each Pi can fully communicate with each other.
-
-
-## Reboot the Pi
-
 Reboot system for changes to take effect
 ```cli
 shutdown -r now
 ```
+
+**Reminder**: You have to do this manually on each Raspberry Pi.
 
 
 # Enable Secure Shell (SSH)
