@@ -283,7 +283,9 @@ This copies over (overwrite) the `.bashrc` file to all workers.
 # All commands
 
 ```shell
-
+#
+# Pi-Cluster Commands
+#
 # return the IP address and mapped hostname of each node in the cluster
 function nodes {
   grep "master" /etc/hosts | awk '{print $0}' && \
@@ -326,5 +328,4 @@ function cluster-scp {
     cat $1 | ssh $worker "sudo tee $1" > /dev/null 2>&1
   done
 }
-
 ```
