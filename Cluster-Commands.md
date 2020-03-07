@@ -8,15 +8,16 @@ The following are user-defined cluster command functions that will also facilita
 All of these `functions` are to be defined in each Pi's `~/.bashrc` file and note that some of these depend on having the IP addresses mapped to each hostname in the `/etc/hosts` file.
 
 * [Back-up file `~/.bashrc`](#back-up-file-bashrc)
-* [`nodes` command ](#nodes-command)
-* [`workers` command](#workers-command)
-* [`master-cmd` command](#master-cmd-command)
-* [`cluster-cmd` command](#cluster-cmd-command)
-    * [`date` sync](#date-sync)
-* [`cluster-reboot` command](#cluster-reboot-command)
-* [`cluster-shutdown` command](#cluster-shutdown-command)
-* [`cluster-scp` command](#cluster-scp-command)
 * [All commands](#all-commands)
+    * [`nodes` command ](#nodes-command)
+    * [`workers` command](#workers-command)
+    * [`master-cmd` command](#master-cmd-command)
+    * [`cluster-cmd` command](#cluster-cmd-command)
+        * [`date` sync](#date-sync)
+    * [`cluster-reboot` command](#cluster-reboot-command)
+    * [`cluster-shutdown` command](#cluster-shutdown-command)
+    * [`cluster-scp` command](#cluster-scp-command)
+* [Add commands to `~/.bashrc`](#add-commands-to-bashrc)
 
 
 # Back-up file `~/.bashrc`
@@ -32,6 +33,56 @@ cp ~/.bashrc.bak ~/.bashrc
 source ~/.bashrc
 ```
 
+# All commands
+
+```shell
+# ------------------- #
+# Pi-Cluster Commands #
+# ------------------- #
+
+# return the IP address and mapped hostname of each node in the cluster
+function nodes {
+  grep "master" /etc/hosts | awk '{print $0}' && \
+  grep "worker" /etc/hosts | awk '{print $0}'
+}
+
+# return only the hostname of each worker in the cluster
+function workers {
+  grep "worker" /etc/hosts | awk '{print $2}'
+}
+
+# send a command to be executed by all workers in the cluster
+function master-cmd {
+  for worker in $(workers)
+  do
+    ssh $worker "$@"
+  done
+}
+
+# send a command to be executed by all nodes in the cluster
+function cluster-cmd {
+  master-cmd $@
+  $@
+}
+
+# reboot all nodes in the cluster at the same time
+function cluster-reboot {
+  cluster-cmd shutdown -r now
+}
+
+# shutdown all nodes in the cluster at the same time
+function cluster-shutdown {
+  cluster-cmd shutdown now
+}
+
+# transfer files from one node to all other nodes
+function cluster-scp {
+  for worker in $(workers)
+  do
+    cat $1 | ssh $worker "sudo tee $1" > /dev/null 2>&1
+  done
+}
+```
 
 # `nodes` command
 
@@ -278,55 +329,3 @@ cluster-scp ~/.bashrc
 ```
 
 This copies over (overwrite) the `.bashrc` file to all workers.
-
-
-# All commands
-
-```shell
-# ------------------- #
-# Pi-Cluster Commands #
-# ------------------- #
-
-# return the IP address and mapped hostname of each node in the cluster
-function nodes {
-  grep "master" /etc/hosts | awk '{print $0}' && \
-  grep "worker" /etc/hosts | awk '{print $0}'
-}
-
-# return only the hostname of each worker in the cluster
-function workers {
-  grep "worker" /etc/hosts | awk '{print $2}'
-}
-
-# send a command to be executed by all workers in the cluster
-function master-cmd {
-  for worker in $(workers)
-  do
-    ssh $worker "$@"
-  done
-}
-
-# send a command to be executed by all nodes in the cluster
-function cluster-cmd {
-  master-cmd $@
-  $@
-}
-
-# reboot all nodes in the cluster at the same time
-function cluster-reboot {
-  cluster-cmd shutdown -r now
-}
-
-# shutdown all nodes in the cluster at the same time
-function cluster-shutdown {
-  cluster-cmd shutdown now
-}
-
-# transfer files from one node to all other nodes
-function cluster-scp {
-  for worker in $(workers)
-  do
-    cat $1 | ssh $worker "sudo tee $1" > /dev/null 2>&1
-  done
-}
-```
