@@ -10,6 +10,10 @@ Operating system images are similar but different from zipped files. Similar bec
 
 It is worth mentioning that sometimes images can come in zip format. The reason for that is to compress the image even further and have a lighter file.
 
+* [Write Raspbian Images](#write-raspbian-images)
+* [Write Custom Images](#write-custom-images)
+* [Read Images](#read-images)
+
 
 ## Write Raspbian Images
 
