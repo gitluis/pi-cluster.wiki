@@ -10,7 +10,7 @@ The following contains a list of required (and optional) hardware components for
 | Raspberry Pi 4 Model B (2GB)      | 5        | Required          |
 | 16 or 32 GB microSD Card          | 5        | Required          |
 | USB Wall Charger 2.4A Multi-port* | 1        | Required          |
-| USB Type C 1ft Cables             | 5        | Required          |
+| USB Type C Cables                 | 5        | Required          |
 | 5-Port Network Switch             | 1        | Required          |
 | Ethernet cables                   | 5        | Required          |
 | Keyboard                          | 1        | Required          |
