@@ -23,7 +23,7 @@ The so called [Local Area Network (LAN)](https://www.howtogeek.com/353283/what-i
 
 # Network Lookup Table
 
-Let's enumerate each Pi and outline the network configuration we want to achieve below.
+Let's enumerate each Pi and outline the network configuration for reference.
 
 | Pi Number | Interface | IP Address    | Hostname |
 |:---------:|:----------|:--------------|:---------|
