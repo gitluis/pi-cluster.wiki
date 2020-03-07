@@ -10,7 +10,7 @@ There is a wide variety of linux distribution desktop environments. While you ca
 
 The Ubuntu desktop environments are very well known and most common due to Ubuntu's different flavors across Linux-based systems. These shall work on any linux-based OS, although that may not be the case for **Raspbian**.
 
-**Note**: These commands seem not work on a Pi with Raspbian on it.
+**Note**: These commands **do not work** on a Raspberry Pi with Raspbian installed.
 
 ## Installing a Desktop Environment
 
