@@ -11,9 +11,11 @@ Here we take some extra-security measurements for our cluster to avoid any suspi
 * [Change default username](#change-default-username)
     * [Add new user](#add-new-user)
     * [Remove `pi` user](#remove-pi-user)
-* [Key-based Authentication](#key-base-authentication)
-* [Add Firewall](#)
-* [Install `fail2ban`](#)
+* [Key-based Authentication](#key-based-authentication)
+    * [Disable Password Login](#disable-password-login)
+* [Install Uncomplicated Firewall](#install-uncomplicated-firewall)
+    * [Resources](#resources)
+* [Install `fail2ban`](#install-fail2ban)
 
 
 # Change Pi default password
@@ -104,3 +106,92 @@ Reboot the system
 ```cli
 shutdown -r now
 ```
+
+
+# Install Uncomplicated Firewall
+
+A firewall provides packet filtering and we can use [ufw](https://www.linux.com/tutorials/introduction-uncomplicated-firewall-ufw/) which is the default firewall tool in Ubuntu.
+
+Install the firewall
+```cli
+sudo apt install ufw
+```
+
+To enable the firewall, use
+```cli
+sudo ufw enable
+```
+
+To disable the firewall, use
+```cli
+sudo ufw disable
+```
+
+To list the firewall current settings
+```cli
+sudo ufw status
+```
+
+To limit login attempts on SSH port (22) using TCP
+```cli
+sudo ufw limit ssh/tcp
+```
+
+To limit login attempts on SSH port (22) using UDP
+```cli
+sudo ufw limit ssh/udp
+```
+
+The last two configurations denies connection if an IP address has attempted to connect six or more times in the last 30 seconds.
+
+Deny access to port 30 from IP address 192.168.2.1
+```cli
+sudo ufw deny from 192.168.2.1 port 30
+```
+
+
+## Resources
+
+* [Securing your Raspberry Pi](https://www.raspberrypi.org/documentation/configuration/security.md)
+* [An Introduction to Uncomplicated Firewall](https://www.linux.com/tutorials/introduction-uncomplicated-firewall-ufw/)
+
+
+# Install `fail2ban`
+
+"If you are using your Raspberry Pi as some sort of server, for example an `ssh` or a webserver, your firewall will have deliberate 'holes' in it to let the server traffic through. In these cases, [Fail2ban](www.fail2ban.org) can be useful. Fail2ban, written in Python, is a scanner that examines the log files produced by the Raspberry Pi, and checks them for suspicious activity. It catches things like multiple brute-force attempts to log in, and can inform any installed firewall to stop further login attempts from suspicious IP addresses. It saves you having to manually check log files for intrusion attempts and then update the firewall (via `iptables`) to prevent them." - [The Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/configuration/security.md)
+
+Install fail2ban
+```cli
+sudo apt install fail2ban
+```
+
+Enable fail2ban and take a look at rules for SSH
+```cli
+sudo /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
+sudo nano /etc/fail2ban/jail.local
+```
+
+Look for section named `[ssh]` that look as follows
+```conf
+[ssh]
+enabled  = true
+port     = ssh
+filter   = sshd
+logpath  = /var/log/auth.log
+maxretry = 6
+```
+
+This section let's you know that `fail2ban` will examine the SSH port, filter it using `/etc/fail2ban/filter.d/sshd.conf` parameters, parse `/var/log/auth.log` for malicious activity and allow 6 connection attempt retries before detection threshold is reached.
+
+The default ban action is
+```
+# Default banning action (e.g. iptables, iptables-new,
+# iptables-multiport, shorewall, etc) It is used to define
+# action_* variables. Can be overridden globally or per
+# section within jail.local file
+banaction = iptables-multiport
+```
+
+`iptables-multiport` means that the Fail2ban system will run the `/etc/fail2ban/action.d/iptables-multiport.conf` file when the detection threshold is reached.
+
+You can find more on Fail2Ban at [this tutorial](https://www.digitalocean.com/community/tutorials/how-fail2ban-works-to-protect-services-on-a-linux-server).
