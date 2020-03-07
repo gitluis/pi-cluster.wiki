@@ -200,9 +200,9 @@ cat ~/.ssh/id_ed22519.pub | ssh pi@master 'cat >> ~/.ssh/authorized_keys'
 
 Enter the `master`'s password if prompted.
 
-5. Repeat steps 3-4 for each worker
+5. Repeat steps 3-4 for each worker specified in the [Network Lookup Table](#network-lookup-table)
 6. Login to master node
-6. Copy the master's SSH authorized keys file to each worker `X`
+6. Overwrite the master's SSH authorized keys file to each worker `X`
 ```cli
 scp ~/.ssh/authorized_keys pi@workerX:~/.ssh/authorized_keys
 ```
