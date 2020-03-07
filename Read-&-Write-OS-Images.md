@@ -26,7 +26,7 @@ It is worth mentioning that sometimes images can come in zip format. The reason 
         * Example: `C:\Users\gitluis\Desktop\your-image-file-name.img`
 1. Select the Device (micro SD drive)
 1. Click on Read
-1. Done!
+1. Done
 
 
 ## Write Custom Images
@@ -55,4 +55,4 @@ It is worth mentioning that sometimes images can come in zip format. The reason 
 
 10. The image will start being written to the micro SD card and verify its contents
 11. Wait until it finish
-12. Done!
+12. Done
