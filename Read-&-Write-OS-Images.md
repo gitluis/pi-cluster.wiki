@@ -10,9 +10,21 @@ Operating system images are similar but different from zipped files. Similar bec
 
 It is worth mentioning that sometimes images can come in zip format. The reason for that is to compress the image even further and have a lighter file.
 
+* [Read Images](#read-images)
 * [Write Raspbian Images](#write-raspbian-images)
 * [Write Custom Images](#write-custom-images)
-* [Read Images](#read-images)
+
+
+## Read Images
+
+1. Download [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/)
+1. Open Win32 Disk Imager
+1. Write the Image file destination path (blue folder to browse)
+    * Make sure file name ends with ".img"
+1. Select the Device (micro SD drive)
+1. Click on Read
+1. Image will be stored in the folder location specified with the file name given
+    * Example: `C:\Users\username\Desktop\your-image-file-name.img`
 
 
 ## Write Raspbian Images
@@ -66,15 +78,3 @@ It is worth mentioning that sometimes images can come in zip format. The reason 
 
 10. Imager will start writing the image to the micro SD card and verify its contents
 11. Wait until finished
-
-
-## Read Images
-
-1. Download [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/)
-1. Open Win32 Disk Imager
-1. Write the Image file destination path (blue folder to browse)
-    * Make sure file name ends with ".img"
-1. Select the Device (micro SD drive)
-1. Click on Read
-1. Image will be stored in the folder location specified with the file name given
-    * Example: `C:\Users\username\Desktop\your-image-file-name.img`
