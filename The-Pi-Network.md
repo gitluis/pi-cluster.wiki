@@ -71,11 +71,11 @@ By changing the hostname to `master` and `workerX` you will be able to distingui
 
 To map all Pi's IP addresses to it's new respective hostname, edit file `/etc/hosts` and add the following:
 ```
-192.168.0.101    master
+192.168.0.100    master
+192.168.0.101    worker1
 192.168.0.102    worker2
 192.168.0.103    worker3
 192.168.0.104    worker4
-192.168.0.105    worker5
 ```
 
 **Reminder**: You have to do this manually on each Raspberry Pi.
