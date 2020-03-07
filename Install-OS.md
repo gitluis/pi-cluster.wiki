@@ -14,4 +14,9 @@ There are two different method(s) to accomplish this OS installation:
 
 1. Use our [Installing Raspbian](Installing-Raspbian) guide to install Raspbian into an SD card
 2. Use our [Software Update](Software-Update) guide to update and upgrade Raspbian
-2. Repeat steps above for each of your other SD cards
+2. Repeat steps 1-2 for each of your other SD cards
+
+
+## Clone Image
+
+If you want to install, update & upgrade Raspbian once and then clone that image across your other SD cards, refer to our [Clone OS](Clone-OS) guide.
