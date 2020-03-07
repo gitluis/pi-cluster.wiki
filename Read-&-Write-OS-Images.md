@@ -58,10 +58,10 @@ It is worth mentioning that sometimes images can come in zip format. The reason 
 8. Click on `Choose SD Card`
 <img src="https://i.ibb.co/g7LRvG2/format-sd-card-4.png" width="600px" height="400px"/>
 
-9. Select
+9. Select your micro SD card
 <img src="https://i.ibb.co/KFdTMV4/format-sd-card-5.png" width="600px" height="400px"/>
 
-
+10. Click on `Write`
 <img src="https://i.ibb.co/1K0m4Sc/format-sd-card-6.png" width="600px" height="400px"/>
 
 10. Imager will start writing the image to the micro SD card and verify its contents
