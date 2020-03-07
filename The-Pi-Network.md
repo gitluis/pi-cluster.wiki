@@ -9,7 +9,8 @@ The so called [Local Area Network (LAN)](https://www.howtogeek.com/353283/what-i
 * [Assign a static IP address](#assign-a-static-ip-address)
 * [Change Hostname](#change-hostname)
     * [Rename the hostname](#rename-the-hostname)
-    * [Mapping the hostname](#mapping-the-hostname) 
+    * [Mapping the hostname](#mapping-the-hostname)
+    * [Reboot the Pi](#reboot-the-pi)
 * [Enable Secure Shell (SSH)](#enable-secure-shell-ssh)
     * [Enable SSH](#enable-ssh)
         * [Enable via Terminal](#enable-via-terminal)
@@ -83,7 +84,7 @@ To map all Pi's IP addresses to it's new respective hostname, edit file `/etc/ho
 All of your Raspberry Pi's must have each of their IP addresses mapped to their hostnames in the `/etc/hosts` file so that each Pi can fully communicate with each other.
 
 
-## Reboot
+## Reboot the Pi
 
 Reboot system for changes to take effect
 ```cli
