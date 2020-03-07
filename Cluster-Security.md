@@ -5,7 +5,7 @@
 
 "The security of your Raspberry Pi is important. Gaps in security leave your Raspberry Pi open to hackers who can then use it without your permission." - [The Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/configuration/security.md)
 
-Here we take some extra-security measurements for our cluster to avoid any suspicious or unknown incoming traffic to our cluster to keep our cluster secured.
+Here we take some extra-security measurements for our cluster to avoid any suspicious or unknown incoming traffic to our cluster and keep our cluster secured.
 
 * [Change Pi default password](#change-pi-default-password)
 * [Change default username](#change-default-username)
@@ -86,3 +86,21 @@ Since we have already created keys for each node in the cluster and they can com
 
 ## Disable Password Login 
 
+Edit `/etc/ssh/sshd_config` file
+```cli
+sudo nano /etc/ssh/ssh_config
+```
+
+Modify the following lines to `no`
+```text
+ChallengeResponseAuthentication no
+PasswordAuthentication no
+UsePAM no
+```
+
+Save the file.
+
+Reboot the system
+```cli
+shutdown -r now
+```
