@@ -193,4 +193,15 @@ banaction = iptables-multiport
 
 `iptables-multiport` means that the Fail2ban system will run the `/etc/fail2ban/action.d/iptables-multiport.conf` file when the detection threshold is reached.
 
+To permanently ban an IP address after 4 failed attempts, change `bantime` to -1
+```
+[ssh]
+enabled  = true
+port     = ssh
+filter   = sshd
+logpath  = /var/log/auth.log
+maxretry = 4
+bantime = -1
+```
+
 You can find more on Fail2Ban at [this tutorial](https://www.digitalocean.com/community/tutorials/how-fail2ban-works-to-protect-services-on-a-linux-server).
