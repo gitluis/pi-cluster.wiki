@@ -53,5 +53,6 @@ It is worth mentioning that sometimes images can come in zip format. The reason 
 10. Click on `Write`
 <img src="https://i.ibb.co/1K0m4Sc/format-sd-card-6.png" width="600px" height="400px"/>
 
-10. Imager will start writing the image to the micro SD card and verify its contents
-11. Wait until finished
+10. The image will start being written to the micro SD card and verify its contents
+11. Wait until it finishes
+12. Done!
