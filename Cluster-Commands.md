@@ -204,7 +204,7 @@ Add at the bottom of the file
 ```shell
 # reboot all nodes in the cluster at the same time
 function cluster-reboot {
-  cluster-cmd sudo shutdown -r now
+  cluster-cmd shutdown -r now
 }
 ```
 
@@ -232,7 +232,7 @@ Add at the bottom of the file
 ```shell
 # shutdown all nodes in the cluster at the same time
 function cluster-shutdown {
-  cluster-cmd sudo shutdown now
+  cluster-cmd shutdown now
 }
 ```
 
@@ -311,12 +311,12 @@ function cluster-cmd {
 
 # reboot all nodes in the cluster at the same time
 function cluster-reboot {
-  cluster-cmd sudo shutdown -r now
+  cluster-cmd shutdown -r now
 }
 
 # shutdown all nodes in the cluster at the same time
 function cluster-shutdown {
-  cluster-cmd sudo shutdown now
+  cluster-cmd shutdown now
 }
 
 # transfer files from one node to all other nodes
