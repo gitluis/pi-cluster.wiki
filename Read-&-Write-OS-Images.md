@@ -18,7 +18,8 @@ It is worth mentioning that sometimes images can come in zip format. The reason 
 ## Read Images
 
 1. Download [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/)
-1. Open Win32 Disk Imager
+1. Install **Win32 Disk Imager**
+1. Open **Win32 Disk Imager**
 1. Write the Image file destination path (blue folder to browse)
     * Make sure file name ends with ".img"
 1. Select the Device (micro SD drive)
