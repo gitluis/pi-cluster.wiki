@@ -20,7 +20,6 @@ The so called [Local Area Network (LAN)](https://www.howtogeek.com/353283/what-i
     * [How to Login Remotely](#how-to-login-remotely)
     * [Generate SSH Keys](#generate-ssh-keys)
     * [Append to Authorized Keys File](#append-to-authorized-keys-file)
-* [Reboot Cluster](#reboot-cluster)
 
 # Network Lookup Table
 
