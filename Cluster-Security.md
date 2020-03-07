@@ -14,7 +14,6 @@ Here we take some extra-security measurements for our cluster to avoid any suspi
 * [Key-based Authentication](#key-based-authentication)
     * [Disable Password Login](#disable-password-login)
 * [Install Uncomplicated Firewall](#install-uncomplicated-firewall)
-    * [Resources](#resources)
 * [Install `fail2ban`](#install-fail2ban)
 
 
@@ -184,7 +183,7 @@ maxretry = 6
 This section let's you know that `fail2ban` will examine the SSH port, filter it using `/etc/fail2ban/filter.d/sshd.conf` parameters, parse `/var/log/auth.log` for malicious activity and allow 6 connection attempt retries before detection threshold is reached.
 
 The default ban action is
-```
+```conf
 # Default banning action (e.g. iptables, iptables-new,
 # iptables-multiport, shorewall, etc) It is used to define
 # action_* variables. Can be overridden globally or per
