@@ -1,4 +1,3 @@
-<img src="https://image.flaticon.com/icons/svg/1088/1088537.svg" width="100px" height="100px"/>
 <img src="https://image.flaticon.com/icons/svg/2305/2305882.svg" width="100px" height="100px"/>
 <img src="https://image.flaticon.com/icons/svg/1126/1126863.svg" width="100px" height="100px"/>
 <img src="https://image.flaticon.com/icons/svg/337/337931.svg" width="100px" height="100px"/>
