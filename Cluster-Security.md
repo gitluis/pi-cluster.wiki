@@ -11,10 +11,12 @@ Here we take some extra-security measurements for our cluster to avoid any suspi
 * [Change default username](#change-default-username)
     * [Add new user](#add-new-user)
     * [Remove `pi` user](#remove-pi-user)
+    * [Cluster commands](#cluster-commands)
 * [Key-based Authentication](#key-based-authentication)
     * [Disable Password Login](#disable-password-login)
-* [Install Uncomplicated Firewall](#install-uncomplicated-firewall)
-* [Install `fail2ban`](#install-fail2ban)
+* [Internet Exposed](#internet-exposed)
+    * [Install Uncomplicated Firewall](#install-uncomplicated-firewall)
+    * [Install `fail2ban`](#install-fail2ban)
 
 
 # Change Pi default password
@@ -78,6 +80,12 @@ sudo deluser -remove-home pi
 **Note:** If you have data in `/home/pi/` make sure to move it somewhere else before running the command above.
 
 
+## Cluster commands
+
+Keep in mind that the cluster commands provided in [Cluster Commands](Cluster-Commands) section page all were constructed based on a `pi` user. Thus, if you changed your username and removed the `pi` user, you must modify the following commands specifically:
+* [`master-cmd`]()
+* [`cluster-scp`]()
+
 # Key-based Authentication
 
 We learned about SSH Keys in section [Generate SSH Keys](The-Pi-Network#generate-ssh-keys).
@@ -107,7 +115,12 @@ shutdown -r now
 ```
 
 
-# Install Uncomplicated Firewall
+# Internet Exposed
+
+//
+
+
+## Install Uncomplicated Firewall
 
 A firewall provides packet filtering and we can use [ufw](https://www.linux.com/tutorials/introduction-uncomplicated-firewall-ufw/) which is the default firewall tool in Ubuntu.
 
@@ -148,14 +161,12 @@ Deny access to port 30 from IP address 192.168.2.1
 sudo ufw deny from 192.168.2.1 port 30
 ```
 
-
-## Resources
-
+Resources:
 * [Securing your Raspberry Pi](https://www.raspberrypi.org/documentation/configuration/security.md)
 * [An Introduction to Uncomplicated Firewall](https://www.linux.com/tutorials/introduction-uncomplicated-firewall-ufw/)
 
 
-# Install `fail2ban`
+## Install `fail2ban`
 
 "If you are using your Raspberry Pi as some sort of server, for example an `ssh` or a webserver, your firewall will have deliberate 'holes' in it to let the server traffic through. In these cases, [Fail2ban](www.fail2ban.org) can be useful. Fail2ban, written in Python, is a scanner that examines the log files produced by the Raspberry Pi, and checks them for suspicious activity. It catches things like multiple brute-force attempts to log in, and can inform any installed firewall to stop further login attempts from suspicious IP addresses. It saves you having to manually check log files for intrusion attempts and then update the firewall (via `iptables`) to prevent them." - [The Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/configuration/security.md)
 
