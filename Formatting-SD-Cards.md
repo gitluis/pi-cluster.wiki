@@ -21,18 +21,18 @@ Formatting an SD card depends on the type of operating system you are using. Whe
 2. Insert your microSD card to your computer
 3. Open Raspberry Pi Imager
 4. Click on `Choose OS`
-<img src="https://i.ibb.co/YX9fHVk/format-sd-card-1.png" border="0"/>
+<img src="https://i.ibb.co/YX9fHVk/format-sd-card-1.png" border="0" width="600px" height="400px"/>
 
 5. Select `Erase`
-<img src="https://i.ibb.co/fvJfngM/format-sd-card-2.png" border="0">
+<img src="https://i.ibb.co/fvJfngM/format-sd-card-2.png" border="0" width="600px" height="400px"/>
 
 6. Click on `Choose SD Card`
-<img src="https://i.ibb.co/F5Z2YhD/format-sd-card-3.png" border="0">
+<img src="https://i.ibb.co/F5Z2YhD/format-sd-card-3.png" border="0" width="600px" height="400px"/>
 
 7. Select your microSD card
-<img src="https://i.ibb.co/B42vYst/format-sd-card-4.png" border="0">
+<img src="https://i.ibb.co/B42vYst/format-sd-card-4.png" border="0" width="600px" height="400px"/>
 
 8. Click on `Write`
-<img src="https://i.ibb.co/hXMKyLq/format-sd-card-5.png" border="0">
+<img src="https://i.ibb.co/hXMKyLq/format-sd-card-5.png" border="0" width="600px" height="400px"/>
 
 9. MicroSD Card is now formatted, eject the microSD card
