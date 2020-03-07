@@ -21,9 +21,6 @@ It is worth mentioning that sometimes images can come in zip format. The reason 
 <img src="https://i.ibb.co/YX9fHVk/format-sd-card-1.png" border="0" width="600px" height="400px">
 
 6. Select between `Raspbian`, `Raspbian Lite`, and `Raspbian Full` images
-    * Raspbian - A port of Debian with the Raspberry Pi Desktop **(recommended)**
-    * Raspbian Lite - A port of Debian with NO desktop environment (command-line interface / terminal only)
-    * Raspbian Full - A port of Debian with desktop and recommended applications
 <img src="https://i.ibb.co/KKS0wmZ/format-sd-card-2.png" border="0" width="600px" height="400px">
 
 7. Click on `Choose SD Card`
