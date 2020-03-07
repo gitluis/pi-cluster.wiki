@@ -10,9 +10,9 @@ Formatting an SD card depends on the type of operating system you are using. Whe
 
 ## Raspberry Pi Imager
 
-* [Raspberry Pi Imager for Windows](https://downloads.raspberrypi.org/imager/imager.exe)
-* [Raspberry Pi Imager for macOS](https://downloads.raspberrypi.org/imager/imager.dmg)
-* [Raspberry Pi Imager for Ubuntu](https://downloads.raspberrypi.org/imager/imager_amd64.deb)
+* [Download Raspberry Pi Imager for Windows](https://downloads.raspberrypi.org/imager/imager.exe)
+* [Download Raspberry Pi Imager for macOS](https://downloads.raspberrypi.org/imager/imager.dmg)
+* [Download Raspberry Pi Imager for Ubuntu](https://downloads.raspberrypi.org/imager/imager_amd64.deb)
 
 
 ## Format SD Card
