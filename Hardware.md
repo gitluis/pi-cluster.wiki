@@ -43,8 +43,8 @@ Values above 6 are only allowed when `force_turbo` is specified: this sets the w
 
 ## How-to Overclock CPU/GPU
 
-1. Connect your microSD card to a PC
-2. Open file `boot/config.txt` inside the microSD
+1. Connect your micro SD card to a PC
+2. Open file `boot/config.txt` inside the micro SD card
 3. Modify the file by adding the following under your corresponding Raspberry Pi version (mine is a Pi 4):
 ```python
 [pi4]
