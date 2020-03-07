@@ -17,9 +17,10 @@ The so called [Local Area Network (LAN)](https://www.howtogeek.com/353283/what-i
         * [Enable via Desktop](#enable-via-desktop)
         * [Enable via raspi-config](#enable-via-raspi-config)
     * [Start SSH](#start-ssh)
-    * [How to Login Remotely](#how-to-login-remotely)
+* [Remote Log-in](#remote-log-in)
     * [Generate SSH Keys](#generate-ssh-keys)
-    * [Append to Authorized Keys File](#append-to-authorized-keys-file)
+        * [How to Generate Keys](#how-to-generate-keys)
+    * [Setup Cluster Keys](#setup-cluster-keys)
 
 # Network Lookup Table
 
@@ -102,7 +103,7 @@ We need SSH for each Pi to communicate with each other and be able to execute co
 
 SSH is disabled by default as of latest Raspbian versions. Thus, we need to enable it but first, you must change your default password.
 
-To change your default password, simply open a terminal window and type in `passwd` then hit Enter. Type in your new password and confirm it. You can use the same password for all Pi's or a custom one per Pi, up to you.
+To change your default password, simply open a terminal window, type in `passwd`, press enter and follow the prompts. We suggest something easy while configuring the cluster, we will discuss [Cluster Security](Cluster-Security) measurements later.
 
 
 ### Enable via Terminal
@@ -120,6 +121,7 @@ sudo systemctl enable ssh
 1. Select `Enabled` right next to `SSH`
 1. Click `OK`
 1. Start the service
+
 
 ### Enable via `raspi-config`
 
@@ -139,16 +141,16 @@ sudo systemctl start ssh
 ```
 
 
-## How to Login Remotely
+# Remote Log-in
 
 With the `hostname` mapped to each IP address on each Pi and SSH enabled, remote login becomes easier
 ```cli
 ssh pi@worker3
 ```
 
-If that is your first time remotely logging in to `worker3`, it will ask you if you trust the destination, type in `yes` and hit Enter.
+If that is your first time remotely logging in to `worker3`, it will ask you if you trust the destination, type in `yes` and press enter.
 
-The **problem** here is that everytime you log in remotely to any other Pi, it will ask you for that Pi's password. Not cool!
+The **problem** here is that every time you log in remotely to any other Pi, it will ask you for that Pi's password.
 
 
 ## Generate SSH Keys
@@ -157,7 +159,8 @@ To avoid typing in the password of the computer we're trying to remotely log in 
 
 The private key is solely for the computer in which the key is being generated (**not to be shared**) while the public key can be shared among other computers for these to be able to securely login remotely without entering a password.
 
-### Generating Keys
+
+### How to Generate Keys
 
 To generate private/public keys, run this command
 ```cli
@@ -166,33 +169,47 @@ ssh-keygen -t ed25519
 
 Press Enter twice.
 
-That will generate a private and public key-pair within the `~/.ssh` hidden directory. The private key is stored in file `~/.ssh/id_ed25519` and the public key is in file `~/.ssh/id_ed25519.pub`. **DO NOT TOUCH THE PRIVATE KEY!**
-
-**Reminder**: You have to generate keys manually on each Raspberry Pi.
+That will generate a private and public key-pair within the `~/.ssh` hidden directory. The private key is stored in file `~/.ssh/id_ed25519` and the public key is in file `~/.ssh/id_ed25519.pub`. **DO NOT modify or share the private key file!**
 
 
-### Append to Authorized Keys File
+## Setup Cluster Keys
 
-Now, each public key will have to be appended to file `~/.ssh/authorized_keys` on every Pi. 
+1. Login to master node and generate keys for it
+```cli
+ssh-keygen -t ed25519
+```
 
-The simplest way to accomplish this is to generate all keys on each Pi (including the master) then append each public key to the master node. Once the master has access to all public keys, including it's own, you can copy (overwrite) this file to all workers.
+Press Enter twice.
 
-First, on the master, we need to copy the master's public key to it's own `authorized_keys` file
+2. Append master's public key to its own SSH authorized keys file
 ```cli
 cat ~/.ssh/id_ed22519.pub >> ~/.ssh/authorized_keys
 ```
 
-Next, run the following command on each worker
+3. Login to worker `X` node and generate keys for it
+```cli
+ssh-keygen -t ed25519
+```
+
+Press Enter twice.
+
+4. Append worker `X`'s public key to the master's SSH authorized keys file
 ```cli
 cat ~/.ssh/id_ed22519.pub | ssh pi@master 'cat >> ~/.ssh/authorized_keys'
 ```
 
-Enter the password when prompted.
+Enter the `master`'s password if prompted.
 
-Then, to replicate this work on all workers, simply copy over the master's `authorized_keys` file to all workers
+5. Repeat steps 3-4 for each worker
+6. Login to master node
+6. Copy the master's SSH authorized keys file to each worker `X`
 ```cli
 scp ~/.ssh/authorized_keys pi@workerX:~/.ssh/authorized_keys
 ```
+
 Where `X` represents the Pi Number in the [Network Lookup Table](#network-lookup-table).
+
+7. Repeat step 6 for each worker specified in the [Network Lookup Table](#network-lookup-table)
+8. Done
 
 You should now be able to log in remotely to any Pi on the network from any other Pi.
