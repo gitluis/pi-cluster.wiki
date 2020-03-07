@@ -30,7 +30,8 @@ Raspbian can be installed the same way you write any other operating system imag
 <img src="https://i.ibb.co/F5Vjy0r/format-sd-card-5.png" width="600px" height="400px"/>
 
 10. Imager will start writing the image to the micro SD card and verify its contents
-11. Wait until finished
+11. Wait until it finish
+12. Done!
 
 
 ## Software Updates
