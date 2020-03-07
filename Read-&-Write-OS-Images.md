@@ -30,7 +30,7 @@ It is worth mentioning that sometimes images can come in zip format. The reason 
 7. Click on `Choose SD Card`
 <img src="https://i.ibb.co/fxBBv3L/format-sd-card-3.png" width="600px" height="400px"/>
 
-8. Select your microSD card
+8. Select your micro SD card
 <img src="https://i.ibb.co/B42vYst/format-sd-card-4.png" width="600px" height="400px"/>
 
 9. Click on `Write`
@@ -55,7 +55,7 @@ It is worth mentioning that sometimes images can come in zip format. The reason 
 7. Click on `Choose SD Card`
 <img src="https://i.ibb.co/fxBBv3L/format-sd-card-3.png" width="600px" height="400px"/>
 
-8. Select your microSD card
+8. Select your micro SD card
 <img src="https://i.ibb.co/B42vYst/format-sd-card-4.png" width="600px" height="400px"/>
 
 9. Click on `Write`
@@ -71,7 +71,7 @@ It is worth mentioning that sometimes images can come in zip format. The reason 
 1. Open Win32 Disk Imager
 1. Write the Image file destination path (blue folder to browse)
     * Make sure file name ends with ".img"
-1. Select the Device (microSD drive)
+1. Select the Device (micro SD drive)
 1. Click on Read
 1. Image will be stored in the folder location specified with the file name given
     * Example: `C:\Users\username\Desktop\your-image-file-name.img`
