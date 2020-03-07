@@ -8,16 +8,16 @@ The following are user-defined cluster command functions that will also facilita
 All of these `functions` are to be defined in each Pi's `~/.bashrc` file and note that some of these depend on having the IP addresses mapped to each hostname in the `/etc/hosts` file.
 
 * [Back-up file `~/.bashrc`](#back-up-file-bashrc)
-* [All commands](#all-commands)
-    * [`nodes` command ](#nodes-command)
-    * [`workers` command](#workers-command)
-    * [`master-cmd` command](#master-cmd-command)
-    * [`cluster-cmd` command](#cluster-cmd-command)
-        * [`date` sync](#date-sync)
-    * [`cluster-reboot` command](#cluster-reboot-command)
-    * [`cluster-shutdown` command](#cluster-shutdown-command)
-    * [`cluster-scp` command](#cluster-scp-command)
 * [Add commands to `~/.bashrc`](#add-commands-to-bashrc)
+* [All commands (`cluster_commands.sh`)](#all-commands)
+    * [`nodes` command explained](#nodes-command-explained)
+    * [`workers` command explained](#workers-command-explained)
+    * [`master-cmd` command explained](#master-cmd-command-explained)
+    * [`cluster-cmd` command explained](#cluster-cmd-command-explained)
+        * [`date` sync](#date-sync)
+    * [`cluster-reboot` command explained](#cluster-reboot-command-explained)
+    * [`cluster-shutdown` command explained](#cluster-shutdown-command-explained)
+    * [`cluster-scp` command explained](#cluster-scp-command-explained)
 
 
 # Back-up file `~/.bashrc`
@@ -33,8 +33,42 @@ cp ~/.bashrc.bak ~/.bashrc
 source ~/.bashrc
 ```
 
+# Add commands to `~/.bashrc`
+
+Create a directory in your master node's home
+```cli
+mkdir -p ~/scripts
+```
+
+Download our [cluster_command.sh](https://github.com/gitluis/pi-cluster/blob/master/scripts/cluster_commands.sh) to `~/scripts/` dir
+```cli
+cd ~/scripts
+wget https://github.com/gitluis/pi-cluster/blob/master/scripts/cluster_commands.sh
+```
+
+
+Edit `~/.bashrc` file to include `cluster_commands.sh` file
+```cli
+sudo nano ~/.bashrc
+```
+
+Append the following lines at the bottom
+```shell
+...
+
+# including Pi-Cluster commands
+source ~/scripts/cluster_commands.sh
+```
+
+Source for changes to take effect
+```cli
+source ~/.bashrc
+```
+
+
 # All commands
 
+`cluster_commands.sh`
 ```shell
 # ------------------- #
 # Pi-Cluster Commands #
@@ -84,16 +118,16 @@ function cluster-scp {
 }
 ```
 
-# `nodes` command
+# `nodes` command explained
 
 Return the IP address and mapped hostname of each node in the cluster.
 
-Edit `~/.bashrc`
+Edit `~/scripts/cluster_commands.sh`
 ```cli
-nano ~/.bashrc
+nano ~/scripts/cluster_commands.sh
 ```
 
-Add at the bottom of the file
+Append the following function
 ```shell
 # return the IP address and mapped hostname of each node in the cluster
 function nodes {
@@ -118,16 +152,16 @@ $ nodes
 ```
 
 
-# `workers` command
+# `workers` command explained
 
 Return only the hostname of each worker in the cluster.
 
-Edit `~/.bashrc`
+Edit `~/scripts/cluster_commands.sh`
 ```cli
-nano ~/.bashrc
+nano ~/scripts/cluster_commands.sh
 ```
 
-Add at the bottom of the file
+Append the following function
 ```shell
 # return only the hostname of each worker in the cluster
 function workers {
@@ -150,16 +184,16 @@ worker4
 ```
 
 
-# `master-cmd` command
+# `master-cmd` command explained
 
 Send a command to be executed by all workers in the cluster.
 
-Edit `~/.bashrc`
+Edit `~/scripts/cluster_commands.sh`
 ```cli
-nano ~/.bashrc
+nano ~/scripts/cluster_commands.sh
 ```
 
-Add at the bottom of the file
+Append the following function
 ```shell
 # send a command to be executed by all workers in the cluster
 function master-cmd {
@@ -185,18 +219,18 @@ Sat Feb 23 12:53:50 IST 2019
 ```
 
 
-# `cluster-cmd` command
+# `cluster-cmd` command explained
 
 Send a command to be executed by all nodes in the cluster.
 
 The difference between these `master-cmd` and `cluster-cmd` is that sometimes you want workers to do something but not the master, for that case you can use `master-cmd`. And for the case in which you want all nodes in the cluster to do something, you use `cluster-cmd` instead.
 
-Edit `~/.bashrc`
+Edit `~/scripts/cluster_commands.sh`
 ```cli
-nano ~/.bashrc
+nano ~/scripts/cluster_commands.sh
 ```
 
-Add at the bottom of the file
+Append the following function
 ```shell
 # send a command to be executed by all nodes in the cluster
 function cluster-cmd {
@@ -242,16 +276,16 @@ cluster-cmd sudo htpdate -a -l time.nist.gov
 This may take a few minutes before it finished yet it will sync all clocks. Being off by less than 5 seconds is good enough.
 
 
-# `cluster-reboot` command
+# `cluster-reboot` command explained
 
 Reboot all nodes in the cluster at the same time.
 
-Edit `~/.bashrc`
+Edit `~/scripts/cluster_commands.sh`
 ```cli
-nano ~/.bashrc
+nano ~/scripts/cluster_commands.sh
 ```
 
-Add at the bottom of the file
+Append the following function
 ```shell
 # reboot all nodes in the cluster at the same time
 function cluster-reboot {
@@ -270,16 +304,16 @@ cluster-reboot
 ```
 
 
-# `cluster-shutdown` command
+# `cluster-shutdown` command explained
 
 Shutdown all nodes in the cluster at the same time.
 
-Edit `~/.bashrc`
+Edit `~/scripts/cluster_commands.sh`
 ```cli
-nano ~/.bashrc
+nano ~/scripts/cluster_commands.sh
 ```
 
-Add at the bottom of the file
+Append the following function
 ```shell
 # shutdown all nodes in the cluster at the same time
 function cluster-shutdown {
@@ -298,16 +332,16 @@ cluster-shutdown
 ```
 
 
-# `cluster-scp` command
+# `cluster-scp` command explained
 
 Transfer (secure copy) files from one node to all other nodes.
 
-Edit `~/.bashrc`
+Edit `~/scripts/cluster_commands.sh`
 ```cli
-nano ~/.bashrc
+nano ~/scripts/cluster_commands.sh
 ```
 
-Add at the bottom of the file
+Append the following function
 ```shell
 # transfer files from one node to all other nodes
 function cluster-scp {
