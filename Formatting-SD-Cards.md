@@ -17,23 +17,25 @@ Formatting an SD card depends on the type of operating system you are using. Whe
 
 ## Format SD Card
 
-1. Install **Raspberry Pi Imager** in your computer
-2. Insert your micro SD card to your computer
-3. Open Raspberry Pi Imager
-4. Click on `Choose OS`
+1. Download [Raspberry Pi Imager](Formatting-SD-Cards#raspberry-pi-imager-downloads)
+2. Install **Raspberry Pi Imager** in your computer
+3. Insert your micro SD card to your computer
+4. Open **Raspberry Pi Imager**
+5. Click on `Choose OS`
 <img src="https://i.ibb.co/YX9fHVk/format-sd-card-1.png" width="600px" height="400px"/>
 
-5. Select `Erase`
+6. Select `Erase`
 <img src="https://i.ibb.co/fvJfngM/format-sd-card-2.png" width="600px" height="400px"/>
 
-6. Click on `Choose SD Card`
+7. Click on `Choose SD Card`
 <img src="https://i.ibb.co/F5Z2YhD/format-sd-card-3.png" width="600px" height="400px"/>
 
-7. Select your micro SD card
+8. Select your micro SD card
 <img src="https://i.ibb.co/B42vYst/format-sd-card-4.png" width="600px" height="400px"/>
 
-8. Click on `Write`
+9. Click on `Write`
 <img src="https://i.ibb.co/hXMKyLq/format-sd-card-5.png" width="600px" height="400px"/>
 
-9. micro SD Card is now formatted successfully
-10. Remove micro SD card from your computer
+10. micro SD Card is now formatted successfully
+11. Remove micro SD card from your computer
+12. Done!
