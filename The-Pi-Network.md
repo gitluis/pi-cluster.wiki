@@ -64,12 +64,12 @@ sudo nano /etc/hostname
 
 **Reminder**: You have to change the hostname manually on each Raspberry Pi.
 
-By changing the hostname to `master` and `workerX` you will be able to distinguish them.
+By changing the hostname to `master` and `workerX` you will be able to distinguish between the nodes.
 
 
 ## Mapping the hostname
 
-To map all Pi's IP addresses to it's new respective hostname, edit file `/etc/hosts` and add the following:
+To map each Pi's IP address to it's new respective hostname, edit file `/etc/hosts` and add the following:
 ```
 192.168.0.100    master
 192.168.0.101    worker1
