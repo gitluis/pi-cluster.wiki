@@ -139,7 +139,7 @@ Append the following function
 ```shell
 # return the user common across all nodes in the cluster
 function cluster-user {
-  echo $USER
+  whoami
 }
 ```
 
