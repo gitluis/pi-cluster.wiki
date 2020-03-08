@@ -167,7 +167,7 @@ To generate private/public keys, run this command
 ssh-keygen -t ed25519
 ```
 
-Press Enter twice.
+Press Enter three (3) times.
 
 That will generate a private and public key-pair within the `~/.ssh` hidden directory. The private key is stored in file `~/.ssh/id_ed25519` and the public key is in file `~/.ssh/id_ed25519.pub`. **DO NOT modify or share the private key file!**
 
