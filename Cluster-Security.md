@@ -84,16 +84,26 @@ sudo deluser -remove-home pi
 
 **NOT TESTED YET!!!**
 
-Remember that our [Cluster Commands](Cluster-Commands) were all constructed based on a `pi` user.
+Remember that our [Cluster Commands](Cluster-Commands) were all constructed based on a `pi` user. Therefore, if you created a new user `alice`, you need to perform the steps below.
 
-Thus, if you created a new user `alice` and removed the `pi` user, you must ensure that:
-1. `alice` is a user that exist in all nodes in the cluster (if not, create it)
-1. Re-do [Setup Cluster Keys](The-Pi-Network#setup-cluster-keys) for all nodes using `alice` as the user
-1. The user `pi` is replaced with `alice` in `cluster_commands.sh` file
-1. Re-do [Add commands to `~/.bashrc`](Cluster-Commands#add-commands-to-bashrc) in the master node
-1. Copy over `~/.scripts/` and `~/.bashrc` over to all workers
+Steps:
+1. [Add new user](#add-new-user) `alice` in each node to ensure the same user exists across the cluster
+2. [Setup Cluster Keys](The-Pi-Network#setup-cluster-keys) for all nodes logged in as `alice`
+3. [Add commands to `~/.bashrc`](Cluster-Commands#add-commands-to-bashrc) in the master node
+4. Edit `~/.scripts/cluster_commands.sh`
+```cli
+nano ~/.scripts/cluster_commands.sh
+```
 
-This is very useful since these commands are being saved on the user's `home` directory, it gives you the opportunity to have different cluster commands under `~/.scripts/`, each with its own user-defined.
+5. Replace `USER="pi"` with `USER="alice"` and save the file
+6. Copy over work done to all workers
+```cli
+cluster-scp ~/.bashrc
+cluster-cmd source ~/.bashrc
+cluster-scpr ~/.scripts
+```
+
+Having these commands under the user's `home` directory (`/home/<user>`) is very useful because it allows you to have multiple users in your cluster all with keys separated from each other and still provides full communication between the nodes and their users. Same applies with cluster commands, each user may have their own defined commands.
 
 
 # Key-based Authentication
