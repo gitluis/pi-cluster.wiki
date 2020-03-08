@@ -191,7 +191,7 @@ cat ~/.ssh/id_ed22519.pub >> ~/.ssh/authorized_keys
 ssh-keygen -t ed25519
 ```
 
-Press Enter twice.
+Press Enter three (3) times.
 
 4. Append worker `X`'s public key to the master's SSH authorized keys file
 ```cli
