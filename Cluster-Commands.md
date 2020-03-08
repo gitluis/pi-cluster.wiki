@@ -142,7 +142,7 @@ function cluster-scpr {
 
 Define a common user across all of the nodes in the cluster.
 
-Edit `~/scripts/cluster_commands.sh`
+Edit `~/.scripts/cluster_commands.sh`
 ```shell
 # define username across the cluster
 USER="pi"
@@ -155,9 +155,9 @@ If you are using a different username than `pi`, change it accordingly.
 
 Return the user common across all nodes in the cluster.
 
-Edit `~/scripts/cluster_commands.sh`
+Edit `~/.scripts/cluster_commands.sh`
 ```cli
-nano ~/scripts/cluster_commands.sh
+nano ~/.scripts/cluster_commands.sh
 ```
 
 Append the following function
@@ -184,9 +184,9 @@ pi
 
 Return the IP address and mapped hostname of each node in the cluster.
 
-Edit `~/scripts/cluster_commands.sh`
+Edit `~/.scripts/cluster_commands.sh`
 ```cli
-nano ~/scripts/cluster_commands.sh
+nano ~/.scripts/cluster_commands.sh
 ```
 
 Append the following function
@@ -218,9 +218,9 @@ $ nodes
 
 Return only the hostname of each worker in the cluster.
 
-Edit `~/scripts/cluster_commands.sh`
+Edit `~/.scripts/cluster_commands.sh`
 ```cli
-nano ~/scripts/cluster_commands.sh
+nano ~/.scripts/cluster_commands.sh
 ```
 
 Append the following function
@@ -250,9 +250,9 @@ worker4
 
 Send a command to be executed by all workers in the cluster.
 
-Edit `~/scripts/cluster_commands.sh`
+Edit `~/.scripts/cluster_commands.sh`
 ```cli
-nano ~/scripts/cluster_commands.sh
+nano ~/.scripts/cluster_commands.sh
 ```
 
 Append the following function
@@ -287,9 +287,9 @@ Send a command to be executed by all nodes in the cluster.
 
 The difference between these `master-cmd` and `cluster-cmd` is that sometimes you want workers to do something but not the master, for that case you can use `master-cmd`. And for the case in which you want all nodes in the cluster to do something, you use `cluster-cmd` instead.
 
-Edit `~/scripts/cluster_commands.sh`
+Edit `~/.scripts/cluster_commands.sh`
 ```cli
-nano ~/scripts/cluster_commands.sh
+nano ~/.scripts/cluster_commands.sh
 ```
 
 Append the following function
@@ -342,9 +342,9 @@ This may take a few minutes before it finished yet it will sync all clocks. Bein
 
 Reboot all nodes in the cluster at the same time.
 
-Edit `~/scripts/cluster_commands.sh`
+Edit `~/.scripts/cluster_commands.sh`
 ```cli
-nano ~/scripts/cluster_commands.sh
+nano ~/.scripts/cluster_commands.sh
 ```
 
 Append the following function
@@ -370,9 +370,9 @@ cluster-reboot
 
 Shutdown all nodes in the cluster at the same time.
 
-Edit `~/scripts/cluster_commands.sh`
+Edit `~/.scripts/cluster_commands.sh`
 ```cli
-nano ~/scripts/cluster_commands.sh
+nano ~/.scripts/cluster_commands.sh
 ```
 
 Append the following function
@@ -398,9 +398,9 @@ cluster-shutdown
 
 Transfer (secure copy) files from one node to all other nodes.
 
-Edit `~/scripts/cluster_commands.sh`
+Edit `~/.scripts/cluster_commands.sh`
 ```cli
-nano ~/scripts/cluster_commands.sh
+nano ~/.scripts/cluster_commands.sh
 ```
 
 Append the following function
@@ -431,9 +431,9 @@ This copies over (overwrite) the `.bashrc` file to all workers.
 
 Transfer (secure copy) directories from one node to all other nodes.
 
-Edit `~/scripts/cluster_commands.sh`
+Edit `~/.scripts/cluster_commands.sh`
 ```cli
-nano ~/scripts/cluster_commands.sh
+nano ~/.scripts/cluster_commands.sh
 ```
 
 Append the following function
