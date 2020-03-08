@@ -37,10 +37,10 @@ source ~/.bashrc
 
 # Add commands to `~/.bashrc`
 
-Download our [cluster_command.sh](https://github.com/gitluis/pi-cluster/blob/master/scripts/cluster_commands.sh) script to `~/scripts/` dir
+Download our [cluster_command.sh](https://github.com/gitluis/pi-cluster/blob/master/scripts/cluster_commands.sh) script to a hidden `scripts` directory
 ```cli
-mkdir -p ~/scripts
-cd ~/scripts
+mkdir -p ~/.scripts
+cd ~/.scripts
 wget https://github.com/gitluis/pi-cluster/blob/master/scripts/cluster_commands.sh
 ```
 
@@ -55,7 +55,7 @@ Append the following lines at the bottom
 ...
 
 # including Pi-Cluster commands
-source ~/scripts/cluster_commands.sh
+source ~/.scripts/cluster_commands.sh
 ```
 
 Source for changes to take effect
