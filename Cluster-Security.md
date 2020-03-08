@@ -108,9 +108,7 @@ PasswordAuthentication no
 UsePAM no
 ```
 
-Save the file.
-
-Reboot the system
+Reboot the Pi
 ```cli
 shutdown -r now
 ```
