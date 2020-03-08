@@ -179,7 +179,7 @@ That will generate a private and public key-pair within the `~/.ssh` hidden dire
 ssh-keygen -t ed25519
 ```
 
-Press Enter twice.
+Press Enter three (3) times.
 
 2. Append master's public key to its own SSH authorized keys file
 ```cli
