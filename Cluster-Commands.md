@@ -10,7 +10,6 @@ All of these `functions` are to be defined in each Pi's `~/.bashrc` file and not
 * [Back-up file `~/.bashrc`](#back-up-file-bashrc)
 * [Add commands to `~/.bashrc`](#add-commands-to-bashrc)
 * [All commands (`cluster_commands.sh`)](#all-commands)
-    * [Define cluster user](#define-cluster-user)
     * [`cluster-user` command explained](#cluster-user-command-explained)
     * [`nodes` command explained](#nodes-command-explained)
     * [`workers` command explained](#workers-command-explained)
@@ -77,12 +76,9 @@ cluster-scp ~/.bashrc
 # Pi-Cluster Commands #
 # ------------------- #
 
-# define username across the cluster
-readonly USER=pi
-
 # return the user common across all nodes in the cluster
 function cluster-user {
-  echo $USER
+  whoami
 }
 
 # return the IP address and mapped hostname of each node in the cluster
@@ -100,7 +96,7 @@ function workers {
 function master-cmd {
   for worker in $(workers)
   do
-    ssh $USER@$worker "$@"
+    ssh $whoami@$worker "$@"
   done
 }
 
@@ -124,22 +120,10 @@ function cluster-shutdown {
 function cluster-scp {
   for worker in $(workers)
   do
-    cat $1 | ssh $USER@$worker "sudo tee $1" > /dev/null 2>&1
+    cat $1 | ssh $whoami@$worker "sudo tee $1" > /dev/null 2>&1
   done
 }
 ```
-
-# Define cluster user
-
-Define a common user across all of the nodes in the cluster.
-
-Edit `~/scripts/cluster_commands.sh`
-```shell
-# define username across the cluster
-readonly USER=pi
-```
-
-If you are using a different username than `pi`, change it accordingly.
 
 
 # `cluster-user` command explained
