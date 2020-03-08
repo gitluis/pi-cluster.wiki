@@ -82,12 +82,16 @@ sudo deluser -remove-home pi
 
 ## Cluster commands
 
+**NOT TESTED YET!!!**
+
 Remember that our [Cluster Commands](Cluster-Commands) were all constructed based on a `pi` user.
 
 Thus, if you created a new user `alice` and removed the `pi` user, you must ensure that:
-1. The user `pi` is replaced in `cluster_commands.sh` file
 1. `alice` is a user that exist in all nodes in the cluster (if not, create it)
 1. Re-do [Setup Cluster Keys](The-Pi-Network#setup-cluster-keys) for all nodes using `alice` as the user
+1. The user `pi` is replaced with `alice` in `cluster_commands.sh` file
+1. Re-do [Add commands to `~/.bashrc`](Cluster-Commands#add-commands-to-bashrc) in the master node
+1. Copy over `~/.scripts/` and `~/.bashrc` over to all workers
 
 This is very useful since these commands are being saved on the user's `home` directory, it gives you the opportunity to have different cluster commands under `~/.scripts/`, each with its own user-defined.
 
