@@ -41,7 +41,12 @@ You guessed right! There is a "master" node that will oversee and control the cl
 
 To facilitate communication between the cluster, let's assign a static local IP address to each Raspberry Pi board in the network switch.
 
-Edit file `/etc/dhcpcd.conf` and modify the following lines:
+Edit file `/etc/dhcpcd.conf`
+```cli
+sudo nano /etc/dhcpcd.conf
+```
+
+Modify the following lines:
 ```conf
 interface eth0
 static ip_address=192.168.0.10X/24
