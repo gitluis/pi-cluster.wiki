@@ -200,7 +200,7 @@ Press Enter three (3) times.
 
 4. Append worker `X`'s public key to the master's SSH authorized keys file
 ```cli
-cat ~/.ssh/id_ed22519.pub | ssh pi@master 'cat >> ~/.ssh/authorized_keys'
+cat ~/.ssh/id_ed22519.pub | ssh $whoami@master 'cat >> ~/.ssh/authorized_keys'
 ```
 
 Enter the `master`'s password if prompted.
@@ -209,7 +209,7 @@ Enter the `master`'s password if prompted.
 6. Login to master node
 6. Overwrite the master's SSH authorized keys file to each worker `X`
 ```cli
-scp ~/.ssh/authorized_keys pi@workerX:~/.ssh/authorized_keys
+scp ~/.ssh/authorized_keys $whoami@workerX:~/.ssh/authorized_keys
 ```
 
 Where `X` represents the Pi Number in the [Network Lookup Table](#network-lookup-table).
