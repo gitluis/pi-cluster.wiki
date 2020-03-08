@@ -83,17 +83,25 @@ sudo deluser -remove-home pi
 ## Cluster commands
 
 Keep in mind that the cluster commands provided in [Cluster Commands](Cluster-Commands) section page all were constructed based on a `pi` user. Thus, if you changed your username and removed the `pi` user, you must modify the following specifically:
-* [`cluster-user` command](Cluster-Commands#define-user)
+* User defined across all nodes
 * `~/.ssh/authorized_keys` file on all nodes
 
-### Replace cluster commands user
+### Replace cluster user
 
-//
+Simply replace user `pi` with your newly added user. Refer to [Define cluster user](Cluster-Commands#define-cluster-user).
 
 
 ### Replace user in `authorized_keys`
 
-//
+On the master node, replace the user specified in `~/.ssh/authorized_keys` files
+```cli
+sudo sed 's/pi/alice/g' ~/.ssh/authorized_keys
+```
+
+Copy over these changes to all workers
+```cli
+cluster-scp ~/.ssh/authorized_keys
+```
 
 
 # Key-based Authentication
