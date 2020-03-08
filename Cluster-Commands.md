@@ -37,13 +37,9 @@ source ~/.bashrc
 
 # Add commands to `~/.bashrc`
 
-Create a directory in your master node's home
+Download our [cluster_command.sh](https://github.com/gitluis/pi-cluster/blob/master/scripts/cluster_commands.sh) script to `~/scripts/` dir
 ```cli
 mkdir -p ~/scripts
-```
-
-Download our [cluster_command.sh](https://github.com/gitluis/pi-cluster/blob/master/scripts/cluster_commands.sh) to `~/scripts/` dir
-```cli
 cd ~/scripts
 wget https://github.com/gitluis/pi-cluster/blob/master/scripts/cluster_commands.sh
 ```
