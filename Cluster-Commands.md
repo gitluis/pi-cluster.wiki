@@ -20,6 +20,7 @@ All of these `functions` are to be defined in each Pi's `~/.bashrc` file and not
     * [`cluster-reboot` command explained](#cluster-reboot-command-explained)
     * [`cluster-shutdown` command explained](#cluster-shutdown-command-explained)
     * [`cluster-scp` command explained](#cluster-scp-command-explained)
+    * [`cluster-scpr` command explained](#cluster-scpr-command-explained)
 
 
 # Back-up file `~/.bashrc`
@@ -408,7 +409,7 @@ Append the following function
 function cluster-scp {
   for worker in $(workers)
   do
-    cat $1 | ssh $USER@$worker "sudo tee $1" > /dev/null 2>&1
+    scp $@ $USER@$worker:$@
   done
 }
 ```
@@ -424,3 +425,38 @@ cluster-scp ~/.bashrc
 ```
 
 This copies over (overwrite) the `.bashrc` file to all workers.
+
+
+# `cluster-scpr` command explained
+
+Transfer (secure copy) directories from one node to all other nodes.
+
+Edit `~/scripts/cluster_commands.sh`
+```cli
+nano ~/scripts/cluster_commands.sh
+```
+
+Append the following function
+```shell
+# transfer directories from one node to all other nodes
+function cluster-scpr {
+  for worker in $(workers)
+  do
+    scp -r $@ $USER@$worker:$@
+  done
+}
+```
+
+Source for changes to take effect
+```cli
+source ~/.bashrc
+```
+
+Usage example
+```cli
+cluster-scpr ~/.scripts/
+```
+
+This copies over (overwrite) the `.scripts` directory and its contents to all workers.
+
+**Note:** You must ensure that the preceeding `/` at the end is specified for all contents to be transferred over.
