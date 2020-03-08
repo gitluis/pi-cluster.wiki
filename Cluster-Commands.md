@@ -77,8 +77,8 @@ cluster-scp ~/.bashrc
 # Pi-Cluster Commands #
 # ------------------- #
 
-# define username across the cluster
-readonly USER=pi
+# define cluster user
+USER="pi"
 
 # return the user common across all nodes in the cluster
 function cluster-user {
@@ -136,7 +136,7 @@ Define a common user across all of the nodes in the cluster.
 Edit `~/scripts/cluster_commands.sh`
 ```shell
 # define username across the cluster
-readonly USER=pi
+USER="pi"
 ```
 
 If you are using a different username than `pi`, change it accordingly.
