@@ -11,7 +11,7 @@ All of these `functions` are to be defined in each Pi's `~/.bashrc` file and not
 * [Add commands to `~/.bashrc`](#add-commands-to-bashrc)
 * [All commands (`cluster_commands.sh`)](#all-commands)
     * [Define user](#define-user)
-    * [`node-user` command explained](#node-user-command-explained)
+    * [`cluster-user` command explained](#cluster-user-command-explained)
     * [`nodes` command explained](#nodes-command-explained)
     * [`workers` command explained](#workers-command-explained)
     * [`master-cmd` command explained](#master-cmd-command-explained)
@@ -76,7 +76,7 @@ source ~/.bashrc
 readonly USER=pi
 
 # return the user common across all nodes in the cluster
-function node-user {
+function cluster-user {
   echo $USER
 }
 
@@ -137,7 +137,7 @@ readonly USER=pi
 If you are using a different username than `pi`, change it accordingly.
 
 
-# `node-user` command explained
+# `cluster-user` command explained
 
 Return the user common across all nodes in the cluster.
 
@@ -149,7 +149,7 @@ nano ~/scripts/cluster_commands.sh
 Append the following function
 ```shell
 # return the user common across all nodes in the cluster
-function node-user {
+function cluster-user {
   echo $USER
 }
 ```
@@ -161,7 +161,7 @@ source ~/.bashrc
 
 Usage example
 ```cli
-$ node-user
+$ cluster-user
 pi
 ```
 
