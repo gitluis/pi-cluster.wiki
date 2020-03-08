@@ -46,7 +46,7 @@ Edit file `/etc/dhcpcd.conf`
 sudo nano /etc/dhcpcd.conf
 ```
 
-Modify the following lines:
+Uncomment the following lines and add `X`
 ```conf
 interface eth0
 static ip_address=192.168.0.10X/24
