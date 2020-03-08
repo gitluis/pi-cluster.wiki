@@ -10,7 +10,7 @@ All of these `functions` are to be defined in each Pi's `~/.bashrc` file and not
 * [Back-up file `~/.bashrc`](#back-up-file-bashrc)
 * [Add commands to `~/.bashrc`](#add-commands-to-bashrc)
 * [All commands (`cluster_commands.sh`)](#all-commands)
-    * [Define user](#define-user)
+    * [Define cluster user](#define-cluster-user)
     * [`cluster-user` command explained](#cluster-user-command-explained)
     * [`nodes` command explained](#nodes-command-explained)
     * [`workers` command explained](#workers-command-explained)
@@ -129,7 +129,7 @@ function cluster-scp {
 }
 ```
 
-# Define user
+# Define cluster user
 
 Define a common user across all of the nodes in the cluster.
 
