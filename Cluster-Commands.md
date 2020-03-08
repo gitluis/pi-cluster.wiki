@@ -63,6 +63,11 @@ Source for changes to take effect
 source ~/.bashrc
 ```
 
+Copy over the `~/.bashrc` file to all workers
+```cli
+cluster-scp ~/.bashrc
+```
+
 
 # All commands
 
