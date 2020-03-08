@@ -14,9 +14,9 @@ Here we take some extra-security measurements for our cluster to avoid any suspi
     * [Cluster commands](#cluster-commands)
 * [Key-based Authentication](#key-based-authentication)
     * [Disable Password Login](#disable-password-login)
-* [Internet Exposed](#internet-exposed)
-    * [Install Uncomplicated Firewall](#install-uncomplicated-firewall)
     * [Install `fail2ban`](#install-fail2ban)
+* [Install Uncomplicated Firewall](#install-uncomplicated-firewall)
+
 
 
 # Change Pi default password
@@ -83,7 +83,7 @@ sudo deluser -remove-home pi
 ## Cluster commands
 
 Keep in mind that the cluster commands provided in [Cluster Commands](Cluster-Commands) section page all were constructed based on a `pi` user. Thus, if you changed your username and removed the `pi` user, you must modify the following commands specifically:
-* [`node-user`](Cluster-Commands#define-user)
+* [`cluster-user`](Cluster-Commands#define-user)
 
 Such change will be adopted by all other commands, thus no further changes to the rest of the commands are required.
 
@@ -116,14 +116,65 @@ shutdown -r now
 ```
 
 
-# Internet Exposed
+## Install `fail2ban`
 
-//
+"If you are using your Raspberry Pi as some sort of server, for example an `ssh` or a webserver, your firewall will have deliberate 'holes' in it to let the server traffic through. In these cases, [Fail2ban](www.fail2ban.org) can be useful. Fail2ban, written in Python, is a scanner that examines the log files produced by the Raspberry Pi, and checks them for suspicious activity. It catches things like multiple brute-force attempts to log in, and can inform any installed firewall to stop further login attempts from suspicious IP addresses. It saves you having to manually check log files for intrusion attempts and then update the firewall (via `iptables`) to prevent them." - [The Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/configuration/security.md)
+
+Install fail2ban
+```cli
+sudo apt install fail2ban
+```
+
+Enable fail2ban and take a look at rules for SSH
+```cli
+sudo /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
+sudo nano /etc/fail2ban/jail.local
+```
+
+Look for section named `[ssh]` that look as follows
+```configuration
+[ssh]
+enabled  = true
+port     = ssh
+filter   = sshd
+logpath  = /var/log/auth.log
+maxretry = 6
+```
+
+This section let's you know that `fail2ban` will examine the SSH port, filter it using `/etc/fail2ban/filter.d/sshd.conf` parameters, parse `/var/log/auth.log` for malicious activity and allow 6 connection attempt retries before detection threshold is reached.
+
+The default ban action is
+```configuration
+# Default banning action (e.g. iptables, iptables-new,
+# iptables-multiport, shorewall, etc) It is used to define
+# action_* variables. Can be overridden globally or per
+# section within jail.local file
+banaction = iptables-multiport
+```
+
+`iptables-multiport` means that the Fail2ban system will run the `/etc/fail2ban/action.d/iptables-multiport.conf` file when the detection threshold is reached.
+
+To permanently ban an IP address after 4 failed attempts, change `bantime` to -1
+```configuration
+[ssh]
+enabled  = true
+port     = ssh
+filter   = sshd
+logpath  = /var/log/auth.log
+maxretry = 4
+bantime = -1
+```
+
+You can find more on Fail2Ban at [this tutorial](https://www.digitalocean.com/community/tutorials/how-fail2ban-works-to-protect-services-on-a-linux-server).
 
 
 ## Install Uncomplicated Firewall
 
-A firewall provides packet filtering and we can use [ufw](https://www.linux.com/tutorials/introduction-uncomplicated-firewall-ufw/) which is the default firewall tool in Ubuntu.
+If your cluster will continuously be exposed (connected) to the Internet, you will need to setup [fail2ban](#install-fail2ban) previously discussed along with firewall.
+
+A firewall is a software that provides network security by filtering incoming and outgoing network traffic (packets) based on user-defined rules. The idea is to reduce unwanted network traffic while allowing legitimate communication.
+
+We can use [ufw](https://www.linux.com/tutorials/introduction-uncomplicated-firewall-ufw/) which is the default firewall tool in Ubuntu.
 
 Install the firewall
 ```cli
@@ -165,55 +216,3 @@ sudo ufw deny from 192.168.2.1 port 30
 Resources:
 * [Securing your Raspberry Pi](https://www.raspberrypi.org/documentation/configuration/security.md)
 * [An Introduction to Uncomplicated Firewall](https://www.linux.com/tutorials/introduction-uncomplicated-firewall-ufw/)
-
-
-## Install `fail2ban`
-
-"If you are using your Raspberry Pi as some sort of server, for example an `ssh` or a webserver, your firewall will have deliberate 'holes' in it to let the server traffic through. In these cases, [Fail2ban](www.fail2ban.org) can be useful. Fail2ban, written in Python, is a scanner that examines the log files produced by the Raspberry Pi, and checks them for suspicious activity. It catches things like multiple brute-force attempts to log in, and can inform any installed firewall to stop further login attempts from suspicious IP addresses. It saves you having to manually check log files for intrusion attempts and then update the firewall (via `iptables`) to prevent them." - [The Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/configuration/security.md)
-
-Install fail2ban
-```cli
-sudo apt install fail2ban
-```
-
-Enable fail2ban and take a look at rules for SSH
-```cli
-sudo /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
-sudo nano /etc/fail2ban/jail.local
-```
-
-Look for section named `[ssh]` that look as follows
-```conf
-[ssh]
-enabled  = true
-port     = ssh
-filter   = sshd
-logpath  = /var/log/auth.log
-maxretry = 6
-```
-
-This section let's you know that `fail2ban` will examine the SSH port, filter it using `/etc/fail2ban/filter.d/sshd.conf` parameters, parse `/var/log/auth.log` for malicious activity and allow 6 connection attempt retries before detection threshold is reached.
-
-The default ban action is
-```conf
-# Default banning action (e.g. iptables, iptables-new,
-# iptables-multiport, shorewall, etc) It is used to define
-# action_* variables. Can be overridden globally or per
-# section within jail.local file
-banaction = iptables-multiport
-```
-
-`iptables-multiport` means that the Fail2ban system will run the `/etc/fail2ban/action.d/iptables-multiport.conf` file when the detection threshold is reached.
-
-To permanently ban an IP address after 4 failed attempts, change `bantime` to -1
-```
-[ssh]
-enabled  = true
-port     = ssh
-filter   = sshd
-logpath  = /var/log/auth.log
-maxretry = 4
-bantime = -1
-```
-
-You can find more on Fail2Ban at [this tutorial](https://www.digitalocean.com/community/tutorials/how-fail2ban-works-to-protect-services-on-a-linux-server).
