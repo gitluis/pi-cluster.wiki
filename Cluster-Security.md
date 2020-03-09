@@ -117,7 +117,7 @@ Since we have already created keys for each node in the cluster and they can com
 
 Edit `/etc/ssh/sshd_config` file
 ```cli
-sudo nano /etc/ssh/ssh_config
+sudo nano /etc/ssh/sshd_config
 ```
 
 Modify the following lines to `no`
