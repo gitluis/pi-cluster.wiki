@@ -125,7 +125,7 @@ function cluster-shutdown {
 function cluster-scp {
   for worker in $(workers)
   do
-    scp $@ $USER@$worker:$@
+    sudo scp $@ $USER@$worker:$@
   done
 }
 
@@ -133,7 +133,7 @@ function cluster-scp {
 function cluster-scpr {
   for worker in $(workers)
   do
-    scp -r $@ $USER@$worker:$@
+    sudo scp -r $@ $USER@$worker:$@
   done
 }
 ```
@@ -409,7 +409,7 @@ Append the following function
 function cluster-scp {
   for worker in $(workers)
   do
-    scp $@ $USER@$worker:$@
+    sudo scp $@ $USER@$worker:$@
   done
 }
 ```
@@ -424,7 +424,7 @@ Usage example
 cluster-scp ~/.bashrc
 ```
 
-This copies over (overwrite) the `.bashrc` file to all workers.
+This overwrites the `/home/pi/.bashrc` file to the same `path` in all workers.
 
 
 # `cluster-scpr` command explained
@@ -442,7 +442,7 @@ Append the following function
 function cluster-scpr {
   for worker in $(workers)
   do
-    scp -r $@ $USER@$worker:$@
+    sudo scp -r $@ $USER@$worker:$@
   done
 }
 ```
@@ -457,6 +457,6 @@ Usage example
 cluster-scpr ~/.scripts/
 ```
 
-This copies over (overwrite) the `.scripts` directory and its contents to all workers.
+This overwrites the `/home/pi/.scripts` directory and its contents to the same `path` in all workers.
 
 **Note:** You must ensure that the preceeding `/` at the end is specified for all contents to be transferred over.
