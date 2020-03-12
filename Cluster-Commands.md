@@ -80,7 +80,7 @@ cluster-scp ~/.bashrc
 
 # Define cluster user
 
-Return the common user across all nodes in the cluster.
+Define a common user across all nodes in the cluster.
 
 Edit `~/.scripts/cluster_commands.sh`
 ```cli
@@ -91,8 +91,25 @@ Append the following
 ```shell
 # define cluster user
 USER="pi"
+```
+
+Source for changes to take effect
+```cli
+source ~/.bashrc
+```
 
 
+# `cluster-user` command explained
+
+Return the common user across all nodes in the cluster.
+
+Edit `~/.scripts/cluster_commands.sh`
+```cli
+nano ~/.scripts/cluster_commands.sh
+```
+
+Append the following
+```shell
 # return the common user across all nodes in the cluster
 function cluster-user {
   echo $USER
