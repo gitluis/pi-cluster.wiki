@@ -90,7 +90,7 @@ Steps:
 1. [Add new user](#add-new-user) `alice` in each node to ensure the same user exists across the cluster
 2. [Setup Cluster Keys](The-Pi-Network#setup-cluster-keys) for all nodes logged in as `alice`
 3. [Add commands to `~/.bashrc`](Cluster-Commands#add-commands-to-bashrc) in the master node
-4. Edit `~/.scripts/cluster_commands.sh`
+4. Edit `cluster_commands.sh`
 ```cli
 nano ~/.scripts/cluster_commands.sh
 ```
