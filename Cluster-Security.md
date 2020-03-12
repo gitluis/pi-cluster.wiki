@@ -80,7 +80,7 @@ sudo deluser -remove-home pi
 **Note:** If you have data in `/home/pi/` make sure to move it somewhere else before running the command above.
 
 
-## Cluster commands
+## Edit cluster commands
 
 **NOT TESTED YET!!!**
 
