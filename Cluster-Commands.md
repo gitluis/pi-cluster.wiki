@@ -195,11 +195,11 @@ Return the IP address and mapped hostname of each node in the cluster.
 Usage example
 ```cli
 $ nodes
-192.168.0.100    master
-192.168.0.101    worker1
-192.168.0.102    worker2
-192.168.0.103    worker3
-192.168.0.104    worker4
+192.168.0.100	master
+192.168.0.101	worker1
+192.168.0.102	worker2
+192.168.0.103	worker3
+192.168.0.104	worker4
 ```
 
 
@@ -246,10 +246,14 @@ Send a command to be executed by all workers in the cluster.
 Usage example
 ```cli
 $ master-cmd date
-Sat Feb 23 10:38:56 IST 2019
-Sat Feb 23 10:42:21 IST 2019
-Sat Feb 23 11:21:60 IST 2019
-Sat Feb 23 12:53:50 IST 2019
+Executing 'date' in worker1 as pi...
+Wed 11 Mar 2020 08:31:47 PM AST
+Executing 'date' in worker2 as pi...
+Wed 11 Mar 2020 08:31:47 PM AST
+Executing 'date' in worker3 as pi...
+Wed 11 Mar 2020 08:31:48 PM AST
+Executing 'date' in worker4 as pi...
+Wed 11 Mar 2020 08:31:48 PM AST
 ```
 
 
@@ -262,11 +266,16 @@ The difference between these `master-cmd` and `cluster-cmd` is that sometimes yo
 Usage example
 ```cli
 $ cluster-cmd date
-Sat Feb 23 10:38:56 IST 2019
-Sat Feb 23 10:42:21 IST 2019
-Sat Feb 23 11:21:60 IST 2019
-Sat Feb 23 12:53:50 IST 2019
-Sat Feb 23 09:42:30 IST 2019
+Executing 'date' in worker1 as pi...
+Wed 11 Mar 2020 10:38:56 PM AST
+Executing 'date' in worker2 as pi...
+Wed 11 Mar 2020 08:32:11 PM AST
+Executing 'date' in worker3 as pi...
+Wed 11 Mar 2020 06:22:40 PM AST
+Executing 'date' in worker4 as pi...
+Wed 11 Mar 2020 09:47:10 PM AST
+Executing 'date' in master as pi...
+Wed 11 Mar 2020 12:12:58 PM AST
 ```
 
 **Note**: The reason for `$@` being after `master-cmd $@` is so that the command is executed in the workers first and then in the master node. If a `reboot` or `shutdown` command is passed and was to be executed in the master node first then the master would be halted before it can tell the workers what they were supposed to do, thus rebooting/shutting down the master but not the workers.
@@ -317,7 +326,15 @@ Transfer (secure copy) files from one node to all other nodes.
 
 Usage example
 ```cli
-cluster-scp ~/.bashrc
+$ cluster-scp ~/.bashrc
+Executing 'scp /home/pi/.bashrc pi@worker1:' in worker1 as pi...
+.bashrc                                       100% 3594     2.3MB/s   00:00    
+Executing 'scp /home/pi/.bashrc pi@worker2:' in worker2 as pi...
+.bashrc                                       100% 3594     2.1MB/s   00:00    
+Executing 'scp /home/pi/.bashrc pi@worker3:' in worker3 as pi...
+.bashrc                                       100% 3594     2.5MB/s   00:00    
+Executing 'scp /home/pi/.bashrc pi@worker4:' in worker4 as pi...
+.bashrc                                       100% 3594     2.2MB/s   00:00
 ```
 
 This overwrites the `/home/pi/.bashrc` file to the same `path` in all workers.
@@ -329,7 +346,15 @@ Transfer (secure copy) directories from one node to all other nodes.
 
 Usage example
 ```cli
-cluster-scpr ~/.scripts/
+$ cluster-scpr ~/.scripts/
+Executing 'scp -r /home/pi/.scripts/ pi@worker1:' in worker1 as pi...
+cluster_commands.sh                           100% 1805     1.5MB/s   00:00    
+Executing 'scp -r /home/pi/.scripts/ pi@worker2:' in worker2 as pi...
+cluster_commands.sh                           100% 1805     1.7MB/s   00:00    
+Executing 'scp -r /home/pi/.scripts/ pi@worker3:' in worker3 as pi...
+cluster_commands.sh                           100% 1805     1.7MB/s   00:00    
+Executing 'scp -r /home/pi/.scripts/ pi@worker4:' in worker4 as pi...
+cluster_commands.sh                           100% 1805     1.1MB/s   00:00
 ```
 
 This overwrites the `/home/pi/.scripts` directory and its contents to the same `path` in all workers.
