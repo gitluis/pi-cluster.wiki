@@ -103,24 +103,6 @@ source ~/.bashrc
 
 Return the common user across all nodes in the cluster.
 
-Edit `~/.scripts/cluster_commands.sh`
-```cli
-nano ~/.scripts/cluster_commands.sh
-```
-
-Append the following
-```shell
-# return the common user across all nodes in the cluster
-function cluster-user {
-  echo $USER
-}
-```
-
-Source for changes to take effect
-```cli
-source ~/.bashrc
-```
-
 Usage example
 ```cli
 $ cluster-user
@@ -131,25 +113,6 @@ pi
 # `nodes` command explained
 
 Return the IP address and mapped hostname of each node in the cluster.
-
-Edit `~/.scripts/cluster_commands.sh`
-```cli
-nano ~/.scripts/cluster_commands.sh
-```
-
-Append the following
-```shell
-# return the IP address and mapped hostname of each node in the cluster
-function nodes {
-  grep "master" /etc/hosts | awk '{print $0}' && \
-  grep "worker" /etc/hosts | awk '{print $0}'
-}
-```
-
-Source for changes to take effect
-```cli
-source ~/.bashrc
-```
 
 Usage example
 ```cli
@@ -165,31 +128,6 @@ $ nodes
 # `nodes-up` command explained
 
 Return which nodes are currently up and running.
-
-Edit `~/.scripts/cluster_commands.sh`
-```cli
-nano ~/.scripts/cluster_commands.sh
-```
-
-Append the following
-```shell
-# return which nodes are currently up and running
-function nodes-up {
-  echo "Pinging master..."
-  ping master -c 1 | grep "packet loss"
-
-  for worker in $(workers)
-  do
-    echo "Pinging $worker..."
-    ping $worker -c 1 | grep "packet loss"
-  done
-}
-```
-
-Source for changes to take effect
-```cli
-source ~/.bashrc
-```
 
 Usage example
 ```cli
@@ -213,24 +151,6 @@ Pinging worker4...
 
 Return only the hostname of each worker in the cluster.
 
-Edit `~/.scripts/cluster_commands.sh`
-```cli
-nano ~/.scripts/cluster_commands.sh
-```
-
-Append the following
-```shell
-# return only the hostname of each worker in the cluster
-function workers {
-  grep "worker" /etc/hosts | awk '{print $2}'
-}
-```
-
-Source for changes to take effect
-```cli
-source ~/.bashrc
-```
-
 Usage example
 ```cli
 $ workers
@@ -244,27 +164,6 @@ worker4
 # `master-cmd` command explained
 
 Send a command to be executed by all workers in the cluster.
-
-Edit `~/.scripts/cluster_commands.sh`
-```cli
-nano ~/.scripts/cluster_commands.sh
-```
-
-Append the following
-```shell
-# send a command to be executed by all workers in the cluster
-function master-cmd {
-  for worker in $(workers)
-  do
-    ssh $USER@$worker "$@"
-  done
-}
-```
-
-Source for changes to take effect
-```cli
-source ~/.bashrc
-```
 
 Usage example
 ```cli
@@ -281,25 +180,6 @@ Sat Feb 23 12:53:50 IST 2019
 Send a command to be executed by all nodes in the cluster.
 
 The difference between these `master-cmd` and `cluster-cmd` is that sometimes you want workers to do something but not the master, for that case you can use `master-cmd`. And for the case in which you want all nodes in the cluster to do something, you use `cluster-cmd` instead.
-
-Edit `~/.scripts/cluster_commands.sh`
-```cli
-nano ~/.scripts/cluster_commands.sh
-```
-
-Append the following
-```shell
-# send a command to be executed by all nodes in the cluster
-function cluster-cmd {
-  master-cmd $@
-  $@
-}
-```
-
-Source for changes to take effect
-```cli
-source ~/.bashrc
-```
 
 Usage example
 ```cli
@@ -337,24 +217,6 @@ This may take a few minutes before it finished yet it will sync all clocks. Bein
 
 Reboot all nodes in the cluster at the same time.
 
-Edit `~/.scripts/cluster_commands.sh`
-```cli
-nano ~/.scripts/cluster_commands.sh
-```
-
-Append the following
-```shell
-# reboot all nodes in the cluster at the same time
-function cluster-reboot {
-  cluster-cmd sudo shutdown -r now
-}
-```
-
-Source for changes to take effect
-```cli
-source ~/.bashrc
-```
-
 Usage example
 ```cli
 cluster-reboot
@@ -365,24 +227,6 @@ cluster-reboot
 
 Shutdown all nodes in the cluster at the same time.
 
-Edit `~/.scripts/cluster_commands.sh`
-```cli
-nano ~/.scripts/cluster_commands.sh
-```
-
-Append the following
-```shell
-# shutdown all nodes in the cluster at the same time
-function cluster-shutdown {
-  cluster-cmd sudo shutdown now
-}
-```
-
-Source for changes to take effect
-```cli
-source ~/.bashrc
-```
-
 Usage example
 ```cli
 cluster-shutdown
@@ -392,27 +236,6 @@ cluster-shutdown
 # `cluster-scp` command explained
 
 Transfer (secure copy) files from one node to all other nodes.
-
-Edit `~/.scripts/cluster_commands.sh`
-```cli
-nano ~/.scripts/cluster_commands.sh
-```
-
-Append the following
-```shell
-# transfer files from one node to all other nodes
-function cluster-scp {
-  for worker in $(workers)
-  do
-    sudo scp $@ $USER@$worker:$@
-  done
-}
-```
-
-Source for changes to take effect
-```cli
-source ~/.bashrc
-```
 
 Usage example
 ```cli
@@ -425,27 +248,6 @@ This overwrites the `/home/pi/.bashrc` file to the same `path` in all workers.
 # `cluster-scpr` command explained
 
 Transfer (secure copy) directories from one node to all other nodes.
-
-Edit `~/.scripts/cluster_commands.sh`
-```cli
-nano ~/.scripts/cluster_commands.sh
-```
-
-Append the following
-```shell
-# transfer directories from one node to all other nodes
-function cluster-scpr {
-  for worker in $(workers)
-  do
-    sudo scp -r $@ $USER@$worker:$@
-  done
-}
-```
-
-Source for changes to take effect
-```cli
-source ~/.bashrc
-```
 
 Usage example
 ```cli
