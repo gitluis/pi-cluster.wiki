@@ -13,6 +13,7 @@ All of these `functions` are to be defined in each Pi's `~/.bashrc` file and not
     * [Define cluster user](#define-cluster-user)
     * [`cluster-user` command explained](#cluster-user-command-explained)
     * [`nodes` command explained](#nodes-command-explained)
+    * [`nodes-up` command explained](#nodes-up-command-explained)
     * [`workers` command explained](#workers-command-explained)
     * [`master-cmd` command explained](#master-cmd-command-explained)
     * [`cluster-cmd` command explained](#cluster-cmd-command-explained)
@@ -96,19 +97,22 @@ function nodes {
 }
 
 
-# return only the hostname of each worker in the cluster
-function workers {
-  grep "worker" /etc/hosts | awk '{print $2}'
-}
-
-
 # return which nodes are currently up and running
-function workers-up {
+function nodes-up {
+  echo "Pinging master..."
+  ping master -c 1 | grep "packet loss"
+
   for worker in $(workers)
   do
     echo "Pinging $worker..."
     ping $worker -c 1 | grep "packet loss"
   done
+}
+
+
+# return only the hostname of each worker in the cluster
+function workers {
+  grep "worker" /etc/hosts | awk '{print $2}'
 }
 
 
@@ -162,36 +166,6 @@ function cluster-scpr {
 }
 ```
 
-# Define cluster user
-
-Define a common user across all of the nodes in the cluster.
-
-Edit `~/.scripts/cluster_commands.sh`
-```shell
-# define username across the cluster
-USER="pi"
-```
-
-If you are using a different username than `pi`, change it accordingly.
-
-
-# `cluster-user` command explained
-
-Return the user common across all nodes in the cluster.
-
-Edit `~/.scripts/cluster_commands.sh`
-```cli
-nano ~/.scripts/cluster_commands.sh
-```
-
-Append the following function
-```shell
-# return the user common across all nodes in the cluster
-function cluster-user {
-  echo $USER
-}
-```
-
 Source for changes to take effect
 ```cli
 source ~/.bashrc
@@ -236,6 +210,53 @@ $ nodes
 192.168.0.103    worker3
 192.168.0.104    worker4
 ```
+
+
+# `nodes-up` command explained
+
+Return which nodes are currently up and running.
+
+Edit `~/.scripts/cluster_commands.sh`
+```cli
+nano ~/.scripts/cluster_commands.sh
+```
+
+Append the following function
+```shell
+# return which nodes are currently up and running
+function nodes-up {
+  echo "Pinging master..."
+  ping master -c 1 | grep "packet loss"
+
+  for worker in $(workers)
+  do
+    echo "Pinging $worker..."
+    ping $worker -c 1 | grep "packet loss"
+  done
+}
+```
+
+Source for changes to take effect
+```cli
+source ~/.bashrc
+```
+
+Usage example
+```cli
+$ nodes-up
+Pinging master...
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+Pinging worker1...
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+Pinging worker2...
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+Pinging worker3...
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+Pinging worker4...
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+```
+
+`0%` packet loss reflects that such node is up and running. In the case of a node being down, it will display a `100%` packet loss, meaning all packets sent were not received.
 
 
 # `workers` command explained
