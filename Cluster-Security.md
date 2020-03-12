@@ -11,7 +11,7 @@ Here we take some extra-security measurements for our cluster to avoid any suspi
 * [Change default username](#change-default-username)
     * [Add new user](#add-new-user)
     * [Remove `pi` user](#remove-pi-user)
-    * [Cluster commands](#cluster-commands)
+    * [Edit cluster commands!](#edit-cluster-commands)
 * [Key-based Authentication](#key-based-authentication)
     * [Disable Password Login](#disable-password-login)
     * [Install `fail2ban`](#install-fail2ban)
@@ -99,8 +99,8 @@ nano ~/.scripts/cluster_commands.sh
 6. Copy over work done to all workers
 ```cli
 cluster-scp ~/.bashrc
+cluster-scpr ~/.scripts/
 cluster-cmd source ~/.bashrc
-cluster-scpr ~/.scripts
 ```
 
 Having these commands under the user's `home` directory (`/home/<user>`) is very useful because it allows you to have multiple users in your cluster all with keys separated from each other and still provides full communication between the nodes and their users. Same applies with cluster commands, each user may have their own defined commands.
