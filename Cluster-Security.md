@@ -14,7 +14,7 @@ Here we take some extra-security measurements for our cluster to avoid any suspi
     * [Edit cluster commands!](#edit-cluster-commands)
 * [Key-based Authentication](#key-based-authentication)
     * [Disable Password Login](#disable-password-login)
-    * [Install `fail2ban`](#install-fail2ban)
+* [Install `fail2ban`](#install-fail2ban)
 * [Install Uncomplicated Firewall](#install-uncomplicated-firewall)
 
 
@@ -133,7 +133,7 @@ shutdown -r now
 ```
 
 
-## Install `fail2ban`
+# Install `fail2ban`
 
 "If you are using your Raspberry Pi as some sort of server, for example an `ssh` or a webserver, your firewall will have deliberate 'holes' in it to let the server traffic through. In these cases, [Fail2ban](www.fail2ban.org) can be useful. Fail2ban, written in Python, is a scanner that examines the log files produced by the Raspberry Pi, and checks them for suspicious activity. It catches things like multiple brute-force attempts to log in, and can inform any installed firewall to stop further login attempts from suspicious IP addresses. It saves you having to manually check log files for intrusion attempts and then update the firewall (via `iptables`) to prevent them." - [The Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/configuration/security.md)
 
