@@ -13,7 +13,7 @@ There are two different method(s) to accomplish this OS installation:
 ## Install Raspbian
 
 1. Use our [Installing Raspbian](Installing-Raspbian) guide to install Raspbian into an SD card
-1. Use our [Software Update](Software-Update) guide to update and upgrade Raspbian
+1. Use our [Software Updates](Software-Updates) guide to update and upgrade Raspbian
 1. Repeat steps 1-2 for each of your other SD cards
 
 
